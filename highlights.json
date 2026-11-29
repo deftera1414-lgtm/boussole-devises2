@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-11-29T00:48:04+00:00",
-  "verifie": "29 novembre 2026, 00h48 UTC",
+  "verifie_iso": "2026-11-29T09:22:27+00:00",
+  "verifie": "29 novembre 2026, 09h22 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -16,8 +16,31 @@
         "mois": "nove.",
         "passe": false,
         "aujourdhui": false,
-        "evenements": [],
-        "nb": 0
+        "evenements": [
+          {
+            "code": "JPY",
+            "titre": "Gouverneur BoJ Ueda — discours",
+            "famille": "discours",
+            "iso": "2026-11-30T01:05:00+00:00",
+            "heure": "01h05",
+            "consensus": "",
+            "precedent": "",
+            "attendu": null,
+            "source": "calendrier"
+          },
+          {
+            "code": "CAD",
+            "titre": "PIB sur un mois",
+            "famille": "croissance",
+            "iso": "2026-11-30T13:30:00+00:00",
+            "heure": "13h30",
+            "consensus": "-0.1%",
+            "precedent": "0.0%",
+            "attendu": -0.5,
+            "source": "calendrier"
+          }
+        ],
+        "nb": 2
       },
       {
         "iso": "2026-12-01",
@@ -26,8 +49,20 @@
         "mois": "déce.",
         "passe": false,
         "aujourdhui": false,
-        "evenements": [],
-        "nb": 0
+        "evenements": [
+          {
+            "code": "AUD",
+            "titre": "Gouverneure RBA Bullock — discours",
+            "famille": "discours",
+            "iso": "2026-12-01T08:15:00+00:00",
+            "heure": "08h15",
+            "consensus": "",
+            "precedent": "",
+            "attendu": null,
+            "source": "calendrier"
+          }
+        ],
+        "nb": 1
       },
       {
         "iso": "2026-12-02",
@@ -36,8 +71,31 @@
         "mois": "déce.",
         "passe": false,
         "aujourdhui": false,
-        "evenements": [],
-        "nb": 0
+        "evenements": [
+          {
+            "code": "AUD",
+            "titre": "PIB sur un trimestre",
+            "famille": "croissance",
+            "iso": "2026-12-02T00:30:00+00:00",
+            "heure": "00h30",
+            "consensus": "0.5%",
+            "precedent": "0.4%",
+            "attendu": 0.5,
+            "source": "calendrier"
+          },
+          {
+            "code": "CHF",
+            "titre": "Inflation mensuelle",
+            "famille": "inflation",
+            "iso": "2026-12-02T07:30:00+00:00",
+            "heure": "07h30",
+            "consensus": "-0.3%",
+            "precedent": "0.2%",
+            "attendu": -2.5,
+            "source": "calendrier"
+          }
+        ],
+        "nb": 2
       },
       {
         "iso": "2026-12-03",
@@ -56,8 +114,64 @@
         "mois": "déce.",
         "passe": false,
         "aujourdhui": false,
-        "evenements": [],
-        "nb": 0
+        "evenements": [
+          {
+            "code": "CAD",
+            "titre": "Variation de l'emploi",
+            "famille": "emploi",
+            "iso": "2026-12-04T13:30:00+00:00",
+            "heure": "13h30",
+            "consensus": "20.3K",
+            "precedent": "-4.7K",
+            "attendu": 3.0,
+            "source": "calendrier"
+          },
+          {
+            "code": "CAD",
+            "titre": "Taux de chômage",
+            "famille": "chomage",
+            "iso": "2026-12-04T13:30:00+00:00",
+            "heure": "13h30",
+            "consensus": "6.7%",
+            "precedent": "6.7%",
+            "attendu": -0.0,
+            "source": "calendrier"
+          },
+          {
+            "code": "USD",
+            "titre": "Salaire horaire moyen sur un mois",
+            "famille": "emploi",
+            "iso": "2026-12-04T13:30:00+00:00",
+            "heure": "13h30",
+            "consensus": "0.3%",
+            "precedent": "0.4%",
+            "attendu": -1.0,
+            "source": "calendrier"
+          },
+          {
+            "code": "USD",
+            "titre": "Emplois non agricoles (NFP)",
+            "famille": "emploi",
+            "iso": "2026-12-04T13:30:00+00:00",
+            "heure": "13h30",
+            "consensus": "92K",
+            "precedent": "165K",
+            "attendu": -1.77,
+            "source": "calendrier"
+          },
+          {
+            "code": "USD",
+            "titre": "Taux de chômage",
+            "famille": "chomage",
+            "iso": "2026-12-04T13:30:00+00:00",
+            "heure": "13h30",
+            "consensus": "4.1%",
+            "precedent": "4.1%",
+            "attendu": -0.0,
+            "source": "calendrier"
+          }
+        ],
+        "nb": 5
       },
       {
         "iso": "2026-12-05",
@@ -80,8 +194,8 @@
         "nb": 0
       }
     ],
-    "nb": 0,
-    "reste": 0,
+    "nb": 10,
+    "reste": 10,
     "prochaine": true,
     "en_attente": false
   },
@@ -141,17 +255,17 @@
       "inflation_detail": "3,5% (juillet 2026, IPC mensuel) ; moyenne tronquée inchangée à 3,6%",
       "chomage": "4,7% · septembre 2026",
       "chomage_detail": "4,7% (septembre 2026, FRED)",
-      "semaine_nb": 0,
-      "semaine_reste": 0,
-      "semaine_penchant": 0,
-      "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "",
+      "semaine_nb": 2,
+      "semaine_reste": 2,
+      "semaine_penchant": 0.5,
+      "semaine_mot": "favorable",
+      "semaine_resume": "discours, croissance",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "Décision RBA (cash rate)",
-      "prochain_iso": "2026-12-08T12:00:00+00:00",
-      "prochain_txt": "8 décembre"
+      "prochain": "Gouverneure RBA Bullock — discours",
+      "prochain_iso": "2026-12-01T08:15:00+00:00",
+      "prochain_txt": "1er décembre"
     },
     {
       "code": "NZD",
@@ -185,17 +299,17 @@
       "inflation_detail": "3,7% (septembre 2026, FRED)",
       "chomage": "4,1% · octobre 2026",
       "chomage_detail": "4,1% (octobre 2026, FRED)",
-      "semaine_nb": 0,
-      "semaine_reste": 0,
-      "semaine_penchant": 0,
-      "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "",
+      "semaine_nb": 3,
+      "semaine_reste": 3,
+      "semaine_penchant": -2.77,
+      "semaine_mot": "nettement défavorable",
+      "semaine_resume": "emploi, chômage",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "Décision FOMC (Fed) + projections",
-      "prochain_iso": "2026-12-09T12:00:00+00:00",
-      "prochain_txt": "9 décembre"
+      "prochain": "Salaire horaire moyen sur un mois",
+      "prochain_iso": "2026-12-04T13:30:00+00:00",
+      "prochain_txt": "4 décembre"
     },
     {
       "code": "CAD",
@@ -207,17 +321,17 @@
       "inflation_detail": "3,0% (août 2026, stable, tirée par l'essence) — sommet de la fourchette cible 1-3%",
       "chomage": "6,7% · octobre 2026",
       "chomage_detail": "6,7% (octobre 2026, FRED)",
-      "semaine_nb": 0,
-      "semaine_reste": 0,
-      "semaine_penchant": 0,
-      "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "",
+      "semaine_nb": 3,
+      "semaine_reste": 3,
+      "semaine_penchant": 2.5,
+      "semaine_mot": "nettement favorable",
+      "semaine_resume": "croissance, emploi, chômage",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "Décision BdC (taux directeur)",
-      "prochain_iso": "2026-12-09T12:00:00+00:00",
-      "prochain_txt": "9 décembre"
+      "prochain": "PIB sur un mois",
+      "prochain_iso": "2026-11-30T13:30:00+00:00",
+      "prochain_txt": "30 novembre"
     },
     {
       "code": "CHF",
@@ -229,17 +343,17 @@
       "inflation_detail": "1,6% (octobre 2026, FRED)",
       "chomage": "3,0% · août 2026",
       "chomage_detail": "3,0% (août 2026, brut ; 3,1% corrigé des variations saisonnières, stable pour le 4e mois)",
-      "semaine_nb": 0,
-      "semaine_reste": 0,
-      "semaine_penchant": 0,
-      "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "",
+      "semaine_nb": 1,
+      "semaine_reste": 1,
+      "semaine_penchant": -2.5,
+      "semaine_mot": "nettement défavorable",
+      "semaine_resume": "inflation",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "Décision BNS (examen trimestriel)",
-      "prochain_iso": "2026-12-17T12:00:00+00:00",
-      "prochain_txt": "17 décembre"
+      "prochain": "Inflation mensuelle",
+      "prochain_iso": "2026-12-02T07:30:00+00:00",
+      "prochain_txt": "2 décembre"
     },
     {
       "code": "JPY",
@@ -251,17 +365,17 @@
       "inflation_detail": "1,7% (août 2026, IPC core national, sous le consensus de 1,8% — premier ralentissement en quatre mois) ; core-core à 1,9%, au plus haut en trois mois",
       "chomage": "2,5% · septembre 2026",
       "chomage_detail": "2,5% (septembre 2026, FRED)",
-      "semaine_nb": 0,
-      "semaine_reste": 0,
+      "semaine_nb": 1,
+      "semaine_reste": 1,
       "semaine_penchant": 0,
-      "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "",
+      "semaine_mot": "sans effet net",
+      "semaine_resume": "discours",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "Décision BoJ (call rate)",
-      "prochain_iso": "2026-12-18T12:00:00+00:00",
-      "prochain_txt": "18 décembre"
+      "prochain": "Gouverneur BoJ Ueda — discours",
+      "prochain_iso": "2026-11-30T01:05:00+00:00",
+      "prochain_txt": "30 novembre"
     }
   ]
 }

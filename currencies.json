@@ -1,11 +1,11 @@
 {
-  "generated_at": "29 novembre 2026, 00h47 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-11-29T00:47:43+00:00",
+  "generated_at": "29 novembre 2026, 09h22 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-11-29T09:22:09+00:00",
   "currencies": {
     "USD": {
-      "bias": 58,
-      "long_adj": -2,
-      "momentum": 1,
+      "bias": 57,
+      "long_adj": -1,
+      "momentum": 0,
       "tilt": "hawkish",
       "cpi_target": 2.0,
       "event_6h": false,
@@ -134,9 +134,9 @@
       ]
     },
     "CHF": {
-      "bias": 46,
-      "long_adj": 0,
-      "momentum": 4,
+      "bias": 45,
+      "long_adj": 1,
+      "momentum": 3,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
@@ -166,9 +166,9 @@
       ]
     },
     "CAD": {
-      "bias": 47,
-      "long_adj": -1,
-      "momentum": 1,
+      "bias": 48,
+      "long_adj": -3,
+      "momentum": 2,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
