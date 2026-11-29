@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-11-29T14:47:32+00:00",
+  "calcule_iso": "2026-11-29T18:13:59+00:00",
   "seance": "2026-11-20",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -107,7 +107,7 @@
       "score": 9.2,
       "echeance": {
         "code": "JPY",
-        "heures": 10,
+        "heures": 7,
         "quoi": "Gouverneur BoJ Ueda — discours"
       }
     },
@@ -131,7 +131,7 @@
       "score": 6.8,
       "echeance": {
         "code": "JPY",
-        "heures": 10,
+        "heures": 7,
         "quoi": "Gouverneur BoJ Ueda — discours"
       }
     },
@@ -693,7 +693,7 @@
         0.0
       ],
       "echeance": {
-        "heures": 41,
+        "heures": 38,
         "quoi": "Gouverneure RBA Bullock — discours"
       },
       "attendu_5j": -0.012,
@@ -1186,7 +1186,7 @@
         80.8
       ],
       "echeance": {
-        "heures": 23,
+        "heures": 19,
         "quoi": "PIB sur un mois"
       },
       "attendu_5j": -0.005,
@@ -1516,7 +1516,7 @@
         100.0
       ],
       "echeance": {
-        "heures": 10,
+        "heures": 7,
         "quoi": "Gouverneur BoJ Ueda — discours"
       },
       "attendu_5j": 0.043,
