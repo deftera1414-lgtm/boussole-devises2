@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "date": "2026-11-30",
+      "items": [
+        "GBP — biais 56 → 47 (-9), porté par le positionnement des grands spéculateurs",
+        "NZD — biais 39 → 43 (+4), porté par les fondamentaux",
+        "CAD — biais 48 → 53 (+5), porté par le positionnement des grands spéculateurs"
+      ]
+    },
+    {
       "date": "2026-11-20",
       "items": [
         "GBP — biais 53 → 57 (+4), porté par le positionnement des grands spéculateurs",
@@ -32,14 +40,6 @@
         "NZD — biais 35 → 42 (+7), porté par les fondamentaux",
         "USD — biais 60 → 55 (-5), porté par les fondamentaux",
         "JPY — biais 52 → 61 (+9), porté par le positionnement des grands spéculateurs"
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "items": [
-        "USD — chomage : 4,1% (octobre 2026, FRED) (auparavant 4,2% (septembre 2026, FRED))",
-        "CHF — biais 44 → 48 (+4), porté par les fondamentaux",
-        "JPY — biais 58 → 52 (-6), porté par le positionnement des grands spéculateurs"
       ]
     }
   ]
