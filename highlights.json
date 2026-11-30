@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-11-30T00:43:38+00:00",
-  "verifie": "30 novembre 2026, 00h43 UTC",
+  "verifie_iso": "2026-11-30T10:32:05+00:00",
+  "verifie": "30 novembre 2026, 10h32 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -195,7 +195,7 @@
       }
     ],
     "nb": 10,
-    "reste": 10,
+    "reste": 9,
     "prochaine": false,
     "en_attente": false
   },
@@ -366,16 +366,16 @@
       "chomage": "2,5% · septembre 2026",
       "chomage_detail": "2,5% (septembre 2026, FRED)",
       "semaine_nb": 1,
-      "semaine_reste": 1,
+      "semaine_reste": 0,
       "semaine_penchant": 0,
-      "semaine_mot": "sans effet net",
+      "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "discours",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "Gouverneur BoJ Ueda — discours",
-      "prochain_iso": "2026-11-30T01:05:00+00:00",
-      "prochain_txt": "30 novembre"
+      "prochain": "Décision BoJ (call rate)",
+      "prochain_iso": "2026-12-18T12:00:00+00:00",
+      "prochain_txt": "18 décembre"
     }
   ]
 }
