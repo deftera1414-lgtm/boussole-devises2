@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-11-30T10:32:05+00:00",
-  "verifie": "30 novembre 2026, 10h32 UTC",
+  "verifie_iso": "2026-11-30T17:51:29+00:00",
+  "verifie": "30 novembre 2026, 17h51 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -195,7 +195,7 @@
       }
     ],
     "nb": 10,
-    "reste": 9,
+    "reste": 8,
     "prochaine": false,
     "en_attente": false
   },
@@ -322,16 +322,16 @@
       "chomage": "6,7% · octobre 2026",
       "chomage_detail": "6,7% (octobre 2026, FRED)",
       "semaine_nb": 3,
-      "semaine_reste": 3,
-      "semaine_penchant": 2.5,
+      "semaine_reste": 2,
+      "semaine_penchant": 3.0,
       "semaine_mot": "nettement favorable",
       "semaine_resume": "croissance, emploi, chômage",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "PIB sur un mois",
-      "prochain_iso": "2026-11-30T13:30:00+00:00",
-      "prochain_txt": "30 novembre"
+      "prochain": "Variation de l'emploi",
+      "prochain_iso": "2026-12-04T13:30:00+00:00",
+      "prochain_txt": "4 décembre"
     },
     {
       "code": "CHF",
