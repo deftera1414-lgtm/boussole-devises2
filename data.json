@@ -132,9 +132,9 @@
       ]
     },
     "CHF": {
-      "bias": 43,
-      "long_adj": 0,
-      "momentum": 3,
+      "bias": 44,
+      "long_adj": -1,
+      "momentum": 4,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
@@ -475,7 +475,7 @@
       "base": "GBP",
       "quote": "CHF",
       "short": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
@@ -646,12 +646,12 @@
       "base": "NZD",
       "quote": "CHF",
       "short": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "generated_at": "2 décembre 2026, 00h44 UTC (mise à jour automatique)"
+  "generated_at": "2 décembre 2026, 11h16 UTC (mise à jour automatique)"
 }

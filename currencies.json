@@ -1,6 +1,6 @@
 {
-  "generated_at": "2 décembre 2026, 00h44 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-02T00:44:49+00:00",
+  "generated_at": "2 décembre 2026, 11h16 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-02T11:16:02+00:00",
   "currencies": {
     "USD": {
       "bias": 59,
@@ -134,9 +134,9 @@
       ]
     },
     "CHF": {
-      "bias": 43,
-      "long_adj": 0,
-      "momentum": 3,
+      "bias": 44,
+      "long_adj": -1,
+      "momentum": 4,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,

@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-02T00:45:17+00:00",
+  "calcule_iso": "2026-12-02T11:16:35+00:00",
   "seance": "2026-11-23",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -108,6 +108,26 @@
       "echeance": null
     },
     {
+      "paire": "USD/CHF",
+      "ecart": 15,
+      "soutien": 0.71,
+      "attendu_5j": 0.09,
+      "sigma_5j": 1.0,
+      "rapport": 0.09,
+      "score": 10.7,
+      "echeance": null
+    },
+    {
+      "paire": "JPY/CHF",
+      "ecart": 15,
+      "soutien": 0.67,
+      "attendu_5j": 0.08,
+      "sigma_5j": 0.79,
+      "rapport": 0.11,
+      "score": 10.0,
+      "echeance": null
+    },
+    {
       "paire": "CAD/NZD",
       "ecart": 10,
       "soutien": 0.71,
@@ -116,34 +136,6 @@
       "rapport": 0.07,
       "score": 7.1,
       "echeance": null
-    },
-    {
-      "paire": "USD/CHF",
-      "ecart": 16,
-      "soutien": 0.71,
-      "attendu_5j": 0.08,
-      "sigma_5j": 1.0,
-      "rapport": 0.08,
-      "score": 6.9,
-      "echeance": {
-        "code": "CHF",
-        "heures": 7,
-        "quoi": "Inflation mensuelle"
-      }
-    },
-    {
-      "paire": "JPY/CHF",
-      "ecart": 16,
-      "soutien": 0.67,
-      "attendu_5j": 0.07,
-      "sigma_5j": 0.79,
-      "rapport": 0.09,
-      "score": 6.4,
-      "echeance": {
-        "code": "CHF",
-        "heures": 7,
-        "quoi": "Inflation mensuelle"
-      }
     }
   ],
   "grappes": [
@@ -1189,14 +1181,14 @@
       }
     },
     "CHF": {
-      "biais": 43,
-      "biais_avant": 44,
+      "biais": 44,
+      "biais_avant": 43,
       "biais_7j": 47,
-      "momentum": 3,
-      "long_adj": 0,
+      "momentum": 4,
+      "long_adj": -1,
       "fondamental": -3.86,
       "technique": -0.34,
-      "flux": -1.6,
+      "flux": 0.0,
       "positionnement": 3.79,
       "pos_detail": {
         "net_pct": -2.77,
@@ -1344,11 +1336,7 @@
         50.1,
         52.7
       ],
-      "echeance": {
-        "heures": 7,
-        "quoi": "Inflation mensuelle"
-      },
-      "attendu_5j": -0.025,
+      "attendu_5j": -0.036,
       "sigma_5j": 0.59,
       "jumelle": {
         "code": "AUD",
@@ -1357,7 +1345,7 @@
     },
     "JPY": {
       "biais": 59,
-      "biais_avant": 60,
+      "biais_avant": 59,
       "biais_7j": 60,
       "momentum": -1,
       "long_adj": -1,
