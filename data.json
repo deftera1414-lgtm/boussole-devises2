@@ -1,7 +1,7 @@
 {
   "currencies": {
     "USD": {
-      "bias": 59,
+      "bias": 60,
       "long_adj": 0,
       "momentum": 0,
       "tilt": "hawkish",
@@ -333,7 +333,7 @@
         "event": false
       },
       "long": {
-        "prob": 43,
+        "prob": 42,
         "label": "Baissier faible"
       }
     },
@@ -447,7 +447,7 @@
         "event": false
       },
       "long": {
-        "prob": 43,
+        "prob": 42,
         "label": "Baissier faible"
       }
     },
@@ -542,7 +542,7 @@
         "event": false
       },
       "long": {
-        "prob": 47,
+        "prob": 46,
         "label": "Neutre"
       }
     },
@@ -613,7 +613,7 @@
         "event": false
       },
       "medium": {
-        "prob": 48,
+        "prob": 47,
         "label": "Neutre",
         "event": false
       },
@@ -732,7 +732,7 @@
         "event": false
       },
       "long": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre"
       }
     },
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "generated_at": "2 décembre 2026, 11h16 UTC (mise à jour automatique)"
+  "generated_at": "3 décembre 2026, 05h55 UTC (mise à jour automatique)"
 }
