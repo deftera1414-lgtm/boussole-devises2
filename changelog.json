@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-04",
+      "items": [
+        "AUD — reunion inscrite au calendrier : Décision RBA (cash rate)"
+      ]
+    },
+    {
       "date": "2026-11-30",
       "items": [
         "GBP — biais 56 → 47 (-9), porté par le positionnement des grands spéculateurs",
@@ -15,31 +21,6 @@
         "AUD — biais 43 → 48 (+5), porté par le positionnement des grands spéculateurs",
         "NZD — biais 43 → 39 (-4), porté par le positionnement des grands spéculateurs",
         "CAD — biais 51 → 46 (-5), porté par les fondamentaux"
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "items": [
-        "EUR — inflation : 4,0% (octobre 2026, FRED) (auparavant 3,8% (septembre 2026, FRED))",
-        "CHF — inflation : 1,6% (octobre 2026, FRED) (auparavant 1,2% (septembre 2026, FRED))"
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "items": [
-        "AUD — chomage : 4,7% (septembre 2026, FRED) (auparavant 4,6% (août 2026, FRED))",
-        "NZD — chomage : 5,7% (juillet 2026, FRED) (auparavant 5,6% (T2 2026, plus haut depuis onze ans))",
-        "CAD — chomage : 6,7% (octobre 2026, FRED) (auparavant 6,4% (août 2026, stable) ; l'emploi recule toutefois de 42K après +181K cumulés d'avril à juillet)",
-        "JPY — chomage : 2,5% (septembre 2026, FRED) (auparavant 2,6% (août 2026, FRED))"
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "items": [
-        "AUD — biais 54 → 45 (-9), porté par le positionnement des grands spéculateurs",
-        "NZD — biais 35 → 42 (+7), porté par les fondamentaux",
-        "USD — biais 60 → 55 (-5), porté par les fondamentaux",
-        "JPY — biais 52 → 61 (+9), porté par le positionnement des grands spéculateurs"
       ]
     }
   ]

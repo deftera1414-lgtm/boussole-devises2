@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-03T13:48:29+00:00",
-  "verifie": "3 décembre 2026, 13h48 UTC",
+  "verifie_iso": "2026-12-04T06:36:34+00:00",
+  "verifie": "4 décembre 2026, 06h36 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
     "titre": "Semaine du 30 novembre au 6 décembre 2026",
     "debut": "2026-11-30",
     "fin": "2026-12-06",
-    "aujourdhui": "2026-12-03",
+    "aujourdhui": "2026-12-04",
     "jours": [
       {
         "iso": "2026-11-30",
@@ -102,8 +102,8 @@
         "nom": "jeudi",
         "num": "3",
         "mois": "déce.",
-        "passe": false,
-        "aujourdhui": true,
+        "passe": true,
+        "aujourdhui": false,
         "evenements": [],
         "nb": 0
       },
@@ -113,7 +113,7 @@
         "num": "4",
         "mois": "déce.",
         "passe": false,
-        "aujourdhui": false,
+        "aujourdhui": true,
         "evenements": [
           {
             "code": "CAD",
