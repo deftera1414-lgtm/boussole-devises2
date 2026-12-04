@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-04T06:36:35+00:00",
+  "calcule_iso": "2026-12-04T08:40:53+00:00",
   "seance": "2026-11-23",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -117,7 +117,7 @@
       "score": 8.1,
       "echeance": {
         "code": "USD",
-        "heures": 7,
+        "heures": 5,
         "quoi": "Salaire horaire moyen sur un mois"
       }
     },
@@ -131,7 +131,7 @@
       "score": 7.6,
       "echeance": {
         "code": "USD",
-        "heures": 7,
+        "heures": 5,
         "quoi": "Salaire horaire moyen sur un mois"
       }
     },
@@ -864,7 +864,7 @@
     },
     "USD": {
       "biais": 61,
-      "biais_avant": 60,
+      "biais_avant": 61,
       "biais_7j": 58,
       "momentum": 0,
       "long_adj": 0,
@@ -1019,7 +1019,7 @@
         100.0
       ],
       "echeance": {
-        "heures": 7,
+        "heures": 5,
         "quoi": "Salaire horaire moyen sur un mois"
       },
       "attendu_5j": 0.042,
@@ -1186,7 +1186,7 @@
         87.9
       ],
       "echeance": {
-        "heures": 7,
+        "heures": 5,
         "quoi": "Variation de l'emploi"
       },
       "attendu_5j": 0.007,
