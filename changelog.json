@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "date": "2026-12-05",
+      "items": [
+        "NZD — reunion inscrite au calendrier : Décision RBNZ (OCR) + MPS",
+        "USD — reunion inscrite au calendrier : Décision FOMC (Fed) + projections",
+        "CAD — reunion inscrite au calendrier : Décision BdC (taux directeur)",
+        "GBP — biais 47 → 52 (+5), porté par les fondamentaux",
+        "CAD — biais 51 → 44 (-7), porté par les fondamentaux",
+        "CHF — biais 44 → 39 (-5), porté par les fondamentaux"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "items": [
         "AUD — reunion inscrite au calendrier : Décision RBA (cash rate)",
@@ -13,15 +24,6 @@
         "GBP — biais 56 → 47 (-9), porté par le positionnement des grands spéculateurs",
         "NZD — biais 39 → 43 (+4), porté par les fondamentaux",
         "CAD — biais 48 → 53 (+5), porté par le positionnement des grands spéculateurs"
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "items": [
-        "GBP — biais 53 → 57 (+4), porté par le positionnement des grands spéculateurs",
-        "AUD — biais 43 → 48 (+5), porté par le positionnement des grands spéculateurs",
-        "NZD — biais 43 → 39 (-4), porté par le positionnement des grands spéculateurs",
-        "CAD — biais 51 → 46 (-5), porté par les fondamentaux"
       ]
     }
   ]
