@@ -220,7 +220,7 @@
       "tilt": "hawkish",
       "cpi_target": 2.5,
       "event_6h": false,
-      "event_1_2d": false,
+      "event_1_2d": true,
       "bank": "Reserve Bank of Australia (RBA)",
       "chief": "Michele Bullock",
       "rate_previous": "4,10%",
@@ -328,7 +328,7 @@
       "medium": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 46,
@@ -442,7 +442,7 @@
       "medium": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 47,
@@ -554,9 +554,9 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 56,
@@ -575,7 +575,7 @@
       "medium": {
         "prob": 48,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 48,
@@ -592,9 +592,9 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 58,
@@ -613,7 +613,7 @@
       "medium": {
         "prob": 51,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 61,
@@ -632,7 +632,7 @@
       "medium": {
         "prob": 49,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 52,
@@ -830,5 +830,5 @@
       }
     }
   ],
-  "generated_at": "6 décembre 2026, 01h11 UTC (mise à jour automatique)"
+  "generated_at": "6 décembre 2026, 09h25 UTC (mise à jour automatique)"
 }

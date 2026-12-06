@@ -1,6 +1,6 @@
 {
-  "generated_at": "6 décembre 2026, 01h11 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-06T01:11:41+00:00",
+  "generated_at": "6 décembre 2026, 09h25 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-06T09:25:50+00:00",
   "currencies": {
     "USD": {
       "bias": 63,
@@ -222,7 +222,7 @@
       "tilt": "hawkish",
       "cpi_target": 2.5,
       "event_6h": false,
-      "event_1_2d": false,
+      "event_1_2d": true,
       "bank": "Reserve Bank of Australia (RBA)",
       "chief": "Michele Bullock",
       "rate_previous": "4,10%",
