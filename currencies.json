@@ -1,6 +1,6 @@
 {
-  "generated_at": "7 décembre 2026, 08h53 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-07T08:53:24+00:00",
+  "generated_at": "7 décembre 2026, 17h55 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-07T17:55:33+00:00",
   "currencies": {
     "USD": {
       "bias": 63,
@@ -181,7 +181,7 @@
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
-      "event_1_2d": false,
+      "event_1_2d": true,
       "bank": "Bank of Canada (BoC)",
       "chief": "Tiff Macklem",
       "rate_previous": "2,50%",

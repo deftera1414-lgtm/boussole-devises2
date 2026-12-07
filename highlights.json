@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-12-07T08:53:45+00:00",
-  "verifie": "7 décembre 2026, 08h53 UTC",
+  "verifie_iso": "2026-12-07T17:55:56+00:00",
+  "verifie": "7 décembre 2026, 17h55 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -339,7 +339,7 @@
       }
     ],
     "nb": 23,
-    "reste": 23,
+    "reste": 22,
     "prochaine": false,
     "en_attente": false
   },
@@ -356,16 +356,16 @@
       "chomage": "6,4% · juillet 2026",
       "chomage_detail": "6,4% (juillet 2026, stable)",
       "semaine_nb": 1,
-      "semaine_reste": 1,
+      "semaine_reste": 0,
       "semaine_penchant": 0,
-      "semaine_mot": "sans effet net",
+      "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "discours",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "BCE President-Designate Hernandez de Cos — discours",
-      "prochain_iso": "2026-12-07T13:30:00+00:00",
-      "prochain_txt": "7 décembre"
+      "prochain": "Décision BCE + projections",
+      "prochain_iso": "2026-12-17T12:00:00+00:00",
+      "prochain_txt": "17 décembre"
     },
     {
       "code": "GBP",
