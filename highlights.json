@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-06T18:11:39+00:00",
-  "verifie": "6 décembre 2026, 18h11 UTC",
+  "verifie_iso": "2026-12-07T00:35:58+00:00",
+  "verifie": "7 décembre 2026, 00h35 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
-    "titre": "Semaine prochaine, du 7 au 13 décembre 2026",
+    "titre": "Semaine du 7 au 13 décembre 2026",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "aujourdhui": "2026-12-06",
+    "aujourdhui": "2026-12-07",
     "jours": [
       {
         "iso": "2026-12-07",
@@ -15,7 +15,7 @@
         "num": "7",
         "mois": "déce.",
         "passe": false,
-        "aujourdhui": false,
+        "aujourdhui": true,
         "evenements": [
           {
             "code": "EUR",
@@ -340,24 +340,10 @@
     ],
     "nb": 23,
     "reste": 23,
-    "prochaine": true,
+    "prochaine": false,
     "en_attente": false
   },
-  "faits": [
-    {
-      "famille": "chomage",
-      "libelle": "chômage",
-      "date": "2026-12-04",
-      "date_txt": "4 décembre",
-      "valeur": "4,0% · novembre 2026",
-      "avant": "4,1% · octobre 2026",
-      "variation": "-0,1 pt",
-      "cran": 0.5,
-      "age": 2,
-      "poids": 0.36,
-      "code": "USD"
-    }
-  ],
+  "faits": [],
   "devises": [
     {
       "code": "EUR",
@@ -472,12 +458,12 @@
           "avant": "4,1% · octobre 2026",
           "variation": "-0,1 pt",
           "cran": 0.5,
-          "age": 2,
-          "poids": 0.36
+          "age": 3,
+          "poids": 0.29
         }
       ],
-      "effet": 0.36,
-      "effet_mot": "favorable",
+      "effet": 0.29,
+      "effet_mot": "sans effet net",
       "prochain": "Taux des fonds fédéraux",
       "prochain_iso": "2026-12-09T19:00:00+00:00",
       "prochain_txt": "9 décembre"
