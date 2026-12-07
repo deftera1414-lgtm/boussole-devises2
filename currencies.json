@@ -1,6 +1,6 @@
 {
-  "generated_at": "7 décembre 2026, 17h55 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-07T17:55:33+00:00",
+  "generated_at": "7 décembre 2026, 23h13 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-07T23:13:35+00:00",
   "currencies": {
     "USD": {
       "bias": 63,
@@ -9,7 +9,7 @@
       "tilt": "hawkish",
       "cpi_target": 2.0,
       "event_6h": false,
-      "event_1_2d": false,
+      "event_1_2d": true,
       "bank": "Federal Reserve",
       "chief": "Kevin Warsh",
       "rate_previous": "3,50%–3,75%",
@@ -221,7 +221,7 @@
       "momentum": -2,
       "tilt": "hawkish",
       "cpi_target": 2.5,
-      "event_6h": false,
+      "event_6h": true,
       "event_1_2d": true,
       "bank": "Reserve Bank of Australia (RBA)",
       "chief": "Michele Bullock",
