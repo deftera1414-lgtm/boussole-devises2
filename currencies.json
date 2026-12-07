@@ -1,6 +1,6 @@
 {
-  "generated_at": "7 décembre 2026, 00h35 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-07T00:35:37+00:00",
+  "generated_at": "7 décembre 2026, 08h53 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-07T08:53:24+00:00",
   "currencies": {
     "USD": {
       "bias": 63,
@@ -263,7 +263,7 @@
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
-      "event_1_2d": false,
+      "event_1_2d": true,
       "bank": "Reserve Bank of New Zealand (RBNZ)",
       "chief": "Anna Breman",
       "rate_previous": "2,50%",
