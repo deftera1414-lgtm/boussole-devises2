@@ -1,21 +1,21 @@
 {
-  "verifie_iso": "2026-12-07T23:13:56+00:00",
-  "verifie": "7 décembre 2026, 23h13 UTC",
+  "verifie_iso": "2026-12-08T08:32:47+00:00",
+  "verifie": "8 décembre 2026, 08h32 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
     "titre": "Semaine du 7 au 13 décembre 2026",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "aujourdhui": "2026-12-07",
+    "aujourdhui": "2026-12-08",
     "jours": [
       {
         "iso": "2026-12-07",
         "nom": "lundi",
         "num": "7",
         "mois": "déce.",
-        "passe": false,
-        "aujourdhui": true,
+        "passe": true,
+        "aujourdhui": false,
         "evenements": [
           {
             "code": "EUR",
@@ -37,7 +37,7 @@
         "num": "8",
         "mois": "déce.",
         "passe": false,
-        "aujourdhui": false,
+        "aujourdhui": true,
         "evenements": [
           {
             "code": "AUD",
@@ -339,7 +339,7 @@
       }
     ],
     "nb": 23,
-    "reste": 22,
+    "reste": 19,
     "prochaine": false,
     "en_attente": false
   },
@@ -400,16 +400,16 @@
       "chomage": "4,7% · septembre 2026",
       "chomage_detail": "4,7% (septembre 2026, FRED)",
       "semaine_nb": 3,
-      "semaine_reste": 3,
-      "semaine_penchant": 0.0,
-      "semaine_mot": "sans effet net",
+      "semaine_reste": 0,
+      "semaine_penchant": 0,
+      "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "taux directeur, discours",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "Taux directeur",
-      "prochain_iso": "2026-12-08T03:30:00+00:00",
-      "prochain_txt": "8 décembre"
+      "prochain": "Décision RBA + SoMP",
+      "prochain_iso": "2027-02-09T12:00:00+00:00",
+      "prochain_txt": "9 février"
     },
     {
       "code": "NZD",
@@ -458,11 +458,11 @@
           "avant": "4,1% · octobre 2026",
           "variation": "-0,1 pt",
           "cran": 0.5,
-          "age": 3,
-          "poids": 0.29
+          "age": 4,
+          "poids": 0.21
         }
       ],
-      "effet": 0.29,
+      "effet": 0.21,
       "effet_mot": "sans effet net",
       "prochain": "Taux des fonds fédéraux",
       "prochain_iso": "2026-12-09T19:00:00+00:00",
