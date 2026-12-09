@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-09T19:43:50+00:00",
+  "calcule_iso": "2026-12-09T21:38:35+00:00",
   "seance": "2026-12-04",
   "seances": 382,
   "source": "Reserve federale (H.10) via FRED",
@@ -8,7 +8,7 @@
   "macro": {
     "petrole_3m": -13.4,
     "tension": 1.64,
-    "taux_us_1m": 21
+    "taux_us_1m": 37
   },
   "moteurs": [
     {
@@ -89,39 +89,39 @@
   "convictions": [
     {
       "paire": "JPY/NZD",
-      "ecart": 13,
+      "ecart": 14,
       "soutien": 0.67,
-      "attendu_5j": 0.09,
+      "attendu_5j": 0.1,
       "sigma_5j": 1.09,
-      "rapport": 0.08,
-      "score": 8.7,
+      "rapport": 0.09,
+      "score": 9.3,
       "echeance": null
     },
     {
       "paire": "USD/CHF",
-      "ecart": 21,
+      "ecart": 22,
       "soutien": 0.67,
       "attendu_5j": 0.09,
       "sigma_5j": 1.16,
       "rapport": 0.08,
-      "score": 8.4,
+      "score": 8.8,
       "echeance": {
         "code": "USD",
-        "heures": 18,
+        "heures": 16,
         "quoi": "Inflation sous-jacente sur un mois"
       }
     },
     {
       "paire": "USD/NZD",
-      "ecart": 17,
+      "ecart": 19,
       "soutien": 0.75,
-      "attendu_5j": 0.09,
+      "attendu_5j": 0.1,
       "sigma_5j": 1.18,
-      "rapport": 0.07,
-      "score": 7.6,
+      "rapport": 0.08,
+      "score": 8.5,
       "echeance": {
         "code": "USD",
-        "heures": 18,
+        "heures": 16,
         "quoi": "Inflation sous-jacente sur un mois"
       }
     },
@@ -137,15 +137,15 @@
     },
     {
       "paire": "USD/CAD",
-      "ecart": 15,
+      "ecart": 16,
       "soutien": 0.75,
       "attendu_5j": 0.07,
       "sigma_5j": 0.71,
-      "rapport": 0.09,
-      "score": 6.8,
+      "rapport": 0.1,
+      "score": 7.2,
       "echeance": {
         "code": "USD",
-        "heures": 18,
+        "heures": 16,
         "quoi": "Inflation sous-jacente sur un mois"
       }
     }
@@ -220,7 +220,7 @@
       "biais_7j": 48,
       "momentum": 2,
       "long_adj": 2,
-      "fondamental": -0.69,
+      "fondamental": -0.76,
       "technique": -3.83,
       "flux": 0.0,
       "positionnement": 0.76,
@@ -239,7 +239,7 @@
         "inflation": 1.33,
         "ton": 2.1,
         "croissance": 0.91,
-        "taux_us": -0.36,
+        "taux_us": -0.63,
         "commerce": 0.5,
         "risque": -0.16,
         "apport": {
@@ -249,7 +249,7 @@
           "inflation": 0.48,
           "ton": 0.76,
           "croissance": 0.27,
-          "taux_us": -0.09,
+          "taux_us": -0.15,
           "commerce": 0.09,
           "risque": -0.02
         },
@@ -383,7 +383,7 @@
       "biais_7j": 52,
       "momentum": 1,
       "long_adj": 0,
-      "fondamental": 0.69,
+      "fondamental": 0.62,
       "technique": 0.96,
       "flux": -0.4,
       "positionnement": 0.25,
@@ -402,7 +402,7 @@
         "inflation": 0.07,
         "ton": 0.6,
         "croissance": -0.69,
-        "taux_us": -0.36,
+        "taux_us": -0.63,
         "commerce": 0.05,
         "risque": -0.95,
         "apport": {
@@ -412,7 +412,7 @@
           "inflation": 0.02,
           "ton": 0.22,
           "croissance": -0.21,
-          "taux_us": -0.09,
+          "taux_us": -0.15,
           "commerce": 0.01,
           "risque": -0.11
         },
@@ -534,7 +534,7 @@
         66.4
       ],
       "echeance": {
-        "heures": 35,
+        "heures": 33,
         "quoi": "PIB sur un mois"
       },
       "attendu_5j": 0.004,
@@ -550,7 +550,7 @@
       "biais_7j": 53,
       "momentum": -1,
       "long_adj": 4,
-      "fondamental": 1.62,
+      "fondamental": 1.56,
       "technique": -6.29,
       "flux": 0.0,
       "positionnement": 1.04,
@@ -569,7 +569,7 @@
         "inflation": -1.57,
         "ton": 0.6,
         "croissance": -0.09,
-        "taux_us": -0.36,
+        "taux_us": -0.63,
         "commerce": -0.62,
         "risque": -2.27,
         "apport": {
@@ -579,7 +579,7 @@
           "inflation": -0.57,
           "ton": 0.22,
           "croissance": -0.03,
-          "taux_us": -0.09,
+          "taux_us": -0.15,
           "commerce": -0.11,
           "risque": -0.27
         },
@@ -708,12 +708,12 @@
       }
     },
     "NZD": {
-      "biais": 44,
-      "biais_avant": 43,
+      "biais": 43,
+      "biais_avant": 44,
       "biais_7j": 45,
       "momentum": 1,
       "long_adj": 2,
-      "fondamental": -1.93,
+      "fondamental": -2.0,
       "technique": -6.23,
       "flux": 0.0,
       "positionnement": 0.94,
@@ -732,7 +732,7 @@
         "inflation": 3.87,
         "ton": -0.9,
         "croissance": -1.99,
-        "taux_us": -0.36,
+        "taux_us": -0.63,
         "commerce": 0.16,
         "risque": -2.53,
         "apport": {
@@ -742,7 +742,7 @@
           "inflation": 1.39,
           "ton": -0.32,
           "croissance": -0.6,
-          "taux_us": -0.09,
+          "taux_us": -0.15,
           "commerce": 0.03,
           "risque": -0.3
         },
@@ -863,7 +863,7 @@
         2.9,
         0.0
       ],
-      "attendu_5j": -0.042,
+      "attendu_5j": -0.049,
       "sigma_5j": 0.69,
       "jumelle": {
         "code": "USD",
@@ -871,12 +871,12 @@
       }
     },
     "USD": {
-      "biais": 61,
-      "biais_avant": 62,
+      "biais": 62,
+      "biais_avant": 61,
       "biais_7j": 63,
       "momentum": 0,
-      "long_adj": -1,
-      "fondamental": 2.6,
+      "long_adj": 0,
+      "fondamental": 3.06,
       "technique": 8.49,
       "flux": -0.98,
       "positionnement": 2.06,
@@ -895,7 +895,7 @@
         "inflation": 1.21,
         "ton": 2.1,
         "croissance": -0.29,
-        "taux_us": 2.52,
+        "taux_us": 4.44,
         "commerce": -0.23,
         "risque": 1.68,
         "apport": {
@@ -905,7 +905,7 @@
           "inflation": 0.43,
           "ton": 0.76,
           "croissance": -0.09,
-          "taux_us": 0.6,
+          "taux_us": 1.07,
           "commerce": -0.04,
           "risque": 0.2
         },
@@ -1027,10 +1027,10 @@
         98.4
       ],
       "echeance": {
-        "heures": 18,
+        "heures": 16,
         "quoi": "Inflation sous-jacente sur un mois"
       },
-      "attendu_5j": 0.045,
+      "attendu_5j": 0.05,
       "sigma_5j": 0.69,
       "jumelle": {
         "code": "NZD",
@@ -1039,11 +1039,11 @@
     },
     "CAD": {
       "biais": 46,
-      "biais_avant": 47,
+      "biais_avant": 46,
       "biais_7j": 44,
       "momentum": 1,
       "long_adj": -5,
-      "fondamental": -1.64,
+      "fondamental": -1.71,
       "technique": 6.66,
       "flux": 0.0,
       "positionnement": -3.07,
@@ -1062,7 +1062,7 @@
         "inflation": -0.67,
         "ton": -2.4,
         "croissance": 0.61,
-        "taux_us": -0.36,
+        "taux_us": -0.63,
         "commerce": -1.18,
         "risque": -0.95,
         "apport": {
@@ -1072,7 +1072,7 @@
           "inflation": -0.24,
           "ton": -0.86,
           "croissance": 0.18,
-          "taux_us": -0.09,
+          "taux_us": -0.15,
           "commerce": -0.21,
           "risque": -0.11
         },
@@ -1206,7 +1206,7 @@
       "biais_7j": 39,
       "momentum": 4,
       "long_adj": -1,
-      "fondamental": -3.43,
+      "fondamental": -3.49,
       "technique": -3.0,
       "flux": 0.0,
       "positionnement": -0.77,
@@ -1225,7 +1225,7 @@
         "inflation": -1.43,
         "ton": -2.4,
         "croissance": 1.71,
-        "taux_us": -0.36,
+        "taux_us": -0.63,
         "commerce": 0.38,
         "risque": 2.46,
         "apport": {
@@ -1235,7 +1235,7 @@
           "inflation": -0.52,
           "ton": -0.86,
           "croissance": 0.51,
-          "taux_us": -0.09,
+          "taux_us": -0.15,
           "commerce": 0.07,
           "risque": 0.3
         },
@@ -1357,7 +1357,7 @@
         26.5
       ],
       "echeance": {
-        "heures": 13,
+        "heures": 11,
         "quoi": "Décision de politique monétaire BNS"
       },
       "attendu_5j": -0.043,
@@ -1373,7 +1373,7 @@
       "biais_7j": 57,
       "momentum": -1,
       "long_adj": -1,
-      "fondamental": 2.73,
+      "fondamental": 2.67,
       "technique": 4.8,
       "flux": 0.0,
       "positionnement": -1.2,
@@ -1392,7 +1392,7 @@
         "inflation": -2.79,
         "ton": 0.3,
         "croissance": -0.19,
-        "taux_us": -0.36,
+        "taux_us": -0.63,
         "commerce": 0.94,
         "risque": 2.73,
         "apport": {
@@ -1402,7 +1402,7 @@
           "inflation": -1.01,
           "ton": 0.11,
           "croissance": -0.06,
-          "taux_us": -0.09,
+          "taux_us": -0.15,
           "commerce": 0.17,
           "risque": 0.33
         },
