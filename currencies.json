@@ -1,15 +1,15 @@
 {
-  "generated_at": "9 décembre 2026, 06h05 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-09T06:05:47+00:00",
+  "generated_at": "9 décembre 2026, 19h43 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-09T19:43:24+00:00",
   "currencies": {
     "USD": {
-      "bias": 62,
+      "bias": 61,
       "long_adj": -1,
-      "momentum": 1,
+      "momentum": 0,
       "tilt": "hawkish",
       "cpi_target": 2.0,
       "event_6h": false,
-      "event_1_2d": true,
+      "event_1_2d": false,
       "bank": "Federal Reserve",
       "chief": "Kevin Warsh",
       "rate_previous": "3,50%–3,75%",
@@ -175,19 +175,19 @@
       ]
     },
     "CAD": {
-      "bias": 47,
-      "long_adj": -6,
-      "momentum": 2,
+      "bias": 46,
+      "long_adj": -5,
+      "momentum": 1,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
-      "event_1_2d": true,
+      "event_1_2d": false,
       "bank": "Bank of Canada (BoC)",
       "chief": "Tiff Macklem",
       "rate_previous": "2,50%",
       "rate_current": "2,25%",
       "rate_change_date": "Baisse de 25 pb le 29 octobre 2025 — statu quo depuis, dont le maintien du 2 septembre 2026 (7e consécutif)",
-      "next": "9 décembre 2026 — Décision BdC (taux directeur)",
+      "next": "27 janvier 2027 — Décision BdC + rapport",
       "gdp_previous": "+0,3% (T1 2026, QoQ annualisé)",
       "gdp_current": "+3,3% (T2 2026, QoQ annualisé, publié le 28 août, légèrement sous le consensus de 3,4%)",
       "cpi_previous": "3,0% (juillet 2026)",
@@ -197,16 +197,7 @@
       "speech": "En maintenant le taux le 2 septembre, Tiff Macklem a livré un message neutre assorti d'une inquiétude sur l'inflation. Il constate que l'économie a redémarré après avoir calé, PIB du T2 à 3,3% à l'appui, mais avertit que plus les prix du pétrole et les marges de raffinage resteront élevés, plus le risque de contagion aux prix énergétiques augmentera. Il conserve toute latitude, se disant prêt à ajuster la politique monétaire selon les besoins, dans un contexte compliqué par les nouvelles mesures commerciales américaines.",
       "cycle": "Pause prolongée à 2,25% depuis octobre 2025, sept réunions d'affilée. La Banque se trouve devant une configuration inconfortable : croissance vigoureuse au T2 et inflation au plafond de la fourchette cible plaideraient pour un resserrement, mais le choc tarifaire américain et un marché de l'emploi qui se retourne en août justifient l'attentisme.",
       "move": "hold",
-      "events": [
-        {
-          "date": "9 décembre 2026",
-          "date_iso": "2026-12-09",
-          "time": "14:45 UTC",
-          "name": "Décision BdC (taux directeur)",
-          "forecast": "voir consensus de marché",
-          "previous": "2,25%"
-        }
-      ],
+      "events": [],
       "watch": "IPC de septembre mi-octobre et rapport sur l'emploi du 9 octobre, avant une décision du 28 octobre où le marché reste partagé entre nouveau statu quo et début de resserrement.",
       "sources": [
         "https://www.bankofcanada.ca/2026/09/fad-press-release-2026-09-02/",
@@ -248,7 +239,7 @@
       ]
     },
     "NZD": {
-      "bias": 43,
+      "bias": 44,
       "long_adj": 2,
       "momentum": 1,
       "tilt": "neutral",
