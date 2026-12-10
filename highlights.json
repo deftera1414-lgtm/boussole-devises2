@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-12-10T09:57:36+00:00",
-  "verifie": "10 décembre 2026, 09h57 UTC",
+  "verifie_iso": "2026-12-10T21:39:48+00:00",
+  "verifie": "10 décembre 2026, 21h39 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -339,7 +339,7 @@
       }
     ],
     "nb": 23,
-    "reste": 5,
+    "reste": 1,
     "prochaine": false,
     "en_attente": false
   },
@@ -439,16 +439,28 @@
       "taux": "3,75%–4,00%",
       "ton": "resserrement",
       "biais": 62,
-      "inflation": "3,7% · septembre 2026",
-      "inflation_detail": "3,7% (septembre 2026, FRED)",
+      "inflation": "3,7% · novembre 2026",
+      "inflation_detail": "3,7% (novembre 2026, FRED)",
       "chomage": "4,0% · novembre 2026",
       "chomage_detail": "4,0% (novembre 2026, FRED)",
       "semaine_nb": 8,
-      "semaine_reste": 4,
-      "semaine_penchant": -1.5,
-      "semaine_mot": "nettement défavorable",
+      "semaine_reste": 0,
+      "semaine_penchant": 0,
+      "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "taux directeur, discours, inflation",
       "parutions": [
+        {
+          "famille": "inflation",
+          "libelle": "inflation",
+          "date": "2026-12-10",
+          "date_txt": "10 décembre",
+          "valeur": "3,7% · novembre 2026",
+          "avant": "3,7% · septembre 2026",
+          "variation": "+0,0 pt",
+          "cran": 0.0,
+          "age": 0,
+          "poids": 0.0
+        },
         {
           "famille": "chomage",
           "libelle": "chômage",
@@ -464,9 +476,9 @@
       ],
       "effet": 0.07,
       "effet_mot": "sans effet net",
-      "prochain": "Inflation sous-jacente sur un mois",
-      "prochain_iso": "2026-12-10T13:30:00+00:00",
-      "prochain_txt": "10 décembre"
+      "prochain": "Décision FOMC (Fed)",
+      "prochain_iso": "2027-01-27T12:00:00+00:00",
+      "prochain_txt": "27 janvier"
     },
     {
       "code": "CAD",
