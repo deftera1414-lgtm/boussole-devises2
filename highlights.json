@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-10T21:39:48+00:00",
-  "verifie": "10 décembre 2026, 21h39 UTC",
+  "verifie_iso": "2026-12-11T03:48:36+00:00",
+  "verifie": "11 décembre 2026, 03h48 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
     "titre": "Semaine du 7 au 13 décembre 2026",
     "debut": "2026-12-07",
     "fin": "2026-12-13",
-    "aujourdhui": "2026-12-10",
+    "aujourdhui": "2026-12-11",
     "jours": [
       {
         "iso": "2026-12-07",
@@ -212,8 +212,8 @@
         "nom": "jeudi",
         "num": "10",
         "mois": "déce.",
-        "passe": false,
-        "aujourdhui": true,
+        "passe": true,
+        "aujourdhui": false,
         "evenements": [
           {
             "code": "CHF",
@@ -301,7 +301,7 @@
         "num": "11",
         "mois": "déce.",
         "passe": false,
-        "aujourdhui": false,
+        "aujourdhui": true,
         "evenements": [
           {
             "code": "GBP",
@@ -438,7 +438,7 @@
       "banque": "Federal Reserve",
       "taux": "3,75%–4,00%",
       "ton": "resserrement",
-      "biais": 62,
+      "biais": 63,
       "inflation": "3,7% · novembre 2026",
       "inflation_detail": "3,7% (novembre 2026, FRED)",
       "chomage": "4,0% · novembre 2026",
@@ -458,7 +458,7 @@
           "avant": "3,7% · septembre 2026",
           "variation": "+0,0 pt",
           "cran": 0.0,
-          "age": 0,
+          "age": 1,
           "poids": 0.0
         },
         {
@@ -470,11 +470,11 @@
           "avant": "4,1% · octobre 2026",
           "variation": "-0,1 pt",
           "cran": 0.5,
-          "age": 6,
-          "poids": 0.07
+          "age": 7,
+          "poids": 0.0
         }
       ],
-      "effet": 0.07,
+      "effet": 0.0,
       "effet_mot": "sans effet net",
       "prochain": "Décision FOMC (Fed)",
       "prochain_iso": "2027-01-27T12:00:00+00:00",
