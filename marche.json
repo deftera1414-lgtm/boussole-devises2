@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-11T21:21:13+00:00",
+  "calcule_iso": "2026-12-11T22:41:10+00:00",
   "seance": "2026-12-04",
   "seances": 382,
   "source": "Reserve federale (H.10) via FRED",
@@ -204,7 +204,7 @@
   "devises": {
     "EUR": {
       "biais": 46,
-      "biais_avant": 47,
+      "biais_avant": 46,
       "biais_7j": 48,
       "momentum": 2,
       "long_adj": 1,
@@ -367,7 +367,7 @@
     },
     "GBP": {
       "biais": 55,
-      "biais_avant": 52,
+      "biais_avant": 55,
       "biais_7j": 52,
       "momentum": 1,
       "long_adj": 1,
@@ -530,7 +530,7 @@
     },
     "AUD": {
       "biais": 54,
-      "biais_avant": 52,
+      "biais_avant": 54,
       "biais_7j": 53,
       "momentum": -1,
       "long_adj": 5,
@@ -693,7 +693,7 @@
     },
     "NZD": {
       "biais": 44,
-      "biais_avant": 43,
+      "biais_avant": 44,
       "biais_7j": 45,
       "momentum": 1,
       "long_adj": 2,
@@ -856,7 +856,7 @@
     },
     "USD": {
       "biais": 61,
-      "biais_avant": 63,
+      "biais_avant": 61,
       "biais_7j": 63,
       "momentum": -1,
       "long_adj": -2,
@@ -1019,7 +1019,7 @@
     },
     "CAD": {
       "biais": 44,
-      "biais_avant": 46,
+      "biais_avant": 44,
       "biais_7j": 44,
       "momentum": 1,
       "long_adj": -6,
@@ -1345,7 +1345,7 @@
     },
     "JPY": {
       "biais": 56,
-      "biais_avant": 57,
+      "biais_avant": 56,
       "biais_7j": 57,
       "momentum": -1,
       "long_adj": -1,
