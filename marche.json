@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-13T03:15:42+00:00",
+  "calcule_iso": "2026-12-13T18:22:58+00:00",
   "seance": "2026-12-04",
   "seances": 382,
   "source": "Reserve federale (H.10) via FRED",
@@ -88,36 +88,6 @@
   },
   "convictions": [
     {
-      "paire": "USD/CHF",
-      "ecart": 21,
-      "soutien": 0.67,
-      "attendu_5j": 0.15,
-      "sigma_5j": 1.16,
-      "rapport": 0.13,
-      "score": 14.0,
-      "echeance": null
-    },
-    {
-      "paire": "USD/NZD",
-      "ecart": 17,
-      "soutien": 0.75,
-      "attendu_5j": 0.12,
-      "sigma_5j": 1.18,
-      "rapport": 0.1,
-      "score": 12.8,
-      "echeance": null
-    },
-    {
-      "paire": "USD/CAD",
-      "ecart": 17,
-      "soutien": 0.75,
-      "attendu_5j": 0.11,
-      "sigma_5j": 0.71,
-      "rapport": 0.15,
-      "score": 12.8,
-      "echeance": null
-    },
-    {
       "paire": "JPY/CHF",
       "ecart": 16,
       "soutien": 0.67,
@@ -129,13 +99,55 @@
     },
     {
       "paire": "JPY/NZD",
-      "ecart": 12,
+      "ecart": 11,
       "soutien": 0.67,
-      "attendu_5j": 0.08,
+      "attendu_5j": 0.07,
       "sigma_5j": 1.09,
       "rapport": 0.07,
-      "score": 8.0,
+      "score": 7.3,
       "echeance": null
+    },
+    {
+      "paire": "USD/CHF",
+      "ecart": 18,
+      "soutien": 0.67,
+      "attendu_5j": 0.1,
+      "sigma_5j": 1.16,
+      "rapport": 0.09,
+      "score": 7.2,
+      "echeance": {
+        "code": "USD",
+        "heures": 43,
+        "quoi": "Core Prix à la production sur un mois"
+      }
+    },
+    {
+      "paire": "USD/CAD",
+      "ecart": 15,
+      "soutien": 0.75,
+      "attendu_5j": 0.05,
+      "sigma_5j": 0.71,
+      "rapport": 0.08,
+      "score": 6.8,
+      "echeance": {
+        "code": "USD",
+        "heures": 43,
+        "quoi": "Core Prix à la production sur un mois"
+      }
+    },
+    {
+      "paire": "USD/NZD",
+      "ecart": 13,
+      "soutien": 0.75,
+      "attendu_5j": 0.07,
+      "sigma_5j": 1.18,
+      "rapport": 0.06,
+      "score": 5.8,
+      "echeance": {
+        "code": "USD",
+        "heures": 43,
+        "quoi": "Core Prix à la production sur un mois"
+      }
     }
   ],
   "grappes": [
@@ -207,10 +219,10 @@
       "biais_avant": 46,
       "biais_7j": 48,
       "momentum": 2,
-      "long_adj": 1,
+      "long_adj": 0,
       "fondamental": -0.74,
       "technique": -3.83,
-      "flux": 0.0,
+      "flux": 0.8,
       "positionnement": -0.66,
       "pos_detail": {
         "net_pct": -9.05,
@@ -366,14 +378,14 @@
       }
     },
     "GBP": {
-      "biais": 55,
+      "biais": 54,
       "biais_avant": 55,
       "biais_7j": 52,
-      "momentum": 1,
-      "long_adj": 1,
+      "momentum": 0,
+      "long_adj": 2,
       "fondamental": 0.61,
       "technique": 0.96,
-      "flux": 0.0,
+      "flux": -1.2,
       "positionnement": 3.23,
       "pos_detail": {
         "net_pct": -3.34,
@@ -521,7 +533,11 @@
         56.1,
         66.4
       ],
-      "attendu_5j": 0.016,
+      "echeance": {
+        "heures": 37,
+        "quoi": "Taux de chômage"
+      },
+      "attendu_5j": 0.007,
       "sigma_5j": 0.31,
       "jumelle": {
         "code": "EUR",
@@ -529,14 +545,14 @@
       }
     },
     "AUD": {
-      "biais": 54,
+      "biais": 55,
       "biais_avant": 54,
       "biais_7j": 53,
       "momentum": -1,
-      "long_adj": 5,
+      "long_adj": 4,
       "fondamental": 1.48,
       "technique": -6.29,
-      "flux": 0.0,
+      "flux": 2.4,
       "positionnement": 3.2,
       "pos_detail": {
         "net_pct": -18.58,
@@ -684,7 +700,7 @@
         27.1,
         17.4
       ],
-      "attendu_5j": 0.037,
+      "attendu_5j": 0.046,
       "sigma_5j": 0.91,
       "jumelle": {
         "code": "CHF",
@@ -692,14 +708,14 @@
       }
     },
     "NZD": {
-      "biais": 44,
+      "biais": 45,
       "biais_avant": 44,
       "biais_7j": 45,
-      "momentum": 1,
+      "momentum": 2,
       "long_adj": 2,
       "fondamental": -2.08,
       "technique": -6.23,
-      "flux": 0.0,
+      "flux": 1.2,
       "positionnement": 1.99,
       "pos_detail": {
         "net_pct": -26.1,
@@ -847,7 +863,7 @@
         2.9,
         0.0
       ],
-      "attendu_5j": -0.042,
+      "attendu_5j": -0.035,
       "sigma_5j": 0.69,
       "jumelle": {
         "code": "USD",
@@ -855,14 +871,14 @@
       }
     },
     "USD": {
-      "biais": 61,
+      "biais": 58,
       "biais_avant": 61,
       "biais_7j": 63,
-      "momentum": -1,
-      "long_adj": -2,
+      "momentum": -2,
+      "long_adj": 1,
       "fondamental": 2.92,
       "technique": 8.49,
-      "flux": 0.0,
+      "flux": -4.2,
       "positionnement": 0.43,
       "pos_detail": {
         "net_pct": 22.12,
@@ -1010,7 +1026,11 @@
         100.0,
         98.4
       ],
-      "attendu_5j": 0.076,
+      "echeance": {
+        "heures": 43,
+        "quoi": "Core Prix à la production sur un mois"
+      },
+      "attendu_5j": 0.033,
       "sigma_5j": 0.69,
       "jumelle": {
         "code": "NZD",
@@ -1018,14 +1038,14 @@
       }
     },
     "CAD": {
-      "biais": 44,
+      "biais": 43,
       "biais_avant": 44,
       "biais_7j": 44,
       "momentum": 1,
-      "long_adj": -6,
+      "long_adj": -5,
       "fondamental": -1.72,
       "technique": 6.66,
-      "flux": 0.0,
+      "flux": -1.6,
       "positionnement": -5.01,
       "pos_detail": {
         "net_pct": -29.13,
@@ -1173,7 +1193,11 @@
         90.1,
         100.0
       ],
-      "attendu_5j": -0.03,
+      "echeance": {
+        "heures": 19,
+        "quoi": "Inflation mensuelle"
+      },
+      "attendu_5j": -0.021,
       "sigma_5j": 0.5,
       "jumelle": {
         "code": "NZD",
