@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-12T21:18:41+00:00",
-  "verifie": "12 décembre 2026, 21h18 UTC",
+  "verifie_iso": "2026-12-13T03:15:42+00:00",
+  "verifie": "13 décembre 2026, 03h15 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
     "titre": "Semaine prochaine, du 14 au 20 décembre 2026",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "aujourdhui": "2026-12-12",
+    "aujourdhui": "2026-12-13",
     "jours": [
       {
         "iso": "2026-12-14",
@@ -129,7 +129,7 @@
     "nb": 4,
     "reste": 4,
     "prochaine": true,
-    "en_attente": true
+    "en_attente": false
   },
   "faits": [],
   "devises": [
@@ -246,7 +246,7 @@
           "avant": "3,7% · septembre 2026",
           "variation": "+0,0 pt",
           "cran": 0.0,
-          "age": 2,
+          "age": 3,
           "poids": 0.0
         }
       ],
