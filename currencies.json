@@ -1,10 +1,10 @@
 {
-  "generated_at": "14 décembre 2026, 08h14 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-14T08:14:10+00:00",
+  "generated_at": "14 décembre 2026, 23h57 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-14T23:57:01+00:00",
   "currencies": {
     "USD": {
-      "bias": 58,
-      "long_adj": 1,
+      "bias": 57,
+      "long_adj": 0,
       "momentum": -2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -37,7 +37,7 @@
       ]
     },
     "EUR": {
-      "bias": 46,
+      "bias": 47,
       "long_adj": 0,
       "momentum": 2,
       "tilt": "hawkish",
@@ -161,8 +161,8 @@
       ]
     },
     "CHF": {
-      "bias": 40,
-      "long_adj": -1,
+      "bias": 39,
+      "long_adj": 0,
       "momentum": 4,
       "tilt": "neutral",
       "cpi_target": 2.0,
@@ -202,7 +202,7 @@
       ]
     },
     "CAD": {
-      "bias": 43,
+      "bias": 44,
       "long_adj": -5,
       "momentum": 1,
       "tilt": "neutral",
@@ -234,8 +234,8 @@
       ]
     },
     "AUD": {
-      "bias": 55,
-      "long_adj": 4,
+      "bias": 56,
+      "long_adj": 3,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.5,
@@ -267,7 +267,7 @@
     },
     "NZD": {
       "bias": 45,
-      "long_adj": 2,
+      "long_adj": 1,
       "momentum": 2,
       "tilt": "neutral",
       "cpi_target": 2.0,

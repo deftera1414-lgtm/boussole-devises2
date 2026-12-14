@@ -1,8 +1,8 @@
 {
   "currencies": {
     "USD": {
-      "bias": 58,
-      "long_adj": 1,
+      "bias": 57,
+      "long_adj": 0,
       "momentum": -2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -35,7 +35,7 @@
       ]
     },
     "EUR": {
-      "bias": 46,
+      "bias": 47,
       "long_adj": 0,
       "momentum": 2,
       "tilt": "hawkish",
@@ -159,8 +159,8 @@
       ]
     },
     "CHF": {
-      "bias": 40,
-      "long_adj": -1,
+      "bias": 39,
+      "long_adj": 0,
       "momentum": 4,
       "tilt": "neutral",
       "cpi_target": 2.0,
@@ -200,7 +200,7 @@
       ]
     },
     "CAD": {
-      "bias": 43,
+      "bias": 44,
       "long_adj": -5,
       "momentum": 1,
       "tilt": "neutral",
@@ -232,8 +232,8 @@
       ]
     },
     "AUD": {
-      "bias": 55,
-      "long_adj": 4,
+      "bias": 56,
+      "long_adj": 3,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.5,
@@ -265,7 +265,7 @@
     },
     "NZD": {
       "bias": 45,
-      "long_adj": 2,
+      "long_adj": 1,
       "momentum": 2,
       "tilt": "neutral",
       "cpi_target": 2.0,
@@ -312,7 +312,7 @@
         "event": false
       },
       "long": {
-        "prob": 45,
+        "prob": 46,
         "label": "Neutre"
       }
     },
@@ -369,8 +369,8 @@
         "event": false
       },
       "long": {
-        "prob": 44,
-        "label": "Baissier faible"
+        "prob": 45,
+        "label": "Neutre"
       }
     },
     {
@@ -464,7 +464,7 @@
         "event": false
       },
       "long": {
-        "prob": 54,
+        "prob": 55,
         "label": "Neutre"
       }
     },
@@ -483,7 +483,7 @@
         "event": false
       },
       "long": {
-        "prob": 48,
+        "prob": 50,
         "label": "Neutre"
       }
     },
@@ -497,12 +497,12 @@
         "event": false
       },
       "medium": {
-        "prob": 52,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 59,
+        "prob": 58,
         "label": "Haussier faible"
       }
     },
@@ -578,7 +578,7 @@
         "event": false
       },
       "long": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre"
       }
     },
@@ -668,7 +668,7 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
@@ -687,7 +687,7 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
@@ -730,7 +730,7 @@
         "event": false
       },
       "long": {
-        "prob": 60,
+        "prob": 59,
         "label": "Haussier faible"
       }
     },
@@ -749,7 +749,7 @@
         "event": false
       },
       "long": {
-        "prob": 60,
+        "prob": 59,
         "label": "Haussier faible"
       }
     },
@@ -768,7 +768,7 @@
         "event": false
       },
       "long": {
-        "prob": 52,
+        "prob": 51,
         "label": "Neutre"
       }
     },
@@ -830,5 +830,5 @@
       }
     }
   ],
-  "generated_at": "14 décembre 2026, 08h14 UTC (mise à jour automatique)"
+  "generated_at": "14 décembre 2026, 23h57 UTC (mise à jour automatique)"
 }
