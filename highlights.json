@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-13T20:39:00+00:00",
-  "verifie": "13 décembre 2026, 20h39 UTC",
+  "verifie_iso": "2026-12-14T08:14:36+00:00",
+  "verifie": "14 décembre 2026, 08h14 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
-    "titre": "Semaine prochaine, du 14 au 20 décembre 2026",
+    "titre": "Semaine du 14 au 20 décembre 2026",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "aujourdhui": "2026-12-13",
+    "aujourdhui": "2026-12-14",
     "jours": [
       {
         "iso": "2026-12-14",
@@ -15,7 +15,7 @@
         "num": "14",
         "mois": "déce.",
         "passe": false,
-        "aujourdhui": false,
+        "aujourdhui": true,
         "evenements": [
           {
             "code": "CAD",
@@ -329,7 +329,7 @@
     ],
     "nb": 22,
     "reste": 22,
-    "prochaine": true,
+    "prochaine": false,
     "en_attente": false
   },
   "faits": [],
@@ -447,7 +447,7 @@
           "avant": "3,7% · septembre 2026",
           "variation": "+0,0 pt",
           "cran": 0.0,
-          "age": 3,
+          "age": 4,
           "poids": 0.0
         }
       ],
