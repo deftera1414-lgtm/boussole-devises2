@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-14T23:57:27+00:00",
+  "calcule_iso": "2026-12-15T05:36:38+00:00",
   "seance": "2026-12-11",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -108,16 +108,6 @@
       "echeance": null
     },
     {
-      "paire": "AUD/CHF",
-      "ecart": 17,
-      "soutien": 0.43,
-      "attendu_5j": 0.12,
-      "sigma_5j": 1.26,
-      "rapport": 0.09,
-      "score": 7.3,
-      "echeance": null
-    },
-    {
       "paire": "USD/CHF",
       "ecart": 18,
       "soutien": 0.62,
@@ -127,7 +117,7 @@
       "score": 6.8,
       "echeance": {
         "code": "USD",
-        "heures": 14,
+        "heures": 8,
         "quoi": "Core Prix à la production sur un mois"
       }
     },
@@ -141,8 +131,22 @@
       "score": 5.6,
       "echeance": {
         "code": "USD",
-        "heures": 14,
+        "heures": 8,
         "quoi": "Core Prix à la production sur un mois"
+      }
+    },
+    {
+      "paire": "USD/NZD",
+      "ecart": 12,
+      "soutien": 0.71,
+      "attendu_5j": 0.04,
+      "sigma_5j": 0.97,
+      "rapport": 0.04,
+      "score": 5.1,
+      "echeance": {
+        "code": "NZD",
+        "heures": 40,
+        "quoi": "PIB sur un trimestre"
       }
     }
   ],
@@ -212,7 +216,7 @@
   "devises": {
     "EUR": {
       "biais": 47,
-      "biais_avant": 46,
+      "biais_avant": 47,
       "biais_7j": 46,
       "momentum": 2,
       "long_adj": 0,
@@ -530,7 +534,7 @@
         64.8
       ],
       "echeance": {
-        "heures": 7,
+        "heures": 1,
         "quoi": "Taux de chômage"
       },
       "attendu_5j": 0.008,
@@ -542,7 +546,7 @@
     },
     "AUD": {
       "biais": 56,
-      "biais_avant": 55,
+      "biais_avant": 56,
       "biais_7j": 55,
       "momentum": -1,
       "long_adj": 3,
@@ -696,7 +700,11 @@
         9.7,
         9.5
       ],
-      "attendu_5j": 0.049,
+      "echeance": {
+        "heures": 43,
+        "quoi": "Variation de l'emploi"
+      },
+      "attendu_5j": 0.03,
       "sigma_5j": 0.82,
       "jumelle": {
         "code": "CHF",
@@ -860,7 +868,7 @@
         9.8
       ],
       "echeance": {
-        "heures": 46,
+        "heures": 40,
         "quoi": "PIB sur un trimestre"
       },
       "attendu_5j": -0.016,
@@ -872,7 +880,7 @@
     },
     "USD": {
       "biais": 57,
-      "biais_avant": 58,
+      "biais_avant": 57,
       "biais_7j": 58,
       "momentum": -2,
       "long_adj": 0,
@@ -1027,7 +1035,7 @@
         99.8
       ],
       "echeance": {
-        "heures": 14,
+        "heures": 8,
         "quoi": "Core Prix à la production sur un mois"
       },
       "attendu_5j": 0.025,
@@ -1039,7 +1047,7 @@
     },
     "CAD": {
       "biais": 44,
-      "biais_avant": 43,
+      "biais_avant": 44,
       "biais_7j": 43,
       "momentum": 1,
       "long_adj": -5,
@@ -1202,7 +1210,7 @@
     },
     "CHF": {
       "biais": 39,
-      "biais_avant": 40,
+      "biais_avant": 39,
       "biais_7j": 40,
       "momentum": 4,
       "long_adj": 0,
