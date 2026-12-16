@@ -1,14 +1,14 @@
 {
-  "calcule_iso": "2026-12-16T16:30:28+00:00",
+  "calcule_iso": "2026-12-16T21:54:58+00:00",
   "seance": "2026-12-11",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
   "source_pos": "CFTC — Commitments of Traders, non-commerciaux, futures seuls",
-  "rapport_cot": "2026-12-08",
+  "rapport_cot": "2026-12-14",
   "macro": {
-    "petrole_3m": -13.4,
+    "petrole_3m": -25.0,
     "tension": 2.13,
-    "taux_us_1m": -14
+    "taux_us_1m": -21
   },
   "moteurs": [
     {
@@ -88,68 +88,64 @@
   },
   "convictions": [
     {
+      "paire": "USD/NZD",
+      "ecart": 21,
+      "soutien": 0.56,
+      "attendu_5j": 0.12,
+      "sigma_5j": 0.97,
+      "rapport": 0.13,
+      "score": 11.7,
+      "echeance": null
+    },
+    {
       "paire": "USD/CAD",
-      "ecart": 13,
-      "soutien": 0.62,
-      "attendu_5j": 0.07,
+      "ecart": 17,
+      "soutien": 0.56,
+      "attendu_5j": 0.1,
       "sigma_5j": 0.72,
-      "rapport": 0.1,
-      "score": 8.1,
+      "rapport": 0.14,
+      "score": 9.4,
       "echeance": null
     },
     {
       "paire": "USD/CHF",
-      "ecart": 20,
+      "ecart": 26,
       "soutien": 0.56,
-      "attendu_5j": 0.1,
+      "attendu_5j": 0.13,
       "sigma_5j": 1.02,
-      "rapport": 0.09,
-      "score": 6.7,
+      "rapport": 0.13,
+      "score": 8.7,
       "echeance": {
         "code": "CHF",
-        "heures": 19,
+        "heures": 14,
         "quoi": "Décision BNS (examen trimestriel)"
       }
     },
     {
       "paire": "JPY/CHF",
-      "ecart": 17,
+      "ecart": 16,
       "soutien": 0.56,
-      "attendu_5j": 0.07,
+      "attendu_5j": 0.06,
       "sigma_5j": 0.91,
       "rapport": 0.07,
-      "score": 5.7,
+      "score": 5.3,
       "echeance": {
         "code": "CHF",
-        "heures": 19,
+        "heures": 14,
         "quoi": "Décision BNS (examen trimestriel)"
       }
     },
     {
-      "paire": "USD/NZD",
-      "ecart": 14,
-      "soutien": 0.62,
-      "attendu_5j": 0.07,
-      "sigma_5j": 0.97,
-      "rapport": 0.07,
-      "score": 5.2,
-      "echeance": {
-        "code": "NZD",
-        "heures": 5,
-        "quoi": "PIB sur un trimestre"
-      }
-    },
-    {
-      "paire": "GBP/CHF",
-      "ecart": 17,
+      "paire": "USD/GBP",
+      "ecart": 15,
       "soutien": 0.5,
-      "attendu_5j": 0.05,
+      "attendu_5j": 0.09,
       "sigma_5j": 0.73,
-      "rapport": 0.08,
-      "score": 5.1,
+      "rapport": 0.12,
+      "score": 4.5,
       "echeance": {
         "code": "GBP",
-        "heures": 19,
+        "heures": 14,
         "quoi": "Monetary Policy Summary"
       }
     }
@@ -188,16 +184,16 @@
     },
     "positionnement": {
       "1sem": {
-        "ic": -0.005,
+        "ic": -0.006,
         "n": 640,
         "reussite": 48,
-        "n_nets": 516
+        "n_nets": 515
       },
       "4sem": {
-        "ic": -0.071,
+        "ic": -0.08,
         "n": 152,
-        "reussite": 47,
-        "n_nets": 131
+        "reussite": 44,
+        "n_nets": 126
       }
     },
     "biais_publie": {
@@ -220,19 +216,19 @@
   "devises": {
     "EUR": {
       "biais": 48,
-      "biais_avant": 47,
+      "biais_avant": 48,
       "biais_7j": 46,
       "momentum": 2,
       "long_adj": 0,
-      "fondamental": -0.39,
+      "fondamental": -0.28,
       "technique": -3.13,
       "flux": 0.8,
       "positionnement": -0.66,
       "pos_detail": {
-        "net_pct": -9.05,
-        "place": 24,
-        "var_hebdo": 1.35,
-        "rapport": "2026-12-08",
+        "net_pct": -7.51,
+        "place": 28,
+        "var_hebdo": 1.54,
+        "rapport": "2026-12-14",
         "semaines": 157,
         "relatif": -0.66
       },
@@ -243,8 +239,8 @@
         "inflation": 1.44,
         "ton": 2.1,
         "croissance": 0.8,
-        "taux_us": 0.24,
-        "commerce": 0.5,
+        "taux_us": 0.36,
+        "commerce": 0.92,
         "risque": -0.21,
         "apport": {
           "taux_reel": -2.03,
@@ -253,8 +249,8 @@
           "inflation": 0.52,
           "ton": 0.76,
           "croissance": 0.24,
-          "taux_us": 0.06,
-          "commerce": 0.09,
+          "taux_us": 0.09,
+          "commerce": 0.17,
           "risque": -0.03
         },
         "accord": [
@@ -375,7 +371,7 @@
         12.2
       ],
       "echeance": {
-        "heures": 21,
+        "heures": 15,
         "quoi": "Taux de refinancement BCE"
       },
       "attendu_5j": -0.004,
@@ -386,22 +382,22 @@
       }
     },
     "GBP": {
-      "biais": 56,
-      "biais_avant": 57,
+      "biais": 50,
+      "biais_avant": 56,
       "biais_7j": 54,
       "momentum": 2,
-      "long_adj": 1,
-      "fondamental": 0.73,
+      "long_adj": -2,
+      "fondamental": 0.77,
       "technique": 1.01,
       "flux": 0.8,
-      "positionnement": 3.23,
+      "positionnement": -2.41,
       "pos_detail": {
-        "net_pct": -3.34,
-        "place": 41,
-        "var_hebdo": 9.44,
-        "rapport": "2026-12-08",
+        "net_pct": -3.82,
+        "place": 40,
+        "var_hebdo": -0.48,
+        "rapport": "2026-12-14",
         "semaines": 157,
-        "relatif": 3.23
+        "relatif": -2.41
       },
       "fond_detail": {
         "taux_reel": 3.87,
@@ -410,8 +406,8 @@
         "inflation": 0.18,
         "ton": 0.6,
         "croissance": -0.5,
-        "taux_us": 0.24,
-        "commerce": 0.05,
+        "taux_us": 0.36,
+        "commerce": 0.09,
         "risque": -1.24,
         "apport": {
           "taux_reel": 2.32,
@@ -420,8 +416,8 @@
           "inflation": 0.06,
           "ton": 0.22,
           "croissance": -0.15,
-          "taux_us": 0.06,
-          "commerce": 0.01,
+          "taux_us": 0.09,
+          "commerce": 0.02,
           "risque": -0.15
         },
         "accord": [
@@ -542,10 +538,10 @@
         64.8
       ],
       "echeance": {
-        "heures": 19,
+        "heures": 14,
         "quoi": "Monetary Policy Summary"
       },
-      "attendu_5j": 0.012,
+      "attendu_5j": 0.0,
       "sigma_5j": 0.33,
       "jumelle": {
         "code": "EUR",
@@ -553,22 +549,22 @@
       }
     },
     "AUD": {
-      "biais": 55,
-      "biais_avant": 53,
+      "biais": 53,
+      "biais_avant": 55,
       "biais_7j": 55,
       "momentum": -2,
       "long_adj": 4,
-      "fondamental": 1.49,
+      "fondamental": 1.42,
       "technique": -5.71,
       "flux": 0.8,
-      "positionnement": 3.2,
+      "positionnement": 2.21,
       "pos_detail": {
-        "net_pct": -18.58,
-        "place": 41,
-        "var_hebdo": 15.42,
-        "rapport": "2026-12-08",
+        "net_pct": -16.4,
+        "place": 43,
+        "var_hebdo": 2.18,
+        "rapport": "2026-12-14",
         "semaines": 157,
-        "relatif": 3.2
+        "relatif": 2.21
       },
       "fond_detail": {
         "taux_reel": 3.65,
@@ -577,8 +573,8 @@
         "inflation": -1.46,
         "ton": 0.6,
         "croissance": -0.8,
-        "taux_us": 0.24,
-        "commerce": -0.62,
+        "taux_us": 0.36,
+        "commerce": -1.16,
         "risque": -2.94,
         "apport": {
           "taux_reel": 2.19,
@@ -587,8 +583,8 @@
           "inflation": -0.53,
           "ton": 0.22,
           "croissance": -0.24,
-          "taux_us": 0.06,
-          "commerce": -0.11,
+          "taux_us": 0.09,
+          "commerce": -0.21,
           "risque": -0.35
         },
         "accord": [
@@ -709,10 +705,10 @@
         9.5
       ],
       "echeance": {
-        "heures": 8,
+        "heures": 3,
         "quoi": "Variation de l'emploi"
       },
-      "attendu_5j": 0.025,
+      "attendu_5j": 0.015,
       "sigma_5j": 0.82,
       "jumelle": {
         "code": "CHF",
@@ -720,22 +716,22 @@
       }
     },
     "NZD": {
-      "biais": 45,
+      "biais": 44,
       "biais_avant": 45,
       "biais_7j": 45,
-      "momentum": 2,
+      "momentum": 1,
       "long_adj": 1,
-      "fondamental": -2.29,
+      "fondamental": -2.23,
       "technique": -4.24,
-      "flux": 1.2,
-      "positionnement": 1.99,
+      "flux": 0.0,
+      "positionnement": 1.66,
       "pos_detail": {
-        "net_pct": -26.1,
-        "place": 31,
-        "var_hebdo": 8.68,
-        "rapport": "2026-12-08",
+        "net_pct": -21.93,
+        "place": 35,
+        "var_hebdo": 4.16,
+        "rapport": "2026-12-14",
         "semaines": 157,
-        "relatif": 1.99
+        "relatif": 1.66
       },
       "fond_detail": {
         "taux_reel": -2.88,
@@ -744,8 +740,8 @@
         "inflation": 3.98,
         "ton": -0.9,
         "croissance": -2.1,
-        "taux_us": 0.24,
-        "commerce": 0.16,
+        "taux_us": 0.36,
+        "commerce": 0.3,
         "risque": -3.28,
         "apport": {
           "taux_reel": -1.73,
@@ -754,13 +750,13 @@
           "inflation": 1.43,
           "ton": -0.32,
           "croissance": -0.63,
-          "taux_us": 0.06,
-          "commerce": 0.03,
+          "taux_us": 0.09,
+          "commerce": 0.05,
           "risque": -0.39
         },
         "accord": [
           5,
-          8
+          9
         ]
       },
       "poids": {
@@ -875,11 +871,7 @@
         6.1,
         9.8
       ],
-      "echeance": {
-        "heures": 5,
-        "quoi": "PIB sur un trimestre"
-      },
-      "attendu_5j": -0.016,
+      "attendu_5j": -0.033,
       "sigma_5j": 0.54,
       "jumelle": {
         "code": "JPY",
@@ -887,22 +879,22 @@
       }
     },
     "USD": {
-      "biais": 59,
+      "biais": 65,
       "biais_avant": 59,
       "biais_7j": 58,
       "momentum": -1,
-      "long_adj": -3,
-      "fondamental": 1.86,
+      "long_adj": 0,
+      "fondamental": 1.63,
       "technique": 8.77,
       "flux": 0.0,
-      "positionnement": 0.43,
+      "positionnement": 7.6,
       "pos_detail": {
-        "net_pct": 22.12,
-        "place": 72,
-        "var_hebdo": -1.61,
-        "rapport": "2026-12-08",
+        "net_pct": 33.02,
+        "place": 84,
+        "var_hebdo": 10.91,
+        "rapport": "2026-12-14",
         "semaines": 157,
-        "relatif": 0.43
+        "relatif": 7.6
       },
       "fond_detail": {
         "taux_reel": 2.24,
@@ -911,8 +903,8 @@
         "inflation": 0.42,
         "ton": 2.1,
         "croissance": -0.4,
-        "taux_us": -1.68,
-        "commerce": -0.23,
+        "taux_us": -2.52,
+        "commerce": -0.43,
         "risque": 2.17,
         "apport": {
           "taux_reel": 1.34,
@@ -921,13 +913,13 @@
           "inflation": 0.15,
           "ton": 0.76,
           "croissance": -0.12,
-          "taux_us": -0.4,
-          "commerce": -0.04,
+          "taux_us": -0.6,
+          "commerce": -0.08,
           "risque": 0.26
         },
         "accord": [
           5,
-          8
+          9
         ]
       },
       "poids": {
@@ -1042,7 +1034,7 @@
         100.0,
         99.8
       ],
-      "attendu_5j": 0.053,
+      "attendu_5j": 0.089,
       "sigma_5j": 0.59,
       "jumelle": {
         "code": "NZD",
@@ -1050,22 +1042,22 @@
       }
     },
     "CAD": {
-      "biais": 46,
+      "biais": 48,
       "biais_avant": 46,
       "biais_7j": 43,
       "momentum": 5,
       "long_adj": -6,
-      "fondamental": -1.03,
+      "fondamental": -1.18,
       "technique": 4.82,
       "flux": 2.4,
-      "positionnement": -5.01,
+      "positionnement": -3.23,
       "pos_detail": {
-        "net_pct": -29.13,
-        "place": 39,
-        "var_hebdo": -10.73,
-        "rapport": "2026-12-08",
+        "net_pct": -29.93,
+        "place": 38,
+        "var_hebdo": -0.8,
+        "rapport": "2026-12-14",
         "semaines": 157,
-        "relatif": -5.01
+        "relatif": -3.23
       },
       "fond_detail": {
         "taux_reel": -0.85,
@@ -1074,8 +1066,8 @@
         "inflation": -0.56,
         "ton": -2.4,
         "croissance": 2.0,
-        "taux_us": 0.24,
-        "commerce": -1.18,
+        "taux_us": 0.36,
+        "commerce": -2.2,
         "risque": -1.24,
         "apport": {
           "taux_reel": -0.51,
@@ -1084,8 +1076,8 @@
           "inflation": -0.2,
           "ton": -0.86,
           "croissance": 0.6,
-          "taux_us": 0.06,
-          "commerce": -0.21,
+          "taux_us": 0.09,
+          "commerce": -0.4,
           "risque": -0.15
         },
         "accord": [
@@ -1205,7 +1197,7 @@
         79.5,
         83.6
       ],
-      "attendu_5j": -0.02,
+      "attendu_5j": -0.01,
       "sigma_5j": 0.5,
       "jumelle": {
         "code": "NZD",
@@ -1218,17 +1210,17 @@
       "biais_7j": 40,
       "momentum": 4,
       "long_adj": 0,
-      "fondamental": -3.32,
+      "fondamental": -3.23,
       "technique": -5.16,
       "flux": 0.0,
-      "positionnement": -0.64,
+      "positionnement": -1.21,
       "pos_detail": {
-        "net_pct": -14.48,
-        "place": 75,
-        "var_hebdo": -8.55,
-        "rapport": "2026-12-08",
+        "net_pct": -16.52,
+        "place": 71,
+        "var_hebdo": -2.04,
+        "rapport": "2026-12-14",
         "semaines": 157,
-        "relatif": -0.64
+        "relatif": -1.21
       },
       "fond_detail": {
         "taux_reel": -3.01,
@@ -1237,8 +1229,8 @@
         "inflation": -1.32,
         "ton": -2.4,
         "croissance": 1.6,
-        "taux_us": 0.24,
-        "commerce": 0.38,
+        "taux_us": 0.36,
+        "commerce": 0.72,
         "risque": 3.2,
         "apport": {
           "taux_reel": -1.81,
@@ -1247,8 +1239,8 @@
           "inflation": -0.48,
           "ton": -0.86,
           "croissance": 0.48,
-          "taux_us": 0.06,
-          "commerce": 0.07,
+          "taux_us": 0.09,
+          "commerce": 0.13,
           "risque": 0.38
         },
         "accord": [
@@ -1369,7 +1361,7 @@
         2.1
       ],
       "echeance": {
-        "heures": 19,
+        "heures": 14,
         "quoi": "Décision BNS (examen trimestriel)"
       },
       "attendu_5j": -0.043,
@@ -1380,22 +1372,22 @@
       }
     },
     "JPY": {
-      "biais": 56,
+      "biais": 55,
       "biais_avant": 56,
       "biais_7j": 56,
       "momentum": -1,
-      "long_adj": -1,
-      "fondamental": 2.88,
+      "long_adj": -2,
+      "fondamental": 3.06,
       "technique": 4.31,
       "flux": 0.0,
-      "positionnement": -2.52,
+      "positionnement": -3.96,
       "pos_detail": {
-        "net_pct": 8.83,
-        "place": 60,
-        "var_hebdo": -10.94,
-        "rapport": "2026-12-08",
+        "net_pct": 3.14,
+        "place": 54,
+        "var_hebdo": -5.69,
+        "rapport": "2026-12-14",
         "semaines": 157,
-        "relatif": -2.52
+        "relatif": -3.96
       },
       "fond_detail": {
         "taux_reel": 0.37,
@@ -1404,8 +1396,8 @@
         "inflation": -2.68,
         "ton": 0.3,
         "croissance": -0.6,
-        "taux_us": 0.24,
-        "commerce": 0.94,
+        "taux_us": 0.36,
+        "commerce": 1.76,
         "risque": 3.54,
         "apport": {
           "taux_reel": 0.22,
@@ -1414,8 +1406,8 @@
           "inflation": -0.96,
           "ton": 0.11,
           "croissance": -0.18,
-          "taux_us": 0.06,
-          "commerce": 0.17,
+          "taux_us": 0.09,
+          "commerce": 0.32,
           "risque": 0.42
         },
         "accord": [
@@ -1536,10 +1528,10 @@
         93.0
       ],
       "echeance": {
-        "heures": 35,
+        "heures": 30,
         "quoi": "Taux directeur BoJ"
       },
-      "attendu_5j": 0.024,
+      "attendu_5j": 0.02,
       "sigma_5j": 0.65,
       "jumelle": {
         "code": "NZD",

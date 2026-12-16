@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-12-16T16:30:28+00:00",
-  "verifie": "16 décembre 2026, 16h30 UTC",
+  "verifie_iso": "2026-12-16T21:54:58+00:00",
+  "verifie": "16 décembre 2026, 21h54 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -328,7 +328,7 @@
       }
     ],
     "nb": 22,
-    "reste": 13,
+    "reste": 12,
     "prochaine": false,
     "en_attente": false
   },
@@ -379,7 +379,7 @@
       "banque": "Banque centrale européenne (BCE)",
       "taux": "Taux de dépôt 2,50%",
       "ton": "resserrement",
-      "biais": 47,
+      "biais": 48,
       "inflation": "4,0% · octobre 2026",
       "inflation_detail": "4,0% (octobre 2026, FRED)",
       "chomage": "6,4% · juillet 2026",
@@ -401,7 +401,7 @@
       "banque": "Bank of England (BoE)",
       "taux": "3,75%",
       "ton": "resserrement",
-      "biais": 57,
+      "biais": 56,
       "inflation": "3,1% · août 2026",
       "inflation_detail": "3,1% (août 2026) ; cœur stable à 2,6%, services à 3,4% — le MPC projette environ 3,75% au T4 2026 et légèrement au-dessus de 4% au T1 2027",
       "chomage": "4,6% · août 2026",
@@ -436,7 +436,7 @@
       "banque": "Reserve Bank of Australia (RBA)",
       "taux": "4,35%",
       "ton": "resserrement",
-      "biais": 53,
+      "biais": 55,
       "inflation": "3,5% · juillet 2026",
       "inflation_detail": "3,5% (juillet 2026, IPC mensuel) ; moyenne tronquée inchangée à 3,6%",
       "chomage": "4,9% · octobre 2026",
@@ -477,16 +477,16 @@
       "chomage": "5,7% · juillet 2026",
       "chomage_detail": "5,7% (juillet 2026, FRED)",
       "semaine_nb": 1,
-      "semaine_reste": 1,
-      "semaine_penchant": 1.5,
-      "semaine_mot": "nettement favorable",
+      "semaine_reste": 0,
+      "semaine_penchant": 0,
+      "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "croissance",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "PIB sur un trimestre",
-      "prochain_iso": "2026-12-16T21:45:00+00:00",
-      "prochain_txt": "16 décembre"
+      "prochain": "Décision RBNZ (OCR)",
+      "prochain_iso": "2027-02-10T12:00:00+00:00",
+      "prochain_txt": "10 février"
     },
     {
       "code": "USD",

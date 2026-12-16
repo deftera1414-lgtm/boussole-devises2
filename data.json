@@ -1,8 +1,8 @@
 {
   "currencies": {
     "USD": {
-      "bias": 59,
-      "long_adj": -3,
+      "bias": 65,
+      "long_adj": 0,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -77,8 +77,8 @@
       ]
     },
     "GBP": {
-      "bias": 56,
-      "long_adj": 1,
+      "bias": 50,
+      "long_adj": -2,
       "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -118,8 +118,8 @@
       ]
     },
     "JPY": {
-      "bias": 56,
-      "long_adj": -1,
+      "bias": 55,
+      "long_adj": -2,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -200,7 +200,7 @@
       ]
     },
     "CAD": {
-      "bias": 46,
+      "bias": 48,
       "long_adj": -6,
       "momentum": 5,
       "tilt": "neutral",
@@ -232,7 +232,7 @@
       ]
     },
     "AUD": {
-      "bias": 55,
+      "bias": 53,
       "long_adj": 4,
       "momentum": -2,
       "tilt": "hawkish",
@@ -264,9 +264,9 @@
       ]
     },
     "NZD": {
-      "bias": 45,
+      "bias": 44,
       "long_adj": 1,
-      "momentum": 2,
+      "momentum": 1,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
@@ -307,12 +307,12 @@
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": true
       },
       "long": {
-        "prob": 46,
+        "prob": 50,
         "label": "Neutre"
       }
     },
@@ -331,8 +331,8 @@
         "event": true
       },
       "long": {
-        "prob": 44,
-        "label": "Baissier faible"
+        "prob": 46,
+        "label": "Neutre"
       }
     },
     {
@@ -345,12 +345,12 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": true
       },
       "long": {
-        "prob": 51,
+        "prob": 52,
         "label": "Neutre"
       }
     },
@@ -364,13 +364,13 @@
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 48,
         "label": "Neutre",
         "event": true
       },
       "long": {
-        "prob": 46,
-        "label": "Neutre"
+        "prob": 42,
+        "label": "Baissier faible"
       }
     },
     {
@@ -388,7 +388,7 @@
         "event": true
       },
       "long": {
-        "prob": 54,
+        "prob": 53,
         "label": "Neutre"
       }
     },
@@ -421,12 +421,12 @@
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": true
       },
       "long": {
-        "prob": 46,
+        "prob": 48,
         "label": "Neutre"
       }
     },
@@ -440,12 +440,12 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": true
       },
       "long": {
-        "prob": 49,
+        "prob": 46,
         "label": "Neutre"
       }
     },
@@ -464,8 +464,8 @@
         "event": true
       },
       "long": {
-        "prob": 56,
-        "label": "Haussier faible"
+        "prob": 52,
+        "label": "Neutre"
       }
     },
     {
@@ -478,13 +478,13 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": true
       },
       "long": {
-        "prob": 50,
-        "label": "Neutre"
+        "prob": 42,
+        "label": "Baissier faible"
       }
     },
     {
@@ -497,13 +497,13 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": true
       },
       "long": {
-        "prob": 58,
-        "label": "Haussier faible"
+        "prob": 53,
+        "label": "Neutre"
       }
     },
     {
@@ -516,13 +516,13 @@
         "event": false
       },
       "medium": {
-        "prob": 52,
+        "prob": 51,
         "label": "Neutre",
         "event": true
       },
       "long": {
-        "prob": 59,
-        "label": "Haussier faible"
+        "prob": 54,
+        "label": "Neutre"
       }
     },
     {
@@ -540,7 +540,7 @@
         "event": true
       },
       "long": {
-        "prob": 51,
+        "prob": 48,
         "label": "Neutre"
       }
     },
@@ -573,12 +573,12 @@
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 48,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 52,
+        "prob": 46,
         "label": "Neutre"
       }
     },
@@ -592,12 +592,12 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 60,
+        "prob": 58,
         "label": "Haussier faible"
       }
     },
@@ -616,7 +616,7 @@
         "event": true
       },
       "long": {
-        "prob": 60,
+        "prob": 59,
         "label": "Haussier faible"
       }
     },
@@ -644,18 +644,18 @@
       "base": "NZD",
       "quote": "USD",
       "short": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 48,
+        "prob": 47,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 45,
-        "label": "Neutre"
+        "prob": 40,
+        "label": "Baissier faible"
       }
     },
     {
@@ -668,12 +668,12 @@
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 48,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 53,
+        "prob": 52,
         "label": "Neutre"
       }
     },
@@ -682,7 +682,7 @@
       "base": "NZD",
       "quote": "CHF",
       "short": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
@@ -692,7 +692,7 @@
         "event": true
       },
       "long": {
-        "prob": 54,
+        "prob": 53,
         "label": "Neutre"
       }
     },
@@ -701,7 +701,7 @@
       "base": "NZD",
       "quote": "JPY",
       "short": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
@@ -725,12 +725,12 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 52,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 58,
+        "prob": 62,
         "label": "Haussier faible"
       }
     },
@@ -749,7 +749,7 @@
         "event": true
       },
       "long": {
-        "prob": 58,
+        "prob": 63,
         "label": "Haussier faible"
       }
     },
@@ -763,13 +763,13 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": true
       },
       "long": {
-        "prob": 50,
-        "label": "Neutre"
+        "prob": 56,
+        "label": "Haussier faible"
       }
     },
     {
@@ -787,7 +787,7 @@
         "event": true
       },
       "long": {
-        "prob": 50,
+        "prob": 52,
         "label": "Neutre"
       }
     },
@@ -806,7 +806,7 @@
         "event": true
       },
       "long": {
-        "prob": 42,
+        "prob": 44,
         "label": "Baissier faible"
       }
     },
@@ -825,10 +825,10 @@
         "event": true
       },
       "long": {
-        "prob": 42,
+        "prob": 43,
         "label": "Baissier faible"
       }
     }
   ],
-  "generated_at": "16 décembre 2026, 16h29 UTC (mise à jour automatique)"
+  "generated_at": "16 décembre 2026, 21h54 UTC (mise à jour automatique)"
 }
