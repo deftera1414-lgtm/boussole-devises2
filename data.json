@@ -35,8 +35,8 @@
       ]
     },
     "EUR": {
-      "bias": 47,
-      "long_adj": 1,
+      "bias": 48,
+      "long_adj": 0,
       "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -77,8 +77,8 @@
       ]
     },
     "GBP": {
-      "bias": 57,
-      "long_adj": 0,
+      "bias": 56,
+      "long_adj": 1,
       "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -232,9 +232,9 @@
       ]
     },
     "AUD": {
-      "bias": 53,
-      "long_adj": 6,
-      "momentum": -3,
+      "bias": 55,
+      "long_adj": 4,
+      "momentum": -2,
       "tilt": "hawkish",
       "cpi_target": 2.5,
       "event_6h": false,
@@ -266,7 +266,7 @@
     "NZD": {
       "bias": 45,
       "long_adj": 1,
-      "momentum": 1,
+      "momentum": 2,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
@@ -459,7 +459,7 @@
         "event": false
       },
       "medium": {
-        "prob": 52,
+        "prob": 51,
         "label": "Neutre",
         "event": true
       },
@@ -535,7 +535,7 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": true
       },
@@ -630,7 +630,7 @@
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": true
       },
@@ -644,7 +644,7 @@
       "base": "NZD",
       "quote": "USD",
       "short": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
@@ -682,7 +682,7 @@
       "base": "NZD",
       "quote": "CHF",
       "short": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
@@ -701,7 +701,7 @@
       "base": "NZD",
       "quote": "JPY",
       "short": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
@@ -830,5 +830,5 @@
       }
     }
   ],
-  "generated_at": "16 décembre 2026, 12h51 UTC (mise à jour automatique)"
+  "generated_at": "16 décembre 2026, 16h29 UTC (mise à jour automatique)"
 }
