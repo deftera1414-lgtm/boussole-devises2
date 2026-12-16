@@ -1,9 +1,9 @@
 {
   "currencies": {
     "USD": {
-      "bias": 57,
-      "long_adj": 0,
-      "momentum": -2,
+      "bias": 58,
+      "long_adj": -1,
+      "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
       "event_6h": false,
@@ -35,13 +35,13 @@
       ]
     },
     "EUR": {
-      "bias": 47,
+      "bias": 48,
       "long_adj": 0,
       "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
       "event_6h": false,
-      "event_1_2d": false,
+      "event_1_2d": true,
       "bank": "Banque centrale européenne (BCE)",
       "chief": "Christine Lagarde",
       "rate_previous": "Taux de dépôt 2,25%",
@@ -77,13 +77,13 @@
       ]
     },
     "GBP": {
-      "bias": 54,
-      "long_adj": 2,
-      "momentum": 0,
+      "bias": 56,
+      "long_adj": 1,
+      "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
       "event_6h": false,
-      "event_1_2d": false,
+      "event_1_2d": true,
       "bank": "Bank of England (BoE)",
       "chief": "Andrew Bailey",
       "rate_previous": "4,00%",
@@ -94,8 +94,8 @@
       "gdp_current": "+0,4% QoQ (T2 2026)",
       "cpi_previous": "2,9% (juillet 2026)",
       "cpi_current": "3,1% (août 2026) ; cœur stable à 2,6%, services à 3,4% — le MPC projette environ 3,75% au T4 2026 et légèrement au-dessus de 4% au T1 2027",
-      "unemp_previous": "4,9% (3 mois à juin 2026)",
-      "unemp_current": "4,9% (3 mois à juillet 2026, stable pour la 4e période consécutive ; le consensus attendait 5,0%)",
+      "unemp_previous": "4,7% (juillet 2026, FRED)",
+      "unemp_current": "4,6% (août 2026, FRED)",
       "speech": "Andrew Bailey a maintenu le 17 septembre une ligne prudente, à contre-courant du camp ferme au sein de son propre comité. Il se dit très attentif à l'impact des prix de l'énergie, mais juge la transmission aux prix restée jusqu'ici « assez contenue ». Il a explicitement repoussé les anticipations de marché les plus agressives, déclarant que le comité n'avait pas discuté de relever les taux à quatre reprises. Il conditionne toute baisse future à une désescalade au Moyen-Orient et à un reflux des prix énergétiques.",
       "cycle": "Statu quo prolongé à 3,75% depuis décembre 2025, mais la tension interne s'accentue : trois membres sur neuf votaient déjà pour une hausse le 17 septembre. L'inflation remontée à 3,1%, que le MPC voit dépasser 4% début 2027, pousse le comité vers le resserrement pendant que le gouverneur freine. Aucune baisse n'est envisagée avant une détente énergétique durable.",
       "move": "hold",
@@ -135,8 +135,8 @@
       "gdp_current": "+1,4% (T2 2026, annualisé, 2e estimation du 7 septembre, révisée en hausse depuis +1,1%)",
       "cpi_previous": "1,8% (juillet 2026, IPC core national)",
       "cpi_current": "1,7% (août 2026, IPC core national, sous le consensus de 1,8% — premier ralentissement en quatre mois) ; core-core à 1,9%, au plus haut en trois mois",
-      "unemp_previous": "2,6% (août 2026, FRED)",
-      "unemp_current": "2,5% (septembre 2026, FRED)",
+      "unemp_previous": "2,5% (septembre 2026, FRED)",
+      "unemp_current": "2,5% (octobre 2026, FRED)",
       "speech": "Le communiqué du 18 septembre reste ferme : la BoJ dit vouloir continuer à relever son taux directeur et insiste sur le risque que l'inflation dépasse durablement la cible de 2%. Mais Kazuo Ueda a déçu en conférence de presse, refusant de s'engager (« cela dépend de l'évolution des prix, plusieurs scénarios sont possibles ») et précisant que la politique monétaire n'est pas pilotée pour contrôler le change. Combiné à un vote divisé 7-2, ce ton en retrait a fait reculer le yen malgré la hausse.",
       "cycle": "Normalisation graduelle engagée depuis la sortie des taux négatifs en 2024, portée le 18 septembre à 1,25%, au plus haut depuis trente ans. La tension du moment est que cette hausse intervient alors que l'IPC core reste sous 2% pour le huitième mois consécutif : la BoJ agit sur l'inflation anticipée plutôt que constatée, ce qui explique un comité divisé et un gouverneur réticent à promettre la suite.",
       "move": "hike",
@@ -165,7 +165,7 @@
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
-      "event_1_2d": false,
+      "event_1_2d": true,
       "bank": "Banque nationale suisse (BNS)",
       "chief": "Martin Schlegel",
       "rate_previous": "0,25%",
@@ -200,9 +200,9 @@
       ]
     },
     "CAD": {
-      "bias": 44,
-      "long_adj": -5,
-      "momentum": 1,
+      "bias": 46,
+      "long_adj": -6,
+      "momentum": 5,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
@@ -217,8 +217,8 @@
       "gdp_current": "+3,3% (T2 2026, QoQ annualisé, publié le 28 août, légèrement sous le consensus de 3,4%)",
       "cpi_previous": "3,0% (juillet 2026)",
       "cpi_current": "3,0% (août 2026, stable, tirée par l'essence) — sommet de la fourchette cible 1-3%",
-      "unemp_previous": "6,5% (septembre 2026, FRED)",
-      "unemp_current": "6,7% (octobre 2026, FRED)",
+      "unemp_previous": "6,7% (octobre 2026, FRED)",
+      "unemp_current": "6,4% (novembre 2026, FRED)",
       "speech": "En maintenant le taux le 2 septembre, Tiff Macklem a livré un message neutre assorti d'une inquiétude sur l'inflation. Il constate que l'économie a redémarré après avoir calé, PIB du T2 à 3,3% à l'appui, mais avertit que plus les prix du pétrole et les marges de raffinage resteront élevés, plus le risque de contagion aux prix énergétiques augmentera. Il conserve toute latitude, se disant prêt à ajuster la politique monétaire selon les besoins, dans un contexte compliqué par les nouvelles mesures commerciales américaines.",
       "cycle": "Pause prolongée à 2,25% depuis octobre 2025, sept réunions d'affilée. La Banque se trouve devant une configuration inconfortable : croissance vigoureuse au T2 et inflation au plafond de la fourchette cible plaideraient pour un resserrement, mais le choc tarifaire américain et un marché de l'emploi qui se retourne en août justifient l'attentisme.",
       "move": "hold",
@@ -232,9 +232,9 @@
       ]
     },
     "AUD": {
-      "bias": 56,
-      "long_adj": 3,
-      "momentum": -1,
+      "bias": 55,
+      "long_adj": 4,
+      "momentum": -2,
       "tilt": "hawkish",
       "cpi_target": 2.5,
       "event_6h": false,
@@ -249,8 +249,8 @@
       "gdp_current": "+0,4% QoQ / +2,1% YoY (T2 2026, publié le 2 septembre, au-dessus des attentes mais croissance qualifiée de modérée)",
       "cpi_previous": "3,8% (juin 2026, IPC mensuel)",
       "cpi_current": "3,5% (juillet 2026, IPC mensuel) ; moyenne tronquée inchangée à 3,6%",
-      "unemp_previous": "4,7% (août 2026, FRED)",
-      "unemp_current": "4,7% (septembre 2026, FRED)",
+      "unemp_previous": "4,7% (septembre 2026, FRED)",
+      "unemp_current": "4,9% (octobre 2026, FRED)",
       "speech": "Devant le Parlement le 18 septembre, Michele Bullock a durci le ton : les risques haussiers signalés en août se matérialisent désormais, entre le conflit au Moyen-Orient, le boom de l'intelligence artificielle et des conditions météorologiques extrêmes qui poussent l'énergie, l'agricole et la technologie. Avec une inflation autour de 3,5%, au-dessus de la cible, elle indique que le Board évaluera fin septembre si le resserrement déjà délivré suffira. Elle nuance en citant le ralentissement de la demande intérieure et la détente progressive du marché du travail.",
       "cycle": "Trois hausses en 2026 ont porté le taux à 4,35% en mai, suivi de quatre mois de statu quo à ton ferme. La réunion du 29 septembre est le vrai rendez-vous : le marché y attribue 76 à 80% de probabilité à une hausse vers 4,60%, ce qui serait le plus haut niveau depuis quinze ans, l'inflation au-dessus de la bande cible 2-3% l'emportant sur un chômage qui remonte.",
       "move": "hold",
@@ -309,7 +309,7 @@
       "medium": {
         "prob": 49,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 46,
@@ -326,9 +326,9 @@
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 44,
@@ -347,10 +347,10 @@
       "medium": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre"
       }
     },
@@ -366,10 +366,10 @@
       "medium": {
         "prob": 49,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
-        "prob": 45,
+        "prob": 46,
         "label": "Neutre"
       }
     },
@@ -378,14 +378,14 @@
       "base": "EUR",
       "quote": "CAD",
       "short": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 54,
@@ -404,7 +404,7 @@
       "medium": {
         "prob": 51,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 54,
@@ -423,7 +423,7 @@
       "medium": {
         "prob": 49,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 46,
@@ -435,17 +435,17 @@
       "base": "GBP",
       "quote": "AUD",
       "short": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre"
       }
     },
@@ -461,11 +461,11 @@
       "medium": {
         "prob": 51,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
-        "prob": 55,
-        "label": "Neutre"
+        "prob": 56,
+        "label": "Haussier faible"
       }
     },
     {
@@ -473,14 +473,14 @@
       "base": "GBP",
       "quote": "USD",
       "short": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
       "medium": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 50,
@@ -492,14 +492,14 @@
       "base": "GBP",
       "quote": "CAD",
       "short": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
       "medium": {
         "prob": 51,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 58,
@@ -511,17 +511,17 @@
       "base": "GBP",
       "quote": "CHF",
       "short": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
       "medium": {
         "prob": 52,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
-        "prob": 58,
+        "prob": 59,
         "label": "Haussier faible"
       }
     },
@@ -530,17 +530,17 @@
       "base": "GBP",
       "quote": "JPY",
       "short": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
       "medium": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre"
       }
     },
@@ -573,7 +573,7 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
@@ -587,12 +587,12 @@
       "base": "AUD",
       "quote": "CAD",
       "short": {
-        "prob": 50,
+        "prob": 48,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 52,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
@@ -606,14 +606,14 @@
       "base": "AUD",
       "quote": "CHF",
       "short": {
-        "prob": 49,
+        "prob": 48,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 52,
+        "prob": 51,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 60,
@@ -649,7 +649,7 @@
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 48,
         "label": "Neutre",
         "event": false
       },
@@ -663,17 +663,17 @@
       "base": "NZD",
       "quote": "CAD",
       "short": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 54,
+        "prob": 53,
         "label": "Neutre"
       }
     },
@@ -687,9 +687,9 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 54,
@@ -720,17 +720,17 @@
       "base": "USD",
       "quote": "CAD",
       "short": {
-        "prob": 49,
+        "prob": 48,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 52,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 59,
+        "prob": 58,
         "label": "Haussier faible"
       }
     },
@@ -739,14 +739,14 @@
       "base": "USD",
       "quote": "CHF",
       "short": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
       "medium": {
         "prob": 52,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 59,
@@ -777,14 +777,14 @@
       "base": "CAD",
       "quote": "CHF",
       "short": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 50,
@@ -796,12 +796,12 @@
       "base": "CAD",
       "quote": "JPY",
       "short": {
-        "prob": 50,
+        "prob": 52,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 48,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
@@ -820,9 +820,9 @@
         "event": false
       },
       "medium": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 42,
@@ -830,5 +830,5 @@
       }
     }
   ],
-  "generated_at": "15 décembre 2026, 05h36 UTC (mise à jour automatique)"
+  "generated_at": "16 décembre 2026, 01h30 UTC (mise à jour automatique)"
 }

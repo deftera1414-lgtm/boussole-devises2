@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-15T05:36:38+00:00",
-  "verifie": "15 décembre 2026, 05h36 UTC",
+  "verifie_iso": "2026-12-16T01:30:48+00:00",
+  "verifie": "16 décembre 2026, 01h30 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
     "titre": "Semaine du 14 au 20 décembre 2026",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "aujourdhui": "2026-12-15",
+    "aujourdhui": "2026-12-16",
     "jours": [
       {
         "iso": "2026-12-14",
@@ -58,8 +58,8 @@
         "nom": "mardi",
         "num": "15",
         "mois": "déce.",
-        "passe": false,
-        "aujourdhui": true,
+        "passe": true,
+        "aujourdhui": false,
         "evenements": [
           {
             "code": "GBP",
@@ -103,7 +103,7 @@
         "num": "16",
         "mois": "déce.",
         "passe": false,
-        "aujourdhui": false,
+        "aujourdhui": true,
         "evenements": [
           {
             "code": "GBP",
@@ -328,11 +328,51 @@
       }
     ],
     "nb": 22,
-    "reste": 19,
+    "reste": 16,
     "prochaine": false,
     "en_attente": false
   },
-  "faits": [],
+  "faits": [
+    {
+      "famille": "chomage",
+      "libelle": "chômage",
+      "date": "2026-12-16",
+      "date_txt": "16 décembre",
+      "valeur": "4,6% · août 2026",
+      "avant": "4,9% · juillet 2026",
+      "variation": "-0,3 pt",
+      "cran": 1.5,
+      "age": 0,
+      "poids": 1.5,
+      "code": "GBP"
+    },
+    {
+      "famille": "chomage",
+      "libelle": "chômage",
+      "date": "2026-12-16",
+      "date_txt": "16 décembre",
+      "valeur": "6,4% · novembre 2026",
+      "avant": "6,7% · octobre 2026",
+      "variation": "-0,3 pt",
+      "cran": 1.5,
+      "age": 0,
+      "poids": 1.5,
+      "code": "CAD"
+    },
+    {
+      "famille": "chomage",
+      "libelle": "chômage",
+      "date": "2026-12-16",
+      "date_txt": "16 décembre",
+      "valeur": "4,9% · octobre 2026",
+      "avant": "4,7% · septembre 2026",
+      "variation": "+0,2 pt",
+      "cran": -1.0,
+      "age": 0,
+      "poids": -1.0,
+      "code": "AUD"
+    }
+  ],
   "devises": [
     {
       "code": "EUR",
@@ -364,19 +404,32 @@
       "biais": 54,
       "inflation": "3,1% · août 2026",
       "inflation_detail": "3,1% (août 2026) ; cœur stable à 2,6%, services à 3,4% — le MPC projette environ 3,75% au T4 2026 et légèrement au-dessus de 4% au T1 2027",
-      "chomage": "4,9% · juillet 2026",
-      "chomage_detail": "4,9% (3 mois à juillet 2026, stable pour la 4e période consécutive ; le consensus attendait 5,0%)",
+      "chomage": "4,6% · août 2026",
+      "chomage_detail": "4,6% (août 2026, FRED)",
       "semaine_nb": 5,
-      "semaine_reste": 5,
+      "semaine_reste": 4,
       "semaine_penchant": -1.5,
       "semaine_mot": "nettement défavorable",
       "semaine_resume": "chômage, inflation, taux directeur",
-      "parutions": [],
-      "effet": 0,
-      "effet_mot": "sans effet net",
-      "prochain": "Taux de chômage",
-      "prochain_iso": "2026-12-15T07:00:00+00:00",
-      "prochain_txt": "15 décembre"
+      "parutions": [
+        {
+          "famille": "chomage",
+          "libelle": "chômage",
+          "date": "2026-12-16",
+          "date_txt": "16 décembre",
+          "valeur": "4,6% · août 2026",
+          "avant": "4,9% · juillet 2026",
+          "variation": "-0,3 pt",
+          "cran": 1.5,
+          "age": 0,
+          "poids": 1.5
+        }
+      ],
+      "effet": 1.5,
+      "effet_mot": "nettement favorable",
+      "prochain": "Inflation annuelle",
+      "prochain_iso": "2026-12-16T07:00:00+00:00",
+      "prochain_txt": "16 décembre"
     },
     {
       "code": "AUD",
@@ -386,16 +439,29 @@
       "biais": 56,
       "inflation": "3,5% · juillet 2026",
       "inflation_detail": "3,5% (juillet 2026, IPC mensuel) ; moyenne tronquée inchangée à 3,6%",
-      "chomage": "4,7% · septembre 2026",
-      "chomage_detail": "4,7% (septembre 2026, FRED)",
+      "chomage": "4,9% · octobre 2026",
+      "chomage_detail": "4,9% (octobre 2026, FRED)",
       "semaine_nb": 2,
       "semaine_reste": 2,
       "semaine_penchant": 3.0,
       "semaine_mot": "nettement favorable",
       "semaine_resume": "emploi, chômage",
-      "parutions": [],
-      "effet": 0,
-      "effet_mot": "sans effet net",
+      "parutions": [
+        {
+          "famille": "chomage",
+          "libelle": "chômage",
+          "date": "2026-12-16",
+          "date_txt": "16 décembre",
+          "valeur": "4,9% · octobre 2026",
+          "avant": "4,7% · septembre 2026",
+          "variation": "+0,2 pt",
+          "cran": -1.0,
+          "age": 0,
+          "poids": -1.0
+        }
+      ],
+      "effet": -1.0,
+      "effet_mot": "défavorable",
       "prochain": "Variation de l'emploi",
       "prochain_iso": "2026-12-17T00:30:00+00:00",
       "prochain_txt": "17 décembre"
@@ -433,8 +499,8 @@
       "chomage": "4,0% · novembre 2026",
       "chomage_detail": "4,0% (novembre 2026, FRED)",
       "semaine_nb": 4,
-      "semaine_reste": 4,
-      "semaine_penchant": -4.75,
+      "semaine_reste": 2,
+      "semaine_penchant": -2.25,
       "semaine_mot": "nettement défavorable",
       "semaine_resume": "inflation, ventes au détail",
       "parutions": [
@@ -447,15 +513,15 @@
           "avant": "3,7% · septembre 2026",
           "variation": "+0,0 pt",
           "cran": 0.0,
-          "age": 5,
+          "age": 6,
           "poids": 0.0
         }
       ],
       "effet": 0.0,
       "effet_mot": "sans effet net",
-      "prochain": "Core Prix à la production sur un mois",
-      "prochain_iso": "2026-12-15T13:30:00+00:00",
-      "prochain_txt": "15 décembre"
+      "prochain": "Core Ventes au détail sur un mois",
+      "prochain_iso": "2026-12-16T13:30:00+00:00",
+      "prochain_txt": "16 décembre"
     },
     {
       "code": "CAD",
@@ -465,16 +531,29 @@
       "biais": 44,
       "inflation": "3,0% · août 2026",
       "inflation_detail": "3,0% (août 2026, stable, tirée par l'essence) — sommet de la fourchette cible 1-3%",
-      "chomage": "6,7% · octobre 2026",
-      "chomage_detail": "6,7% (octobre 2026, FRED)",
+      "chomage": "6,4% · novembre 2026",
+      "chomage_detail": "6,4% (novembre 2026, FRED)",
       "semaine_nb": 3,
       "semaine_reste": 0,
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "inflation",
-      "parutions": [],
-      "effet": 0,
-      "effet_mot": "sans effet net",
+      "parutions": [
+        {
+          "famille": "chomage",
+          "libelle": "chômage",
+          "date": "2026-12-16",
+          "date_txt": "16 décembre",
+          "valeur": "6,4% · novembre 2026",
+          "avant": "6,7% · octobre 2026",
+          "variation": "-0,3 pt",
+          "cran": 1.5,
+          "age": 0,
+          "poids": 1.5
+        }
+      ],
+      "effet": 1.5,
+      "effet_mot": "nettement favorable",
       "prochain": "Décision BdC + rapport",
       "prochain_iso": "2027-01-27T12:00:00+00:00",
       "prochain_txt": "27 janvier"
@@ -509,15 +588,28 @@
       "biais": 56,
       "inflation": "1,7% · août 2026",
       "inflation_detail": "1,7% (août 2026, IPC core national, sous le consensus de 1,8% — premier ralentissement en quatre mois) ; core-core à 1,9%, au plus haut en trois mois",
-      "chomage": "2,5% · septembre 2026",
-      "chomage_detail": "2,5% (septembre 2026, FRED)",
+      "chomage": "2,5% · octobre 2026",
+      "chomage_detail": "2,5% (octobre 2026, FRED)",
       "semaine_nb": 3,
       "semaine_reste": 3,
       "semaine_penchant": 0,
       "semaine_mot": "sans effet net",
       "semaine_resume": "taux directeur, discours",
-      "parutions": [],
-      "effet": 0,
+      "parutions": [
+        {
+          "famille": "chomage",
+          "libelle": "chômage",
+          "date": "2026-12-16",
+          "date_txt": "16 décembre",
+          "valeur": "2,5% · octobre 2026",
+          "avant": "2,5% · septembre 2026",
+          "variation": "+0,0 pt",
+          "cran": -0.0,
+          "age": 0,
+          "poids": -0.0
+        }
+      ],
+      "effet": 0.0,
       "effet_mot": "sans effet net",
       "prochain": "Taux directeur BoJ",
       "prochain_iso": "2026-12-18T03:30:00+00:00",

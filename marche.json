@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-15T05:36:38+00:00",
+  "calcule_iso": "2026-12-16T01:30:48+00:00",
   "seance": "2026-12-11",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -7,8 +7,8 @@
   "rapport_cot": "2026-12-08",
   "macro": {
     "petrole_3m": -13.4,
-    "tension": 1.86,
-    "taux_us_1m": 1
+    "tension": 2.04,
+    "taux_us_1m": -14
   },
   "moteurs": [
     {
@@ -88,64 +88,68 @@
   },
   "convictions": [
     {
-      "paire": "JPY/CHF",
-      "ecart": 17,
-      "soutien": 0.62,
-      "attendu_5j": 0.11,
-      "sigma_5j": 0.91,
-      "rapport": 0.12,
-      "score": 10.6,
-      "echeance": null
-    },
-    {
       "paire": "JPY/CAD",
-      "ecart": 12,
-      "soutien": 0.75,
-      "attendu_5j": 0.07,
+      "ecart": 10,
+      "soutien": 0.67,
+      "attendu_5j": 0.06,
       "sigma_5j": 0.82,
-      "rapport": 0.08,
-      "score": 9.0,
+      "rapport": 0.07,
+      "score": 6.7,
       "echeance": null
     },
     {
       "paire": "USD/CHF",
-      "ecart": 18,
-      "soutien": 0.62,
-      "attendu_5j": 0.1,
+      "ecart": 19,
+      "soutien": 0.56,
+      "attendu_5j": 0.07,
       "sigma_5j": 1.02,
-      "rapport": 0.09,
-      "score": 6.8,
+      "rapport": 0.07,
+      "score": 6.3,
       "echeance": {
         "code": "USD",
-        "heures": 8,
-        "quoi": "Core Prix à la production sur un mois"
+        "heures": 12,
+        "quoi": "Core Ventes au détail sur un mois"
       }
     },
     {
-      "paire": "USD/CAD",
-      "ecart": 13,
-      "soutien": 0.71,
-      "attendu_5j": 0.06,
-      "sigma_5j": 0.72,
-      "rapport": 0.08,
-      "score": 5.6,
+      "paire": "JPY/CHF",
+      "ecart": 17,
+      "soutien": 0.56,
+      "attendu_5j": 0.08,
+      "sigma_5j": 0.91,
+      "rapport": 0.09,
+      "score": 5.7,
       "echeance": {
-        "code": "USD",
-        "heures": 8,
-        "quoi": "Core Prix à la production sur un mois"
+        "code": "CHF",
+        "heures": 34,
+        "quoi": "Décision BNS (examen trimestriel)"
+      }
+    },
+    {
+      "paire": "GBP/CHF",
+      "ecart": 17,
+      "soutien": 0.5,
+      "attendu_5j": 0.05,
+      "sigma_5j": 0.73,
+      "rapport": 0.08,
+      "score": 5.1,
+      "echeance": {
+        "code": "GBP",
+        "heures": 5,
+        "quoi": "Inflation annuelle"
       }
     },
     {
       "paire": "USD/NZD",
-      "ecart": 12,
-      "soutien": 0.71,
+      "ecart": 13,
+      "soutien": 0.62,
       "attendu_5j": 0.04,
       "sigma_5j": 0.97,
-      "rapport": 0.04,
-      "score": 5.1,
+      "rapport": 0.05,
+      "score": 4.9,
       "echeance": {
         "code": "NZD",
-        "heures": 40,
+        "heures": 20,
         "quoi": "PIB sur un trimestre"
       }
     }
@@ -215,12 +219,12 @@
   },
   "devises": {
     "EUR": {
-      "biais": 47,
+      "biais": 48,
       "biais_avant": 47,
       "biais_7j": 46,
       "momentum": 2,
       "long_adj": 0,
-      "fondamental": -0.41,
+      "fondamental": -0.39,
       "technique": -3.13,
       "flux": 0.8,
       "positionnement": -0.66,
@@ -238,24 +242,24 @@
         "valeur": -0.85,
         "inflation": 1.44,
         "ton": 2.1,
-        "croissance": 0.91,
-        "taux_us": -0.02,
+        "croissance": 0.8,
+        "taux_us": 0.24,
         "commerce": 0.5,
-        "risque": -0.19,
+        "risque": -0.2,
         "apport": {
           "taux_reel": -2.03,
           "impulsion": 0.31,
           "valeur": -0.3,
           "inflation": 0.52,
           "ton": 0.76,
-          "croissance": 0.27,
-          "taux_us": -0.0,
+          "croissance": 0.24,
+          "taux_us": 0.06,
           "commerce": 0.09,
           "risque": -0.02
         },
         "accord": [
           2,
-          7
+          8
         ]
       },
       "poids": {
@@ -370,7 +374,11 @@
         17.9,
         12.2
       ],
-      "attendu_5j": -0.011,
+      "echeance": {
+        "heures": 36,
+        "quoi": "Taux de refinancement BCE"
+      },
+      "attendu_5j": -0.004,
       "sigma_5j": 0.35,
       "jumelle": {
         "code": "GBP",
@@ -378,14 +386,14 @@
       }
     },
     "GBP": {
-      "biais": 54,
+      "biais": 56,
       "biais_avant": 54,
       "biais_7j": 54,
-      "momentum": 0,
-      "long_adj": 2,
-      "fondamental": 0.63,
+      "momentum": 2,
+      "long_adj": 1,
+      "fondamental": 0.74,
       "technique": 1.01,
-      "flux": -1.2,
+      "flux": 1.2,
       "positionnement": 3.23,
       "pos_detail": {
         "net_pct": -3.34,
@@ -401,24 +409,24 @@
         "valeur": -2.76,
         "inflation": 0.18,
         "ton": 0.6,
-        "croissance": -0.69,
-        "taux_us": -0.02,
+        "croissance": -0.5,
+        "taux_us": 0.24,
         "commerce": 0.05,
-        "risque": -1.08,
+        "risque": -1.18,
         "apport": {
           "taux_reel": 2.32,
           "impulsion": -0.65,
           "valeur": -0.99,
           "inflation": 0.06,
           "ton": 0.22,
-          "croissance": -0.21,
-          "taux_us": -0.0,
+          "croissance": -0.15,
+          "taux_us": 0.06,
           "commerce": 0.01,
-          "risque": -0.13
+          "risque": -0.14
         },
         "accord": [
-          3,
-          7
+          4,
+          8
         ]
       },
       "poids": {
@@ -534,10 +542,10 @@
         64.8
       ],
       "echeance": {
-        "heures": 1,
-        "quoi": "Taux de chômage"
+        "heures": 5,
+        "quoi": "Inflation annuelle"
       },
-      "attendu_5j": 0.008,
+      "attendu_5j": 0.012,
       "sigma_5j": 0.33,
       "jumelle": {
         "code": "EUR",
@@ -545,14 +553,14 @@
       }
     },
     "AUD": {
-      "biais": 56,
+      "biais": 55,
       "biais_avant": 56,
       "biais_7j": 55,
-      "momentum": -1,
-      "long_adj": 3,
-      "fondamental": 1.68,
+      "momentum": -2,
+      "long_adj": 4,
+      "fondamental": 1.5,
       "technique": -5.71,
-      "flux": 2.4,
+      "flux": 0.8,
       "positionnement": 3.2,
       "pos_detail": {
         "net_pct": -18.58,
@@ -568,24 +576,24 @@
         "valeur": -2.83,
         "inflation": -1.46,
         "ton": 0.6,
-        "croissance": -0.09,
-        "taux_us": -0.02,
+        "croissance": -0.8,
+        "taux_us": 0.24,
         "commerce": -0.62,
-        "risque": -2.57,
+        "risque": -2.81,
         "apport": {
           "taux_reel": 2.19,
           "impulsion": 1.27,
           "valeur": -1.02,
           "inflation": -0.53,
           "ton": 0.22,
-          "croissance": -0.03,
-          "taux_us": -0.0,
+          "croissance": -0.24,
+          "taux_us": 0.06,
           "commerce": -0.11,
-          "risque": -0.31
+          "risque": -0.34
         },
         "accord": [
-          3,
-          7
+          4,
+          9
         ]
       },
       "poids": {
@@ -701,10 +709,10 @@
         9.5
       ],
       "echeance": {
-        "heures": 43,
+        "heures": 23,
         "quoi": "Variation de l'emploi"
       },
-      "attendu_5j": 0.03,
+      "attendu_5j": 0.025,
       "sigma_5j": 0.82,
       "jumelle": {
         "code": "CHF",
@@ -717,7 +725,7 @@
       "biais_7j": 45,
       "momentum": 2,
       "long_adj": 1,
-      "fondamental": -2.26,
+      "fondamental": -2.27,
       "technique": -4.24,
       "flux": 1.2,
       "positionnement": 1.99,
@@ -735,24 +743,24 @@
         "valeur": 1.37,
         "inflation": 3.98,
         "ton": -0.9,
-        "croissance": -1.99,
-        "taux_us": -0.02,
+        "croissance": -2.1,
+        "taux_us": 0.24,
         "commerce": 0.16,
-        "risque": -2.87,
+        "risque": -3.13,
         "apport": {
           "taux_reel": -1.73,
           "impulsion": -1.22,
           "valeur": 0.49,
           "inflation": 1.43,
           "ton": -0.32,
-          "croissance": -0.6,
-          "taux_us": -0.0,
+          "croissance": -0.63,
+          "taux_us": 0.06,
           "commerce": 0.03,
-          "risque": -0.34
+          "risque": -0.38
         },
         "accord": [
           5,
-          7
+          8
         ]
       },
       "poids": {
@@ -868,7 +876,7 @@
         9.8
       ],
       "echeance": {
-        "heures": 40,
+        "heures": 20,
         "quoi": "PIB sur un trimestre"
       },
       "attendu_5j": -0.016,
@@ -879,14 +887,14 @@
       }
     },
     "USD": {
-      "biais": 57,
+      "biais": 58,
       "biais_avant": 57,
       "biais_7j": 58,
-      "momentum": -2,
-      "long_adj": 0,
-      "fondamental": 2.3,
+      "momentum": -1,
+      "long_adj": -1,
+      "fondamental": 1.85,
       "technique": 8.77,
-      "flux": -3.8,
+      "flux": -1.8,
       "positionnement": 0.43,
       "pos_detail": {
         "net_pct": 22.12,
@@ -902,24 +910,24 @@
         "valeur": -2.16,
         "inflation": 0.42,
         "ton": 2.1,
-        "croissance": -0.29,
-        "taux_us": 0.12,
+        "croissance": -0.4,
+        "taux_us": -1.68,
         "commerce": -0.23,
-        "risque": 1.9,
+        "risque": 2.08,
         "apport": {
           "taux_reel": 1.34,
           "impulsion": 0.7,
           "valeur": -0.78,
           "inflation": 0.15,
           "ton": 0.76,
-          "croissance": -0.09,
-          "taux_us": 0.03,
+          "croissance": -0.12,
+          "taux_us": -0.4,
           "commerce": -0.04,
-          "risque": 0.23
+          "risque": 0.25
         },
         "accord": [
           5,
-          7
+          8
         ]
       },
       "poids": {
@@ -1035,10 +1043,10 @@
         99.8
       ],
       "echeance": {
-        "heures": 8,
-        "quoi": "Core Prix à la production sur un mois"
+        "heures": 12,
+        "quoi": "Core Ventes au détail sur un mois"
       },
-      "attendu_5j": 0.025,
+      "attendu_5j": 0.028,
       "sigma_5j": 0.59,
       "jumelle": {
         "code": "NZD",
@@ -1046,14 +1054,14 @@
       }
     },
     "CAD": {
-      "biais": 44,
+      "biais": 46,
       "biais_avant": 44,
       "biais_7j": 43,
-      "momentum": 1,
-      "long_adj": -5,
-      "fondamental": -1.49,
+      "momentum": 5,
+      "long_adj": -6,
+      "fondamental": -1.02,
       "technique": 4.82,
-      "flux": 0.0,
+      "flux": 2.4,
       "positionnement": -5.01,
       "pos_detail": {
         "net_pct": -29.13,
@@ -1069,24 +1077,24 @@
         "valeur": 1.43,
         "inflation": -0.56,
         "ton": -2.4,
-        "croissance": 0.61,
-        "taux_us": -0.02,
+        "croissance": 2.0,
+        "taux_us": 0.24,
         "commerce": -1.18,
-        "risque": -1.08,
+        "risque": -1.18,
         "apport": {
           "taux_reel": -0.51,
           "impulsion": -0.26,
           "valeur": 0.52,
           "inflation": -0.2,
           "ton": -0.86,
-          "croissance": 0.18,
-          "taux_us": -0.0,
+          "croissance": 0.6,
+          "taux_us": 0.06,
           "commerce": -0.21,
-          "risque": -0.13
+          "risque": -0.14
         },
         "accord": [
           6,
-          8
+          9
         ]
       },
       "poids": {
@@ -1201,7 +1209,7 @@
         79.5,
         83.6
       ],
-      "attendu_5j": -0.03,
+      "attendu_5j": -0.02,
       "sigma_5j": 0.5,
       "jumelle": {
         "code": "NZD",
@@ -1214,7 +1222,7 @@
       "biais_7j": 40,
       "momentum": 4,
       "long_adj": 0,
-      "fondamental": -3.4,
+      "fondamental": -3.34,
       "technique": -5.16,
       "flux": 0.0,
       "positionnement": -0.64,
@@ -1232,24 +1240,24 @@
         "valeur": -0.38,
         "inflation": -1.32,
         "ton": -2.4,
-        "croissance": 1.71,
-        "taux_us": -0.02,
+        "croissance": 1.6,
+        "taux_us": 0.24,
         "commerce": 0.38,
-        "risque": 2.8,
+        "risque": 3.05,
         "apport": {
           "taux_reel": -1.81,
           "impulsion": -1.03,
           "valeur": -0.14,
           "inflation": -0.48,
           "ton": -0.86,
-          "croissance": 0.51,
-          "taux_us": -0.0,
+          "croissance": 0.48,
+          "taux_us": 0.06,
           "commerce": 0.07,
-          "risque": 0.34
+          "risque": 0.37
         },
         "accord": [
           5,
-          8
+          9
         ]
       },
       "poids": {
@@ -1364,7 +1372,11 @@
         0.0,
         2.1
       ],
-      "attendu_5j": -0.071,
+      "echeance": {
+        "heures": 34,
+        "quoi": "Décision BNS (examen trimestriel)"
+      },
+      "attendu_5j": -0.043,
       "sigma_5j": 0.65,
       "jumelle": {
         "code": "AUD",
@@ -1377,7 +1389,7 @@
       "biais_7j": 56,
       "momentum": -1,
       "long_adj": -1,
-      "fondamental": 2.89,
+      "fondamental": 2.86,
       "technique": 4.31,
       "flux": 0.0,
       "positionnement": -2.52,
@@ -1395,24 +1407,24 @@
         "valeur": 6,
         "inflation": -2.68,
         "ton": 0.3,
-        "croissance": -0.19,
-        "taux_us": -0.02,
+        "croissance": -0.6,
+        "taux_us": 0.24,
         "commerce": 0.94,
-        "risque": 3.09,
+        "risque": 3.38,
         "apport": {
           "taux_reel": 0.22,
           "impulsion": 0.89,
           "valeur": 2.16,
           "inflation": -0.96,
           "ton": 0.11,
-          "croissance": -0.06,
-          "taux_us": -0.0,
+          "croissance": -0.18,
+          "taux_us": 0.06,
           "commerce": 0.17,
-          "risque": 0.37
+          "risque": 0.41
         },
         "accord": [
-          6,
-          8
+          7,
+          9
         ]
       },
       "poids": {
