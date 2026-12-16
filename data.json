@@ -1,8 +1,8 @@
 {
   "currencies": {
     "USD": {
-      "bias": 58,
-      "long_adj": -1,
+      "bias": 59,
+      "long_adj": -3,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -35,8 +35,8 @@
       ]
     },
     "EUR": {
-      "bias": 48,
-      "long_adj": 0,
+      "bias": 47,
+      "long_adj": 1,
       "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -77,8 +77,8 @@
       ]
     },
     "GBP": {
-      "bias": 56,
-      "long_adj": 1,
+      "bias": 57,
+      "long_adj": 0,
       "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -124,7 +124,7 @@
       "tilt": "hawkish",
       "cpi_target": 2.0,
       "event_6h": false,
-      "event_1_2d": false,
+      "event_1_2d": true,
       "bank": "Bank of Japan (BoJ)",
       "chief": "Kazuo Ueda",
       "rate_previous": "1,00%",
@@ -232,9 +232,9 @@
       ]
     },
     "AUD": {
-      "bias": 55,
-      "long_adj": 4,
-      "momentum": -2,
+      "bias": 53,
+      "long_adj": 6,
+      "momentum": -3,
       "tilt": "hawkish",
       "cpi_target": 2.5,
       "event_6h": false,
@@ -266,7 +266,7 @@
     "NZD": {
       "bias": 45,
       "long_adj": 1,
-      "momentum": 2,
+      "momentum": 1,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
@@ -459,7 +459,7 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 52,
         "label": "Neutre",
         "event": true
       },
@@ -535,7 +535,7 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": true
       },
@@ -578,7 +578,7 @@
         "event": false
       },
       "long": {
-        "prob": 51,
+        "prob": 52,
         "label": "Neutre"
       }
     },
@@ -630,9 +630,9 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 52,
@@ -644,7 +644,7 @@
       "base": "NZD",
       "quote": "USD",
       "short": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
@@ -654,8 +654,8 @@
         "event": false
       },
       "long": {
-        "prob": 44,
-        "label": "Baissier faible"
+        "prob": 45,
+        "label": "Neutre"
       }
     },
     {
@@ -682,7 +682,7 @@
       "base": "NZD",
       "quote": "CHF",
       "short": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
@@ -701,14 +701,14 @@
       "base": "NZD",
       "quote": "JPY",
       "short": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
       "medium": {
         "prob": 49,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 46,
@@ -749,7 +749,7 @@
         "event": true
       },
       "long": {
-        "prob": 59,
+        "prob": 58,
         "label": "Haussier faible"
       }
     },
@@ -765,10 +765,10 @@
       "medium": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre"
       }
     },
@@ -803,7 +803,7 @@
       "medium": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "long": {
         "prob": 42,
@@ -830,5 +830,5 @@
       }
     }
   ],
-  "generated_at": "16 décembre 2026, 01h45 UTC (mise à jour automatique)"
+  "generated_at": "16 décembre 2026, 12h51 UTC (mise à jour automatique)"
 }

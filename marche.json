@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-16T01:45:49+00:00",
+  "calcule_iso": "2026-12-16T12:51:53+00:00",
   "seance": "2026-12-11",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -88,69 +88,65 @@
   },
   "convictions": [
     {
-      "paire": "JPY/CAD",
-      "ecart": 10,
-      "soutien": 0.67,
-      "attendu_5j": 0.06,
-      "sigma_5j": 0.82,
-      "rapport": 0.07,
-      "score": 6.7,
+      "paire": "USD/NZD",
+      "ecart": 14,
+      "soutien": 0.62,
+      "attendu_5j": 0.08,
+      "sigma_5j": 0.97,
+      "rapport": 0.08,
+      "score": 8.8,
+      "echeance": null
+    },
+    {
+      "paire": "USD/CAD",
+      "ecart": 13,
+      "soutien": 0.62,
+      "attendu_5j": 0.07,
+      "sigma_5j": 0.72,
+      "rapport": 0.1,
+      "score": 8.1,
       "echeance": null
     },
     {
       "paire": "USD/CHF",
-      "ecart": 19,
+      "ecart": 20,
       "soutien": 0.56,
-      "attendu_5j": 0.07,
+      "attendu_5j": 0.1,
       "sigma_5j": 1.02,
-      "rapport": 0.07,
-      "score": 6.3,
+      "rapport": 0.09,
+      "score": 6.7,
       "echeance": {
-        "code": "USD",
-        "heures": 12,
-        "quoi": "Core Ventes au détail sur un mois"
+        "code": "CHF",
+        "heures": 23,
+        "quoi": "Décision BNS (examen trimestriel)"
       }
     },
     {
       "paire": "JPY/CHF",
       "ecart": 17,
       "soutien": 0.56,
-      "attendu_5j": 0.08,
+      "attendu_5j": 0.07,
       "sigma_5j": 0.91,
-      "rapport": 0.09,
+      "rapport": 0.07,
       "score": 5.7,
       "echeance": {
         "code": "CHF",
-        "heures": 34,
+        "heures": 23,
         "quoi": "Décision BNS (examen trimestriel)"
       }
     },
     {
       "paire": "GBP/CHF",
-      "ecart": 17,
+      "ecart": 18,
       "soutien": 0.5,
-      "attendu_5j": 0.05,
+      "attendu_5j": 0.06,
       "sigma_5j": 0.73,
       "rapport": 0.08,
-      "score": 5.1,
+      "score": 5.4,
       "echeance": {
         "code": "GBP",
-        "heures": 5,
-        "quoi": "Inflation annuelle"
-      }
-    },
-    {
-      "paire": "USD/NZD",
-      "ecart": 13,
-      "soutien": 0.62,
-      "attendu_5j": 0.04,
-      "sigma_5j": 0.97,
-      "rapport": 0.05,
-      "score": 4.9,
-      "echeance": {
-        "code": "NZD",
-        "heures": 20,
-        "quoi": "PIB sur un trimestre"
+        "heures": 23,
+        "quoi": "Décision BoE (Bank Rate)"
       }
     }
   ],
@@ -219,14 +215,14 @@
   },
   "devises": {
     "EUR": {
-      "biais": 48,
+      "biais": 47,
       "biais_avant": 48,
       "biais_7j": 46,
       "momentum": 2,
-      "long_adj": 0,
+      "long_adj": 1,
       "fondamental": -0.39,
       "technique": -3.13,
-      "flux": 0.8,
+      "flux": 0.0,
       "positionnement": -0.66,
       "pos_detail": {
         "net_pct": -9.05,
@@ -375,10 +371,10 @@
         12.2
       ],
       "echeance": {
-        "heures": 35,
-        "quoi": "Taux de refinancement BCE"
+        "heures": 23,
+        "quoi": "Décision BCE + projections"
       },
-      "attendu_5j": -0.004,
+      "attendu_5j": -0.006,
       "sigma_5j": 0.35,
       "jumelle": {
         "code": "GBP",
@@ -386,14 +382,14 @@
       }
     },
     "GBP": {
-      "biais": 56,
+      "biais": 57,
       "biais_avant": 56,
       "biais_7j": 54,
       "momentum": 2,
-      "long_adj": 1,
+      "long_adj": 0,
       "fondamental": 0.74,
       "technique": 1.01,
-      "flux": 1.2,
+      "flux": 2.4,
       "positionnement": 3.23,
       "pos_detail": {
         "net_pct": -3.34,
@@ -542,10 +538,10 @@
         64.8
       ],
       "echeance": {
-        "heures": 5,
-        "quoi": "Inflation annuelle"
+        "heures": 23,
+        "quoi": "Décision BoE (Bank Rate)"
       },
-      "attendu_5j": 0.012,
+      "attendu_5j": 0.014,
       "sigma_5j": 0.33,
       "jumelle": {
         "code": "EUR",
@@ -553,14 +549,14 @@
       }
     },
     "AUD": {
-      "biais": 55,
+      "biais": 53,
       "biais_avant": 55,
       "biais_7j": 55,
-      "momentum": -2,
-      "long_adj": 4,
+      "momentum": -3,
+      "long_adj": 6,
       "fondamental": 1.5,
       "technique": -5.71,
-      "flux": 0.8,
+      "flux": -1.6,
       "positionnement": 3.2,
       "pos_detail": {
         "net_pct": -18.58,
@@ -708,10 +704,6 @@
         9.7,
         9.5
       ],
-      "echeance": {
-        "heures": 23,
-        "quoi": "Variation de l'emploi"
-      },
       "attendu_5j": 0.025,
       "sigma_5j": 0.82,
       "jumelle": {
@@ -723,11 +715,11 @@
       "biais": 45,
       "biais_avant": 45,
       "biais_7j": 45,
-      "momentum": 2,
+      "momentum": 1,
       "long_adj": 1,
       "fondamental": -2.27,
       "technique": -4.24,
-      "flux": 1.2,
+      "flux": 0.0,
       "positionnement": 1.99,
       "pos_detail": {
         "net_pct": -26.1,
@@ -875,11 +867,7 @@
         6.1,
         9.8
       ],
-      "echeance": {
-        "heures": 20,
-        "quoi": "PIB sur un trimestre"
-      },
-      "attendu_5j": -0.016,
+      "attendu_5j": -0.027,
       "sigma_5j": 0.54,
       "jumelle": {
         "code": "JPY",
@@ -887,14 +875,14 @@
       }
     },
     "USD": {
-      "biais": 58,
+      "biais": 59,
       "biais_avant": 58,
       "biais_7j": 58,
       "momentum": -1,
-      "long_adj": -1,
+      "long_adj": -3,
       "fondamental": 1.85,
       "technique": 8.77,
-      "flux": -1.8,
+      "flux": 0.0,
       "positionnement": 0.43,
       "pos_detail": {
         "net_pct": 22.12,
@@ -1042,11 +1030,7 @@
         100.0,
         99.8
       ],
-      "echeance": {
-        "heures": 12,
-        "quoi": "Core Ventes au détail sur un mois"
-      },
-      "attendu_5j": 0.028,
+      "attendu_5j": 0.053,
       "sigma_5j": 0.59,
       "jumelle": {
         "code": "NZD",
@@ -1373,7 +1357,7 @@
         2.1
       ],
       "echeance": {
-        "heures": 34,
+        "heures": 23,
         "quoi": "Décision BNS (examen trimestriel)"
       },
       "attendu_5j": -0.043,
@@ -1539,7 +1523,11 @@
         91.4,
         93.0
       ],
-      "attendu_5j": 0.039,
+      "echeance": {
+        "heures": 47,
+        "quoi": "Décision BoJ (call rate)"
+      },
+      "attendu_5j": 0.024,
       "sigma_5j": 0.65,
       "jumelle": {
         "code": "NZD",
