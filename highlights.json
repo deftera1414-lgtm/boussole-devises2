@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-12-17T10:29:01+00:00",
-  "verifie": "17 décembre 2026, 10h29 UTC",
+  "verifie_iso": "2026-12-17T12:06:53+00:00",
+  "verifie": "17 décembre 2026, 12h06 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -317,7 +317,7 @@
       }
     ],
     "nb": 21,
-    "reste": 9,
+    "reste": 6,
     "prochaine": false,
     "en_attente": false
   },
@@ -396,9 +396,9 @@
       "chomage": "4,6% · août 2026",
       "chomage_detail": "4,6% (août 2026, FRED)",
       "semaine_nb": 5,
-      "semaine_reste": 3,
-      "semaine_penchant": -2.0,
-      "semaine_mot": "nettement défavorable",
+      "semaine_reste": 0,
+      "semaine_penchant": 0,
+      "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "chômage, inflation, taux directeur",
       "parutions": [
         {
@@ -416,9 +416,9 @@
       ],
       "effet": 1.29,
       "effet_mot": "favorable",
-      "prochain": "Monetary Policy Summary",
-      "prochain_iso": "2026-12-17T12:00:00+00:00",
-      "prochain_txt": "17 décembre"
+      "prochain": "17 décembre 2026 — Décision BoE (Bank Rate)",
+      "prochain_iso": "",
+      "prochain_txt": ""
     },
     {
       "code": "AUD",

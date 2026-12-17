@@ -1,6 +1,6 @@
 {
-  "generated_at": "17 décembre 2026, 10h28 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-17T10:28:40+00:00",
+  "generated_at": "17 décembre 2026, 12h06 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-17T12:06:31+00:00",
   "currencies": {
     "USD": {
       "bias": 65,
@@ -79,13 +79,13 @@
       ]
     },
     "GBP": {
-      "bias": 50,
-      "long_adj": -1,
+      "bias": 51,
+      "long_adj": -2,
       "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
-      "event_6h": true,
-      "event_1_2d": true,
+      "event_6h": false,
+      "event_1_2d": false,
       "bank": "Bank of England (BoE)",
       "chief": "Andrew Bailey",
       "rate_previous": "4,00%",
