@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-17T02:46:00+00:00",
+  "calcule_iso": "2026-12-17T10:29:01+00:00",
   "seance": "2026-12-11",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -88,6 +88,16 @@
   },
   "convictions": [
     {
+      "paire": "USD/CHF",
+      "ecart": 26,
+      "soutien": 0.56,
+      "attendu_5j": 0.16,
+      "sigma_5j": 1.02,
+      "rapport": 0.16,
+      "score": 14.4,
+      "echeance": null
+    },
+    {
       "paire": "USD/NZD",
       "ecart": 21,
       "soutien": 0.56,
@@ -108,20 +118,6 @@
       "echeance": null
     },
     {
-      "paire": "USD/CHF",
-      "ecart": 26,
-      "soutien": 0.56,
-      "attendu_5j": 0.13,
-      "sigma_5j": 1.02,
-      "rapport": 0.13,
-      "score": 8.7,
-      "echeance": {
-        "code": "CHF",
-        "heures": 9,
-        "quoi": "Décision BNS (examen trimestriel)"
-      }
-    },
-    {
       "paire": "USD/AUD",
       "ecart": 13,
       "soutien": 0.44,
@@ -132,18 +128,14 @@
       "echeance": null
     },
     {
-      "paire": "JPY/CHF",
-      "ecart": 16,
-      "soutien": 0.56,
-      "attendu_5j": 0.06,
-      "sigma_5j": 0.91,
+      "paire": "AUD/CHF",
+      "ecart": 13,
+      "soutien": 0.44,
+      "attendu_5j": 0.09,
+      "sigma_5j": 1.26,
       "rapport": 0.07,
-      "score": 5.3,
-      "echeance": {
-        "code": "CHF",
-        "heures": 9,
-        "quoi": "Décision BNS (examen trimestriel)"
-      }
+      "score": 5.8,
+      "echeance": null
     }
   ],
   "grappes": [
@@ -367,7 +359,7 @@
         12.2
       ],
       "echeance": {
-        "heures": 10,
+        "heures": 3,
         "quoi": "Taux de refinancement BCE"
       },
       "attendu_5j": -0.004,
@@ -534,7 +526,7 @@
         64.8
       ],
       "echeance": {
-        "heures": 9,
+        "heures": 2,
         "quoi": "Monetary Policy Summary"
       },
       "attendu_5j": 0.0,
@@ -546,7 +538,7 @@
     },
     "AUD": {
       "biais": 52,
-      "biais_avant": 53,
+      "biais_avant": 52,
       "biais_7j": 55,
       "momentum": -3,
       "long_adj": 5,
@@ -1035,7 +1027,7 @@
     },
     "CAD": {
       "biais": 47,
-      "biais_avant": 48,
+      "biais_avant": 47,
       "biais_7j": 43,
       "momentum": 5,
       "long_adj": -6,
@@ -1352,11 +1344,7 @@
         0.0,
         2.1
       ],
-      "echeance": {
-        "heures": 9,
-        "quoi": "Décision BNS (examen trimestriel)"
-      },
-      "attendu_5j": -0.043,
+      "attendu_5j": -0.071,
       "sigma_5j": 0.65,
       "jumelle": {
         "code": "AUD",
@@ -1520,7 +1508,7 @@
         93.0
       ],
       "echeance": {
-        "heures": 25,
+        "heures": 17,
         "quoi": "Taux directeur BoJ"
       },
       "attendu_5j": 0.02,
