@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-16T21:54:58+00:00",
+  "calcule_iso": "2026-12-17T02:46:00+00:00",
   "seance": "2026-12-11",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -99,12 +99,12 @@
     },
     {
       "paire": "USD/CAD",
-      "ecart": 17,
+      "ecart": 18,
       "soutien": 0.56,
       "attendu_5j": 0.1,
       "sigma_5j": 0.72,
-      "rapport": 0.14,
-      "score": 9.4,
+      "rapport": 0.15,
+      "score": 10.0,
       "echeance": null
     },
     {
@@ -117,9 +117,19 @@
       "score": 8.7,
       "echeance": {
         "code": "CHF",
-        "heures": 14,
+        "heures": 9,
         "quoi": "Décision BNS (examen trimestriel)"
       }
+    },
+    {
+      "paire": "USD/AUD",
+      "ecart": 13,
+      "soutien": 0.44,
+      "attendu_5j": 0.07,
+      "sigma_5j": 1.05,
+      "rapport": 0.07,
+      "score": 5.8,
+      "echeance": null
     },
     {
       "paire": "JPY/CHF",
@@ -131,22 +141,8 @@
       "score": 5.3,
       "echeance": {
         "code": "CHF",
-        "heures": 14,
+        "heures": 9,
         "quoi": "Décision BNS (examen trimestriel)"
-      }
-    },
-    {
-      "paire": "USD/GBP",
-      "ecart": 15,
-      "soutien": 0.5,
-      "attendu_5j": 0.09,
-      "sigma_5j": 0.73,
-      "rapport": 0.12,
-      "score": 4.5,
-      "echeance": {
-        "code": "GBP",
-        "heures": 14,
-        "quoi": "Monetary Policy Summary"
       }
     }
   ],
@@ -371,7 +367,7 @@
         12.2
       ],
       "echeance": {
-        "heures": 15,
+        "heures": 10,
         "quoi": "Taux de refinancement BCE"
       },
       "attendu_5j": -0.004,
@@ -383,13 +379,13 @@
     },
     "GBP": {
       "biais": 50,
-      "biais_avant": 56,
+      "biais_avant": 50,
       "biais_7j": 54,
       "momentum": 2,
-      "long_adj": -2,
+      "long_adj": -1,
       "fondamental": 0.77,
       "technique": 1.01,
-      "flux": 0.8,
+      "flux": 0.46,
       "positionnement": -2.41,
       "pos_detail": {
         "net_pct": -3.82,
@@ -538,7 +534,7 @@
         64.8
       ],
       "echeance": {
-        "heures": 14,
+        "heures": 9,
         "quoi": "Monetary Policy Summary"
       },
       "attendu_5j": 0.0,
@@ -549,14 +545,14 @@
       }
     },
     "AUD": {
-      "biais": 53,
-      "biais_avant": 55,
+      "biais": 52,
+      "biais_avant": 53,
       "biais_7j": 55,
-      "momentum": -2,
-      "long_adj": 4,
+      "momentum": -3,
+      "long_adj": 5,
       "fondamental": 1.42,
       "technique": -5.71,
-      "flux": 0.8,
+      "flux": -1.38,
       "positionnement": 2.21,
       "pos_detail": {
         "net_pct": -16.4,
@@ -704,11 +700,7 @@
         9.7,
         9.5
       ],
-      "echeance": {
-        "heures": 3,
-        "quoi": "Variation de l'emploi"
-      },
-      "attendu_5j": 0.015,
+      "attendu_5j": 0.016,
       "sigma_5j": 0.82,
       "jumelle": {
         "code": "CHF",
@@ -717,7 +709,7 @@
     },
     "NZD": {
       "biais": 44,
-      "biais_avant": 45,
+      "biais_avant": 44,
       "biais_7j": 45,
       "momentum": 1,
       "long_adj": 1,
@@ -880,7 +872,7 @@
     },
     "USD": {
       "biais": 65,
-      "biais_avant": 59,
+      "biais_avant": 65,
       "biais_7j": 58,
       "momentum": -1,
       "long_adj": 0,
@@ -1042,14 +1034,14 @@
       }
     },
     "CAD": {
-      "biais": 48,
-      "biais_avant": 46,
+      "biais": 47,
+      "biais_avant": 48,
       "biais_7j": 43,
       "momentum": 5,
       "long_adj": -6,
       "fondamental": -1.18,
       "technique": 4.82,
-      "flux": 2.4,
+      "flux": 2.06,
       "positionnement": -3.23,
       "pos_detail": {
         "net_pct": -29.93,
@@ -1197,7 +1189,7 @@
         79.5,
         83.6
       ],
-      "attendu_5j": -0.01,
+      "attendu_5j": -0.015,
       "sigma_5j": 0.5,
       "jumelle": {
         "code": "NZD",
@@ -1361,7 +1353,7 @@
         2.1
       ],
       "echeance": {
-        "heures": 14,
+        "heures": 9,
         "quoi": "Décision BNS (examen trimestriel)"
       },
       "attendu_5j": -0.043,
@@ -1373,7 +1365,7 @@
     },
     "JPY": {
       "biais": 55,
-      "biais_avant": 56,
+      "biais_avant": 55,
       "biais_7j": 56,
       "momentum": -1,
       "long_adj": -2,
@@ -1528,7 +1520,7 @@
         93.0
       ],
       "echeance": {
-        "heures": 30,
+        "heures": 25,
         "quoi": "Taux directeur BoJ"
       },
       "attendu_5j": 0.02,

@@ -78,7 +78,7 @@
     },
     "GBP": {
       "bias": 50,
-      "long_adj": -2,
+      "long_adj": -1,
       "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -164,7 +164,7 @@
       "momentum": 4,
       "tilt": "neutral",
       "cpi_target": 2.0,
-      "event_6h": false,
+      "event_6h": true,
       "event_1_2d": true,
       "bank": "Banque nationale suisse (BNS)",
       "chief": "Martin Schlegel",
@@ -200,7 +200,7 @@
       ]
     },
     "CAD": {
-      "bias": 48,
+      "bias": 47,
       "long_adj": -6,
       "momentum": 5,
       "tilt": "neutral",
@@ -232,9 +232,9 @@
       ]
     },
     "AUD": {
-      "bias": 53,
-      "long_adj": 4,
-      "momentum": -2,
+      "bias": 52,
+      "long_adj": 5,
+      "momentum": -3,
       "tilt": "hawkish",
       "cpi_target": 2.5,
       "event_6h": false,
@@ -388,7 +388,7 @@
         "event": true
       },
       "long": {
-        "prob": 53,
+        "prob": 54,
         "label": "Neutre"
       }
     },
@@ -399,7 +399,7 @@
       "short": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 51,
@@ -502,7 +502,7 @@
         "event": true
       },
       "long": {
-        "prob": 53,
+        "prob": 54,
         "label": "Neutre"
       }
     },
@@ -513,7 +513,7 @@
       "short": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 51,
@@ -521,7 +521,7 @@
         "event": true
       },
       "long": {
-        "prob": 54,
+        "prob": 55,
         "label": "Neutre"
       }
     },
@@ -573,7 +573,7 @@
         "event": false
       },
       "medium": {
-        "prob": 48,
+        "prob": 47,
         "label": "Neutre",
         "event": false
       },
@@ -606,9 +606,9 @@
       "base": "AUD",
       "quote": "CHF",
       "short": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 51,
@@ -630,7 +630,7 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": true
       },
@@ -668,7 +668,7 @@
         "event": false
       },
       "medium": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
@@ -684,7 +684,7 @@
       "short": {
         "prob": 49,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 50,
@@ -741,7 +741,7 @@
       "short": {
         "prob": 49,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 52,
@@ -779,7 +779,7 @@
       "short": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 51,
@@ -787,7 +787,7 @@
         "event": true
       },
       "long": {
-        "prob": 52,
+        "prob": 51,
         "label": "Neutre"
       }
     },
@@ -817,7 +817,7 @@
       "short": {
         "prob": 51,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 49,
@@ -830,5 +830,5 @@
       }
     }
   ],
-  "generated_at": "16 décembre 2026, 21h54 UTC (mise à jour automatique)"
+  "generated_at": "17 décembre 2026, 02h45 UTC (mise à jour automatique)"
 }
