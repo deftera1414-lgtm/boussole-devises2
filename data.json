@@ -2,7 +2,7 @@
   "currencies": {
     "USD": {
       "bias": 65,
-      "long_adj": 0,
+      "long_adj": 1,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -105,7 +105,7 @@
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
-      "event_6h": false,
+      "event_6h": true,
       "event_1_2d": true,
       "bank": "Bank of Japan (BoJ)",
       "chief": "Kazuo Ueda",
@@ -141,7 +141,7 @@
       ]
     },
     "CHF": {
-      "bias": 39,
+      "bias": 38,
       "long_adj": 0,
       "momentum": 1,
       "tilt": "neutral",
@@ -205,7 +205,7 @@
       ]
     },
     "AUD": {
-      "bias": 52,
+      "bias": 53,
       "long_adj": 5,
       "momentum": -3,
       "tilt": "hawkish",
@@ -391,7 +391,7 @@
       "short": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 49,
@@ -494,8 +494,8 @@
         "event": false
       },
       "long": {
-        "prob": 55,
-        "label": "Neutre"
+        "prob": 56,
+        "label": "Haussier faible"
       }
     },
     {
@@ -505,7 +505,7 @@
       "short": {
         "prob": 51,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 50,
@@ -546,7 +546,7 @@
         "event": false
       },
       "medium": {
-        "prob": 47,
+        "prob": 48,
         "label": "Neutre",
         "event": false
       },
@@ -584,12 +584,12 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 52,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 59,
+        "prob": 60,
         "label": "Haussier faible"
       }
     },
@@ -600,7 +600,7 @@
       "short": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 49,
@@ -665,7 +665,7 @@
         "event": false
       },
       "long": {
-        "prob": 53,
+        "prob": 54,
         "label": "Neutre"
       }
     },
@@ -676,7 +676,7 @@
       "short": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 49,
@@ -722,7 +722,7 @@
         "event": false
       },
       "long": {
-        "prob": 63,
+        "prob": 64,
         "label": "Haussier faible"
       }
     },
@@ -733,7 +733,7 @@
       "short": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 51,
@@ -760,7 +760,7 @@
         "event": false
       },
       "long": {
-        "prob": 51,
+        "prob": 52,
         "label": "Neutre"
       }
     },
@@ -769,9 +769,9 @@
       "base": "CAD",
       "quote": "JPY",
       "short": {
-        "prob": 52,
+        "prob": 51,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 50,
@@ -790,7 +790,7 @@
       "short": {
         "prob": 50,
         "label": "Neutre",
-        "event": false
+        "event": true
       },
       "medium": {
         "prob": 48,
@@ -798,10 +798,10 @@
         "event": true
       },
       "long": {
-        "prob": 43,
+        "prob": 42,
         "label": "Baissier faible"
       }
     }
   ],
-  "generated_at": "17 décembre 2026, 16h53 UTC (mise à jour automatique)"
+  "generated_at": "17 décembre 2026, 21h28 UTC (mise à jour automatique)"
 }

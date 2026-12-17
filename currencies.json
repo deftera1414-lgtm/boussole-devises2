@@ -1,10 +1,10 @@
 {
-  "generated_at": "17 décembre 2026, 16h53 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-17T16:53:36+00:00",
+  "generated_at": "17 décembre 2026, 21h28 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-17T21:28:28+00:00",
   "currencies": {
     "USD": {
       "bias": 65,
-      "long_adj": 0,
+      "long_adj": 1,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -107,7 +107,7 @@
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
-      "event_6h": false,
+      "event_6h": true,
       "event_1_2d": true,
       "bank": "Bank of Japan (BoJ)",
       "chief": "Kazuo Ueda",
@@ -143,7 +143,7 @@
       ]
     },
     "CHF": {
-      "bias": 39,
+      "bias": 38,
       "long_adj": 0,
       "momentum": 1,
       "tilt": "neutral",
@@ -207,7 +207,7 @@
       ]
     },
     "AUD": {
-      "bias": 52,
+      "bias": 53,
       "long_adj": 5,
       "momentum": -3,
       "tilt": "hawkish",

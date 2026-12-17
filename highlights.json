@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-12-17T16:53:55+00:00",
-  "verifie": "17 décembre 2026, 16h53 UTC",
+  "verifie_iso": "2026-12-17T21:28:54+00:00",
+  "verifie": "17 décembre 2026, 21h28 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -368,7 +368,7 @@
       "banque": "Banque centrale européenne (BCE)",
       "taux": "Taux de dépôt 2,50%",
       "ton": "resserrement",
-      "biais": 48,
+      "biais": 47,
       "inflation": "3,6% · novembre 2026",
       "inflation_detail": "3,6% (novembre 2026, FRED)",
       "chomage": "6,4% · juillet 2026",
