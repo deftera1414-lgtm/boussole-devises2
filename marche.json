@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-17T12:06:53+00:00",
+  "calcule_iso": "2026-12-17T16:53:55+00:00",
   "seance": "2026-12-11",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -7,7 +7,7 @@
   "rapport_cot": "2026-12-14",
   "macro": {
     "petrole_3m": -25.0,
-    "tension": 2.13,
+    "tension": 1.91,
     "taux_us_1m": -21
   },
   "moteurs": [
@@ -108,6 +108,16 @@
       "echeance": null
     },
     {
+      "paire": "USD/EUR",
+      "ecart": 18,
+      "soutien": 0.56,
+      "attendu_5j": 0.1,
+      "sigma_5j": 0.73,
+      "rapport": 0.14,
+      "score": 10.0,
+      "echeance": null
+    },
+    {
       "paire": "USD/CAD",
       "ecart": 18,
       "soutien": 0.56,
@@ -125,16 +135,6 @@
       "sigma_5j": 0.73,
       "rapport": 0.12,
       "score": 7.0,
-      "echeance": null
-    },
-    {
-      "paire": "GBP/CHF",
-      "ecart": 12,
-      "soutien": 0.5,
-      "attendu_5j": 0.07,
-      "sigma_5j": 0.73,
-      "rapport": 0.1,
-      "score": 6.0,
       "echeance": null
     }
   ],
@@ -203,14 +203,14 @@
   },
   "devises": {
     "EUR": {
-      "biais": 48,
+      "biais": 47,
       "biais_avant": 48,
       "biais_7j": 46,
-      "momentum": 2,
-      "long_adj": 0,
-      "fondamental": -0.28,
+      "momentum": -2,
+      "long_adj": 3,
+      "fondamental": 0.51,
       "technique": -3.13,
-      "flux": 0.8,
+      "flux": -3.2,
       "positionnement": -0.66,
       "pos_detail": {
         "net_pct": -7.51,
@@ -221,28 +221,28 @@
         "relatif": -0.66
       },
       "fond_detail": {
-        "taux_reel": -3.39,
-        "impulsion": 0.65,
+        "taux_reel": -2.43,
+        "impulsion": 2.5,
         "valeur": -0.85,
-        "inflation": 1.44,
+        "inflation": -0.42,
         "ton": 2.1,
         "croissance": 0.8,
         "taux_us": 0.36,
         "commerce": 0.92,
-        "risque": -0.21,
+        "risque": -0.19,
         "apport": {
-          "taux_reel": -2.03,
-          "impulsion": 0.31,
+          "taux_reel": -1.46,
+          "impulsion": 1.2,
           "valeur": -0.3,
-          "inflation": 0.52,
+          "inflation": -0.15,
           "ton": 0.76,
           "croissance": 0.24,
           "taux_us": 0.09,
           "commerce": 0.17,
-          "risque": -0.03
+          "risque": -0.02
         },
         "accord": [
-          2,
+          5,
           8
         ]
       },
@@ -252,7 +252,7 @@
         "positionnement": 22,
         "flux": 14
       },
-      "taux_reel": -1.5,
+      "taux_reel": -1.1,
       "var": {
         "j1": -0.15,
         "j5": 0.18,
@@ -358,11 +358,7 @@
         17.9,
         12.2
       ],
-      "echeance": {
-        "heures": 1,
-        "quoi": "Taux de refinancement BCE"
-      },
-      "attendu_5j": -0.004,
+      "attendu_5j": -0.011,
       "sigma_5j": 0.35,
       "jumelle": {
         "code": "GBP",
@@ -371,11 +367,11 @@
     },
     "GBP": {
       "biais": 51,
-      "biais_avant": 50,
+      "biais_avant": 51,
       "biais_7j": 54,
       "momentum": 2,
       "long_adj": -2,
-      "fondamental": 0.77,
+      "fondamental": 0.76,
       "technique": 1.01,
       "flux": 2.06,
       "positionnement": -2.41,
@@ -388,25 +384,25 @@
         "relatif": -2.41
       },
       "fond_detail": {
-        "taux_reel": 3.87,
-        "impulsion": -1.35,
+        "taux_reel": 3.97,
+        "impulsion": -1.9,
         "valeur": -2.76,
-        "inflation": 0.18,
+        "inflation": 0.68,
         "ton": 0.6,
         "croissance": -0.5,
         "taux_us": 0.36,
         "commerce": 0.09,
-        "risque": -1.24,
+        "risque": -1.11,
         "apport": {
-          "taux_reel": 2.32,
-          "impulsion": -0.65,
+          "taux_reel": 2.38,
+          "impulsion": -0.91,
           "valeur": -0.99,
-          "inflation": 0.06,
+          "inflation": 0.24,
           "ton": 0.22,
           "croissance": -0.15,
           "taux_us": 0.09,
           "commerce": 0.02,
-          "risque": -0.15
+          "risque": -0.13
         },
         "accord": [
           4,
@@ -551,25 +547,25 @@
         "relatif": 2.21
       },
       "fond_detail": {
-        "taux_reel": 3.65,
-        "impulsion": 2.65,
+        "taux_reel": 3.73,
+        "impulsion": 2.1,
         "valeur": -2.83,
-        "inflation": -1.46,
+        "inflation": -0.96,
         "ton": 0.6,
         "croissance": -0.8,
         "taux_us": 0.36,
         "commerce": -1.16,
-        "risque": -2.94,
+        "risque": -2.64,
         "apport": {
-          "taux_reel": 2.19,
-          "impulsion": 1.27,
+          "taux_reel": 2.24,
+          "impulsion": 1.01,
           "valeur": -1.02,
-          "inflation": -0.53,
+          "inflation": -0.35,
           "ton": 0.22,
           "croissance": -0.24,
           "taux_us": 0.09,
           "commerce": -0.21,
-          "risque": -0.35
+          "risque": -0.32
         },
         "accord": [
           4,
@@ -701,7 +697,7 @@
       "biais_7j": 45,
       "momentum": 1,
       "long_adj": 1,
-      "fondamental": -2.23,
+      "fondamental": -2.55,
       "technique": -4.24,
       "flux": 0.0,
       "positionnement": 1.66,
@@ -714,25 +710,25 @@
         "relatif": 1.66
       },
       "fond_detail": {
-        "taux_reel": -2.88,
-        "impulsion": -2.55,
+        "taux_reel": -3.34,
+        "impulsion": -3.1,
         "valeur": 1.37,
-        "inflation": 3.98,
+        "inflation": 4.48,
         "ton": -0.9,
         "croissance": -2.1,
         "taux_us": 0.36,
         "commerce": 0.3,
-        "risque": -3.28,
+        "risque": -2.94,
         "apport": {
-          "taux_reel": -1.73,
-          "impulsion": -1.22,
+          "taux_reel": -2.01,
+          "impulsion": -1.49,
           "valeur": 0.49,
-          "inflation": 1.43,
+          "inflation": 1.61,
           "ton": -0.32,
           "croissance": -0.63,
           "taux_us": 0.09,
           "commerce": 0.05,
-          "risque": -0.39
+          "risque": -0.35
         },
         "accord": [
           5,
@@ -864,7 +860,7 @@
       "biais_7j": 58,
       "momentum": -1,
       "long_adj": 0,
-      "fondamental": 1.63,
+      "fondamental": 1.49,
       "technique": 8.77,
       "flux": 0.0,
       "positionnement": 7.6,
@@ -877,25 +873,25 @@
         "relatif": 7.6
       },
       "fond_detail": {
-        "taux_reel": 2.24,
-        "impulsion": 1.45,
+        "taux_reel": 2.21,
+        "impulsion": 0.9,
         "valeur": -2.16,
-        "inflation": 0.42,
+        "inflation": 0.92,
         "ton": 2.1,
         "croissance": -0.4,
         "taux_us": -2.52,
         "commerce": -0.43,
-        "risque": 2.17,
+        "risque": 1.95,
         "apport": {
-          "taux_reel": 1.34,
-          "impulsion": 0.7,
+          "taux_reel": 1.32,
+          "impulsion": 0.43,
           "valeur": -0.78,
-          "inflation": 0.15,
+          "inflation": 0.33,
           "ton": 0.76,
           "croissance": -0.12,
           "taux_us": -0.6,
           "commerce": -0.08,
-          "risque": 0.26
+          "risque": 0.23
         },
         "accord": [
           5,
@@ -1027,7 +1023,7 @@
       "biais_7j": 43,
       "momentum": 5,
       "long_adj": -6,
-      "fondamental": -1.18,
+      "fondamental": -1.43,
       "technique": 4.82,
       "flux": 2.06,
       "positionnement": -3.23,
@@ -1040,29 +1036,29 @@
         "relatif": -3.23
       },
       "fond_detail": {
-        "taux_reel": -0.85,
-        "impulsion": -0.55,
+        "taux_reel": -1.15,
+        "impulsion": -1.1,
         "valeur": 1.43,
-        "inflation": -0.56,
+        "inflation": -0.06,
         "ton": -2.4,
         "croissance": 2.0,
         "taux_us": 0.36,
         "commerce": -2.2,
-        "risque": -1.24,
+        "risque": -1.11,
         "apport": {
-          "taux_reel": -0.51,
-          "impulsion": -0.26,
+          "taux_reel": -0.69,
+          "impulsion": -0.53,
           "valeur": 0.52,
-          "inflation": -0.2,
+          "inflation": -0.02,
           "ton": -0.86,
           "croissance": 0.6,
           "taux_us": 0.09,
           "commerce": -0.4,
-          "risque": -0.15
+          "risque": -0.13
         },
         "accord": [
-          6,
-          9
+          5,
+          8
         ]
       },
       "poids": {
@@ -1188,11 +1184,11 @@
       "biais": 39,
       "biais_avant": 39,
       "biais_7j": 40,
-      "momentum": 4,
+      "momentum": 1,
       "long_adj": 0,
-      "fondamental": -3.23,
+      "fondamental": -3.08,
       "technique": -5.16,
-      "flux": 0.0,
+      "flux": -0.8,
       "positionnement": -1.21,
       "pos_detail": {
         "net_pct": -16.52,
@@ -1203,25 +1199,25 @@
         "relatif": -1.21
       },
       "fond_detail": {
-        "taux_reel": -3.01,
-        "impulsion": -2.15,
+        "taux_reel": -3.17,
+        "impulsion": -0.7,
         "valeur": -0.38,
-        "inflation": -1.32,
+        "inflation": -2.46,
         "ton": -2.4,
         "croissance": 1.6,
         "taux_us": 0.36,
         "commerce": 0.72,
-        "risque": 3.2,
+        "risque": 2.87,
         "apport": {
-          "taux_reel": -1.81,
-          "impulsion": -1.03,
+          "taux_reel": -1.9,
+          "impulsion": -0.34,
           "valeur": -0.14,
-          "inflation": -0.48,
+          "inflation": -0.89,
           "ton": -0.86,
           "croissance": 0.48,
           "taux_us": 0.09,
           "commerce": 0.13,
-          "risque": 0.38
+          "risque": 0.34
         },
         "accord": [
           5,
@@ -1234,7 +1230,7 @@
         "positionnement": 22,
         "flux": 14
       },
-      "taux_reel": -1.6,
+      "taux_reel": -1.5,
       "var": {
         "j1": 0.05,
         "j5": -0.58,
@@ -1353,7 +1349,7 @@
       "biais_7j": 56,
       "momentum": -1,
       "long_adj": -2,
-      "fondamental": 3.06,
+      "fondamental": 2.82,
       "technique": 4.31,
       "flux": 0.0,
       "positionnement": -3.96,
@@ -1366,25 +1362,25 @@
         "relatif": -3.96
       },
       "fond_detail": {
-        "taux_reel": 0.37,
-        "impulsion": 1.85,
+        "taux_reel": 0.18,
+        "impulsion": 1.3,
         "valeur": 6,
-        "inflation": -2.68,
+        "inflation": -2.18,
         "ton": 0.3,
         "croissance": -0.6,
         "taux_us": 0.36,
         "commerce": 1.76,
-        "risque": 3.54,
+        "risque": 3.17,
         "apport": {
-          "taux_reel": 0.22,
-          "impulsion": 0.89,
+          "taux_reel": 0.11,
+          "impulsion": 0.62,
           "valeur": 2.16,
-          "inflation": -0.96,
+          "inflation": -0.78,
           "ton": 0.11,
           "croissance": -0.18,
           "taux_us": 0.09,
           "commerce": 0.32,
-          "risque": 0.42
+          "risque": 0.38
         },
         "accord": [
           7,
@@ -1504,7 +1500,7 @@
         93.0
       ],
       "echeance": {
-        "heures": 15,
+        "heures": 11,
         "quoi": "Taux directeur BoJ"
       },
       "attendu_5j": 0.02,

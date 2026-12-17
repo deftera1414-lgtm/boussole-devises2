@@ -35,38 +35,29 @@
       ]
     },
     "EUR": {
-      "bias": 48,
-      "long_adj": 0,
-      "momentum": 2,
+      "bias": 47,
+      "long_adj": 3,
+      "momentum": -2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
-      "event_6h": true,
-      "event_1_2d": true,
+      "event_6h": false,
+      "event_1_2d": false,
       "bank": "Banque centrale européenne (BCE)",
       "chief": "Christine Lagarde",
       "rate_previous": "Taux de dépôt 2,25%",
       "rate_current": "Taux de dépôt 2,50%",
       "rate_change_date": "Hausse de 25 pb décidée le 10 septembre 2026, effective le 16 septembre (MRO à 2,65%, facilité de prêt marginal à 2,90%)",
-      "next": "17 décembre 2026 — Décision BCE + projections",
+      "next": "4 février 2027 — Décision BCE (taux de dépôt)",
       "gdp_previous": "0,0% QoQ (T1 2026, zone euro)",
       "gdp_current": "+0,6% QoQ (T2 2026, 3e estimation du 7 septembre, révisée en hausse depuis +0,4%)",
-      "cpi_previous": "3,8% (septembre 2026, FRED)",
-      "cpi_current": "4,0% (octobre 2026, FRED)",
+      "cpi_previous": "4,0% (octobre 2026, FRED)",
+      "cpi_current": "3,6% (novembre 2026, FRED)",
       "unemp_previous": "6,4% (juin 2026)",
       "unemp_current": "6,4% (juillet 2026, stable)",
       "speech": "Christine Lagarde a qualifié la hausse du 10 septembre d'évidence (« no brainer ») tout en refusant tout pré-engagement : le Conseil n'a pas débattu de la trajectoire future et reste en approche réunion par réunion. Elle décrit l'inflation actuelle comme « principalement un choc d'offre » lié à l'énergie et au Moyen-Orient, et ne voit un retour à la cible que vers fin 2027. Isabel Schnabel, l'aile la plus ferme du Conseil, plaide pour aller plus loin. Les marchés ont malgré la prudence de Lagarde relevé leurs paris sur de nouvelles hausses.",
       "cycle": "Resserrement relancé en juin 2026 après le choc énergétique, avec une deuxième hausse le 10 septembre portant le taux de dépôt à 2,50%. La BCE assume un cycle actif tout en refusant de s'engager sur la suite : l'inflation remontée à 3,2% est attribuée à l'offre plutôt qu'à la demande, ce qui justifie la fermeté sans promettre d'automatisme.",
       "move": "hike",
-      "events": [
-        {
-          "date": "17 décembre 2026",
-          "date_iso": "2026-12-17",
-          "time": "13:15 UTC",
-          "name": "Décision BCE + projections",
-          "forecast": "voir consensus de marché",
-          "previous": "Taux de dépôt 2,50%"
-        }
-      ],
+      "events": [],
       "watch": "Intervention de Philip Lane le 23 septembre à Genève, puis l'IPCH flash de septembre le 1er octobre — dernier grand jalon avant la réunion du 29 octobre.",
       "sources": [
         "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910.en.html",
@@ -89,7 +80,7 @@
       "rate_previous": "4,00%",
       "rate_current": "3,75%",
       "rate_change_date": "Baisse de 25 pb le 11 décembre 2025 — statu quo depuis, dont le maintien du 17 septembre 2026 voté 6-3, les trois dissidents réclamant une hausse à 4,00%",
-      "next": "17 décembre 2026 — Décision BoE (Bank Rate)",
+      "next": "4 février 2027 — Décision BoE (Bank Rate) + rapport",
       "gdp_previous": "+0,6% QoQ (T1 2026)",
       "gdp_current": "+0,4% QoQ (T2 2026)",
       "cpi_previous": "2,9% (juillet 2026)",
@@ -99,16 +90,7 @@
       "speech": "Andrew Bailey a maintenu le 17 septembre une ligne prudente, à contre-courant du camp ferme au sein de son propre comité. Il se dit très attentif à l'impact des prix de l'énergie, mais juge la transmission aux prix restée jusqu'ici « assez contenue ». Il a explicitement repoussé les anticipations de marché les plus agressives, déclarant que le comité n'avait pas discuté de relever les taux à quatre reprises. Il conditionne toute baisse future à une désescalade au Moyen-Orient et à un reflux des prix énergétiques.",
       "cycle": "Statu quo prolongé à 3,75% depuis décembre 2025, mais la tension interne s'accentue : trois membres sur neuf votaient déjà pour une hausse le 17 septembre. L'inflation remontée à 3,1%, que le MPC voit dépasser 4% début 2027, pousse le comité vers le resserrement pendant que le gouverneur freine. Aucune baisse n'est envisagée avant une détente énergétique durable.",
       "move": "hold",
-      "events": [
-        {
-          "date": "17 décembre 2026",
-          "date_iso": "2026-12-17",
-          "time": "12:00 UTC",
-          "name": "Décision BoE (Bank Rate)",
-          "forecast": "voir consensus de marché",
-          "previous": "3,75%"
-        }
-      ],
+      "events": [],
       "watch": "Rapport ONS sur le marché du travail le 20 octobre, puis IPC de septembre le 21 octobre — les deux publications qui décideront du vote du 5 novembre, où la dissidence actuelle 6-3 laisse une hausse ouverte.",
       "sources": [
         "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/september-2026",
@@ -161,7 +143,7 @@
     "CHF": {
       "bias": 39,
       "long_adj": 0,
-      "momentum": 4,
+      "momentum": 1,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
@@ -174,8 +156,8 @@
       "next": "18 mars 2027 — Décision BNS (examen trimestriel)",
       "gdp_previous": "+0,5% QoQ (T1 2026)",
       "gdp_current": "+1,5% QoQ (T2 2026, publié le 3 septembre, plus forte croissance depuis le T3 2021, tirée par la chimie-pharma)",
-      "cpi_previous": "1,2% (septembre 2026, FRED)",
-      "cpi_current": "1,6% (octobre 2026, FRED)",
+      "cpi_previous": "1,6% (octobre 2026, FRED)",
+      "cpi_current": "1,5% (novembre 2026, FRED)",
       "unemp_previous": "3,0% (juillet 2026, brut)",
       "unemp_current": "3,0% (août 2026, brut ; 3,1% corrigé des variations saisonnières, stable pour le 4e mois)",
       "speech": "Martin Schlegel a maintenu le 11 septembre un ton neutre, sans le moindre signal de resserrement : l'inflation a augmenté ces derniers mois mais reste, selon lui, dans la zone de stabilité des prix. Il reconnaît que le taux de change du franc constitue un défi pour l'économie suisse, tout en rappelant que le franc réel est stable depuis 2020. La BNS réaffirme sa disponibilité à intervenir sur le marché des changes plutôt qu'à manier le taux directeur.",
@@ -293,14 +275,14 @@
       "base": "EUR",
       "quote": "GBP",
       "short": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 48,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "long": {
         "prob": 50,
@@ -312,14 +294,14 @@
       "base": "EUR",
       "quote": "AUD",
       "short": {
-        "prob": 51,
-        "label": "Neutre",
-        "event": true
-      },
-      "medium": {
         "prob": 50,
         "label": "Neutre",
-        "event": true
+        "event": false
+      },
+      "medium": {
+        "prob": 49,
+        "label": "Neutre",
+        "event": false
       },
       "long": {
         "prob": 46,
@@ -331,14 +313,14 @@
       "base": "EUR",
       "quote": "NZD",
       "short": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "long": {
         "prob": 52,
@@ -350,14 +332,14 @@
       "base": "EUR",
       "quote": "USD",
       "short": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "medium": {
-        "prob": 48,
+        "prob": 47,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "long": {
         "prob": 42,
@@ -369,14 +351,14 @@
       "base": "EUR",
       "quote": "CAD",
       "short": {
-        "prob": 49,
+        "prob": 48,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "long": {
         "prob": 54,
@@ -388,18 +370,18 @@
       "base": "EUR",
       "quote": "CHF",
       "short": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "medium": {
         "prob": 51,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "long": {
-        "prob": 54,
-        "label": "Neutre"
+        "prob": 56,
+        "label": "Haussier faible"
       }
     },
     {
@@ -407,12 +389,12 @@
       "base": "EUR",
       "quote": "JPY",
       "short": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
-        "event": true
+        "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre",
         "event": true
       },
@@ -597,7 +579,7 @@
       "base": "AUD",
       "quote": "CHF",
       "short": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
@@ -673,12 +655,12 @@
       "base": "NZD",
       "quote": "CHF",
       "short": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
@@ -730,12 +712,12 @@
       "base": "USD",
       "quote": "CHF",
       "short": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 53,
+        "prob": 54,
         "label": "Neutre",
         "event": false
       },
@@ -768,7 +750,7 @@
       "base": "CAD",
       "quote": "CHF",
       "short": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
@@ -806,12 +788,12 @@
       "base": "CHF",
       "quote": "JPY",
       "short": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 48,
         "label": "Neutre",
         "event": true
       },
@@ -821,5 +803,5 @@
       }
     }
   ],
-  "generated_at": "17 décembre 2026, 12h06 UTC (mise à jour automatique)"
+  "generated_at": "17 décembre 2026, 16h53 UTC (mise à jour automatique)"
 }
