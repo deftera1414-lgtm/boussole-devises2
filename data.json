@@ -2,7 +2,7 @@
   "currencies": {
     "USD": {
       "bias": 65,
-      "long_adj": 1,
+      "long_adj": 0,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -100,7 +100,7 @@
       ]
     },
     "JPY": {
-      "bias": 55,
+      "bias": 54,
       "long_adj": -2,
       "momentum": -1,
       "tilt": "hawkish",
@@ -132,7 +132,7 @@
       ]
     },
     "CHF": {
-      "bias": 39,
+      "bias": 38,
       "long_adj": 0,
       "momentum": 1,
       "tilt": "neutral",
@@ -333,7 +333,7 @@
         "event": false
       },
       "long": {
-        "prob": 42,
+        "prob": 43,
         "label": "Baissier faible"
       }
     },
@@ -390,7 +390,7 @@
         "event": false
       },
       "long": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre"
       }
     },
@@ -485,8 +485,8 @@
         "event": false
       },
       "long": {
-        "prob": 55,
-        "label": "Neutre"
+        "prob": 56,
+        "label": "Haussier faible"
       }
     },
     {
@@ -594,12 +594,12 @@
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 52,
+        "prob": 53,
         "label": "Neutre"
       }
     },
@@ -656,7 +656,7 @@
         "event": false
       },
       "long": {
-        "prob": 53,
+        "prob": 54,
         "label": "Neutre"
       }
     },
@@ -770,8 +770,8 @@
         "event": false
       },
       "long": {
-        "prob": 44,
-        "label": "Baissier faible"
+        "prob": 45,
+        "label": "Neutre"
       }
     },
     {
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "generated_at": "18 décembre 2026, 14h20 UTC (mise à jour automatique)"
+  "generated_at": "18 décembre 2026, 19h13 UTC (mise à jour automatique)"
 }
