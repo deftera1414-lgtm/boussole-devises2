@@ -35,7 +35,7 @@
       ]
     },
     "EUR": {
-      "bias": 47,
+      "bias": 48,
       "long_adj": 3,
       "momentum": -2,
       "tilt": "hawkish",
@@ -141,7 +141,7 @@
       ]
     },
     "CHF": {
-      "bias": 38,
+      "bias": 39,
       "long_adj": 0,
       "momentum": 1,
       "tilt": "neutral",
@@ -174,7 +174,7 @@
     },
     "CAD": {
       "bias": 47,
-      "long_adj": -6,
+      "long_adj": -5,
       "momentum": 5,
       "tilt": "neutral",
       "cpi_target": 2.0,
@@ -207,7 +207,7 @@
     "AUD": {
       "bias": 53,
       "long_adj": 5,
-      "momentum": -3,
+      "momentum": -2,
       "tilt": "hawkish",
       "cpi_target": 2.5,
       "event_6h": false,
@@ -280,12 +280,12 @@
         "event": false
       },
       "medium": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre"
       }
     },
@@ -323,7 +323,7 @@
         "event": false
       },
       "long": {
-        "prob": 52,
+        "prob": 53,
         "label": "Neutre"
       }
     },
@@ -399,7 +399,7 @@
         "event": true
       },
       "long": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre"
       }
     },
@@ -413,7 +413,7 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
@@ -494,8 +494,8 @@
         "event": false
       },
       "long": {
-        "prob": 56,
-        "label": "Haussier faible"
+        "prob": 55,
+        "label": "Neutre"
       }
     },
     {
@@ -565,7 +565,7 @@
         "event": false
       },
       "medium": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
@@ -603,7 +603,7 @@
         "event": true
       },
       "medium": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre",
         "event": true
       },
@@ -665,7 +665,7 @@
         "event": false
       },
       "long": {
-        "prob": 54,
+        "prob": 53,
         "label": "Neutre"
       }
     },
@@ -798,10 +798,10 @@
         "event": true
       },
       "long": {
-        "prob": 42,
+        "prob": 43,
         "label": "Baissier faible"
       }
     }
   ],
-  "generated_at": "17 décembre 2026, 21h28 UTC (mise à jour automatique)"
+  "generated_at": "18 décembre 2026, 00h57 UTC (mise à jour automatique)"
 }

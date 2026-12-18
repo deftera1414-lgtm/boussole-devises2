@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-17T21:28:54+00:00",
-  "verifie": "17 décembre 2026, 21h28 UTC",
+  "verifie_iso": "2026-12-18T00:58:24+00:00",
+  "verifie": "18 décembre 2026, 00h58 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
     "titre": "Semaine du 14 au 20 décembre 2026",
     "debut": "2026-12-14",
     "fin": "2026-12-20",
-    "aujourdhui": "2026-12-17",
+    "aujourdhui": "2026-12-18",
     "jours": [
       {
         "iso": "2026-12-14",
@@ -157,8 +157,8 @@
         "nom": "jeudi",
         "num": "17",
         "mois": "déce.",
-        "passe": false,
-        "aujourdhui": true,
+        "passe": true,
+        "aujourdhui": false,
         "evenements": [
           {
             "code": "AUD",
@@ -257,7 +257,7 @@
         "num": "18",
         "mois": "déce.",
         "passe": false,
-        "aujourdhui": false,
+        "aujourdhui": true,
         "evenements": [
           {
             "code": "JPY",
@@ -331,8 +331,8 @@
       "avant": "4,0% · octobre 2026",
       "variation": "-0,4 pt",
       "cran": -2.0,
-      "age": 0,
-      "poids": -2.0,
+      "age": 1,
+      "poids": -1.71,
       "code": "EUR"
     },
     {
@@ -344,8 +344,8 @@
       "avant": "4,9% · juillet 2026",
       "variation": "-0,3 pt",
       "cran": 1.5,
-      "age": 1,
-      "poids": 1.29,
+      "age": 2,
+      "poids": 1.07,
       "code": "GBP"
     },
     {
@@ -357,8 +357,8 @@
       "avant": "6,7% · octobre 2026",
       "variation": "-0,3 pt",
       "cran": 1.5,
-      "age": 1,
-      "poids": 1.29,
+      "age": 2,
+      "poids": 1.07,
       "code": "CAD"
     }
   ],
@@ -388,11 +388,11 @@
           "avant": "4,0% · octobre 2026",
           "variation": "-0,4 pt",
           "cran": -2.0,
-          "age": 0,
-          "poids": -2.0
+          "age": 1,
+          "poids": -1.71
         }
       ],
-      "effet": -2.0,
+      "effet": -1.71,
       "effet_mot": "nettement défavorable",
       "prochain": "Décision BCE (taux de dépôt)",
       "prochain_iso": "2027-02-04T12:00:00+00:00",
@@ -423,11 +423,11 @@
           "avant": "4,9% · juillet 2026",
           "variation": "-0,3 pt",
           "cran": 1.5,
-          "age": 1,
-          "poids": 1.29
+          "age": 2,
+          "poids": 1.07
         }
       ],
-      "effet": 1.29,
+      "effet": 1.07,
       "effet_mot": "favorable",
       "prochain": "Décision BoE (Bank Rate) + rapport",
       "prochain_iso": "2027-02-04T12:00:00+00:00",
@@ -438,7 +438,7 @@
       "banque": "Reserve Bank of Australia (RBA)",
       "taux": "4,35%",
       "ton": "resserrement",
-      "biais": 52,
+      "biais": 53,
       "inflation": "3,5% · juillet 2026",
       "inflation_detail": "3,5% (juillet 2026, IPC mensuel) ; moyenne tronquée inchangée à 3,6%",
       "chomage": "4,9% · octobre 2026",
@@ -458,11 +458,11 @@
           "avant": "4,7% · septembre 2026",
           "variation": "+0,2 pt",
           "cran": -1.0,
-          "age": 1,
-          "poids": -0.86
+          "age": 2,
+          "poids": -0.71
         }
       ],
-      "effet": -0.86,
+      "effet": -0.71,
       "effet_mot": "défavorable",
       "prochain": "Décision RBA + SoMP",
       "prochain_iso": "2027-02-09T12:00:00+00:00",
@@ -505,21 +505,8 @@
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "inflation, ventes au détail",
-      "parutions": [
-        {
-          "famille": "inflation",
-          "libelle": "inflation",
-          "date": "2026-12-10",
-          "date_txt": "10 décembre",
-          "valeur": "3,7% · novembre 2026",
-          "avant": "3,7% · septembre 2026",
-          "variation": "+0,0 pt",
-          "cran": 0.0,
-          "age": 7,
-          "poids": 0.0
-        }
-      ],
-      "effet": 0.0,
+      "parutions": [],
+      "effet": 0,
       "effet_mot": "sans effet net",
       "prochain": "Décision FOMC (Fed)",
       "prochain_iso": "2027-01-27T12:00:00+00:00",
@@ -550,11 +537,11 @@
           "avant": "6,7% · octobre 2026",
           "variation": "-0,3 pt",
           "cran": 1.5,
-          "age": 1,
-          "poids": 1.29
+          "age": 2,
+          "poids": 1.07
         }
       ],
-      "effet": 1.29,
+      "effet": 1.07,
       "effet_mot": "favorable",
       "prochain": "Décision BdC + rapport",
       "prochain_iso": "2027-01-27T12:00:00+00:00",
@@ -565,7 +552,7 @@
       "banque": "Banque nationale suisse (BNS)",
       "taux": "0,00%",
       "ton": "neutre",
-      "biais": 39,
+      "biais": 38,
       "inflation": "1,5% · novembre 2026",
       "inflation_detail": "1,5% (novembre 2026, FRED)",
       "chomage": "3,0% · août 2026",
@@ -585,11 +572,11 @@
           "avant": "1,6% · octobre 2026",
           "variation": "-0,1 pt",
           "cran": -0.5,
-          "age": 0,
-          "poids": -0.5
+          "age": 1,
+          "poids": -0.43
         }
       ],
-      "effet": -0.5,
+      "effet": -0.43,
       "effet_mot": "défavorable",
       "prochain": "Décision BNS (examen trimestriel)",
       "prochain_iso": "2027-03-18T12:00:00+00:00",
@@ -620,7 +607,7 @@
           "avant": "2,5% · septembre 2026",
           "variation": "+0,0 pt",
           "cran": -0.0,
-          "age": 1,
+          "age": 2,
           "poids": -0.0
         }
       ],

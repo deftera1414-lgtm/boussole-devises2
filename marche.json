@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-17T21:28:54+00:00",
+  "calcule_iso": "2026-12-18T00:58:24+00:00",
   "seance": "2026-12-11",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -89,12 +89,12 @@
   "convictions": [
     {
       "paire": "USD/CHF",
-      "ecart": 27,
+      "ecart": 26,
       "soutien": 0.56,
-      "attendu_5j": 0.17,
+      "attendu_5j": 0.16,
       "sigma_5j": 1.02,
       "rapport": 0.16,
-      "score": 15.0,
+      "score": 14.4,
       "echeance": null
     },
     {
@@ -108,16 +108,6 @@
       "echeance": null
     },
     {
-      "paire": "USD/EUR",
-      "ecart": 18,
-      "soutien": 0.56,
-      "attendu_5j": 0.1,
-      "sigma_5j": 0.73,
-      "rapport": 0.14,
-      "score": 10.0,
-      "echeance": null
-    },
-    {
       "paire": "USD/CAD",
       "ecart": 18,
       "soutien": 0.56,
@@ -128,18 +118,24 @@
       "echeance": null
     },
     {
-      "paire": "JPY/CHF",
+      "paire": "USD/EUR",
       "ecart": 17,
-      "soutien": 0.62,
+      "soutien": 0.56,
       "attendu_5j": 0.1,
-      "sigma_5j": 0.91,
-      "rapport": 0.11,
-      "score": 6.4,
-      "echeance": {
-        "code": "JPY",
-        "heures": 6,
-        "quoi": "Taux directeur BoJ"
-      }
+      "sigma_5j": 0.73,
+      "rapport": 0.13,
+      "score": 9.4,
+      "echeance": null
+    },
+    {
+      "paire": "USD/GBP",
+      "ecart": 14,
+      "soutien": 0.43,
+      "attendu_5j": 0.09,
+      "sigma_5j": 0.73,
+      "rapport": 0.12,
+      "score": 6.0,
+      "echeance": null
     }
   ],
   "grappes": [
@@ -207,14 +203,14 @@
   },
   "devises": {
     "EUR": {
-      "biais": 47,
+      "biais": 48,
       "biais_avant": 47,
       "biais_7j": 46,
       "momentum": -2,
       "long_adj": 3,
       "fondamental": 0.58,
       "technique": -3.13,
-      "flux": -3.2,
+      "flux": -2.74,
       "positionnement": -0.66,
       "pos_detail": {
         "net_pct": -7.51,
@@ -362,7 +358,7 @@
         17.9,
         12.2
       ],
-      "attendu_5j": -0.011,
+      "attendu_5j": -0.007,
       "sigma_5j": 0.35,
       "jumelle": {
         "code": "GBP",
@@ -377,7 +373,7 @@
       "long_adj": -2,
       "fondamental": 0.63,
       "technique": 1.01,
-      "flux": 2.06,
+      "flux": 1.71,
       "positionnement": -2.41,
       "pos_detail": {
         "net_pct": -3.82,
@@ -534,13 +530,13 @@
     },
     "AUD": {
       "biais": 53,
-      "biais_avant": 52,
+      "biais_avant": 53,
       "biais_7j": 55,
-      "momentum": -3,
+      "momentum": -2,
       "long_adj": 5,
       "fondamental": 1.61,
       "technique": -5.71,
-      "flux": -1.38,
+      "flux": -1.14,
       "positionnement": 2.21,
       "pos_detail": {
         "net_pct": -16.4,
@@ -1026,10 +1022,10 @@
       "biais_avant": 47,
       "biais_7j": 43,
       "momentum": 5,
-      "long_adj": -6,
+      "long_adj": -5,
       "fondamental": -1.46,
       "technique": 4.82,
-      "flux": 2.06,
+      "flux": 1.71,
       "positionnement": -3.23,
       "pos_detail": {
         "net_pct": -29.93,
@@ -1185,14 +1181,14 @@
       }
     },
     "CHF": {
-      "biais": 38,
-      "biais_avant": 39,
+      "biais": 39,
+      "biais_avant": 38,
       "biais_7j": 40,
       "momentum": 1,
       "long_adj": 0,
       "fondamental": -3.21,
       "technique": -5.16,
-      "flux": -0.8,
+      "flux": -0.69,
       "positionnement": -1.21,
       "pos_detail": {
         "net_pct": -16.52,
@@ -1340,7 +1336,7 @@
         0.0,
         2.1
       ],
-      "attendu_5j": -0.078,
+      "attendu_5j": -0.071,
       "sigma_5j": 0.65,
       "jumelle": {
         "code": "AUD",
@@ -1504,7 +1500,7 @@
         93.0
       ],
       "echeance": {
-        "heures": 6,
+        "heures": 3,
         "quoi": "Taux directeur BoJ"
       },
       "attendu_5j": 0.02,
