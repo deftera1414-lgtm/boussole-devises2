@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-12-18T00:58:24+00:00",
-  "verifie": "18 décembre 2026, 00h58 UTC",
+  "verifie_iso": "2026-12-18T07:09:26+00:00",
+  "verifie": "18 décembre 2026, 07h09 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -263,8 +263,8 @@
             "code": "JPY",
             "titre": "Taux directeur BoJ",
             "famille": "taux",
-            "iso": "2026-12-18T03:30:00+00:00",
-            "heure": "03h30",
+            "iso": "2026-12-18T02:53:00+00:00",
+            "heure": "02h53",
             "consensus": "<1.50%",
             "precedent": "<1.25%",
             "attendu": null,
@@ -274,8 +274,8 @@
             "code": "JPY",
             "titre": "Rapport de politique monétaire",
             "famille": "taux",
-            "iso": "2026-12-18T03:30:00+00:00",
-            "heure": "03h30",
+            "iso": "2026-12-18T02:53:00+00:00",
+            "heure": "02h53",
             "consensus": "",
             "precedent": "",
             "attendu": null,
@@ -317,7 +317,7 @@
       }
     ],
     "nb": 21,
-    "reste": 3,
+    "reste": 0,
     "prochaine": false,
     "en_attente": false
   },
@@ -368,7 +368,7 @@
       "banque": "Banque centrale européenne (BCE)",
       "taux": "Taux de dépôt 2,50%",
       "ton": "resserrement",
-      "biais": 47,
+      "biais": 48,
       "inflation": "3,6% · novembre 2026",
       "inflation_detail": "3,6% (novembre 2026, FRED)",
       "chomage": "6,4% · juillet 2026",
@@ -552,7 +552,7 @@
       "banque": "Banque nationale suisse (BNS)",
       "taux": "0,00%",
       "ton": "neutre",
-      "biais": 38,
+      "biais": 39,
       "inflation": "1,5% · novembre 2026",
       "inflation_detail": "1,5% (novembre 2026, FRED)",
       "chomage": "3,0% · août 2026",
@@ -593,9 +593,9 @@
       "chomage": "2,5% · octobre 2026",
       "chomage_detail": "2,5% (octobre 2026, FRED)",
       "semaine_nb": 3,
-      "semaine_reste": 3,
+      "semaine_reste": 0,
       "semaine_penchant": 0,
-      "semaine_mot": "sans effet net",
+      "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "taux directeur, discours",
       "parutions": [
         {
@@ -613,9 +613,9 @@
       ],
       "effet": 0.0,
       "effet_mot": "sans effet net",
-      "prochain": "Taux directeur BoJ",
-      "prochain_iso": "2026-12-18T03:30:00+00:00",
-      "prochain_txt": "18 décembre"
+      "prochain": "Décision BoJ + Outlook Report",
+      "prochain_iso": "2027-01-22T12:00:00+00:00",
+      "prochain_txt": "22 janvier"
     }
   ]
 }
