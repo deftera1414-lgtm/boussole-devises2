@@ -1,8 +1,8 @@
 {
   "currencies": {
     "USD": {
-      "bias": 66,
-      "long_adj": 1,
+      "bias": 61,
+      "long_adj": -2,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -35,8 +35,8 @@
       ]
     },
     "EUR": {
-      "bias": 46,
-      "long_adj": 2,
+      "bias": 48,
+      "long_adj": 4,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -68,8 +68,8 @@
       ]
     },
     "GBP": {
-      "bias": 55,
-      "long_adj": 0,
+      "bias": 54,
+      "long_adj": -1,
       "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -100,8 +100,8 @@
       ]
     },
     "JPY": {
-      "bias": 59,
-      "long_adj": 0,
+      "bias": 60,
+      "long_adj": 1,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -132,8 +132,8 @@
       ]
     },
     "CHF": {
-      "bias": 41,
-      "long_adj": 1,
+      "bias": 36,
+      "long_adj": -1,
       "momentum": 1,
       "tilt": "neutral",
       "cpi_target": 2.0,
@@ -164,8 +164,8 @@
       ]
     },
     "CAD": {
-      "bias": 46,
-      "long_adj": -5,
+      "bias": 49,
+      "long_adj": -6,
       "momentum": 5,
       "tilt": "neutral",
       "cpi_target": 2.0,
@@ -196,8 +196,8 @@
       ]
     },
     "AUD": {
-      "bias": 48,
-      "long_adj": 3,
+      "bias": 51,
+      "long_adj": 6,
       "momentum": -2,
       "tilt": "hawkish",
       "cpi_target": 2.5,
@@ -228,7 +228,7 @@
       ]
     },
     "NZD": {
-      "bias": 39,
+      "bias": 40,
       "long_adj": -1,
       "momentum": 1,
       "tilt": "neutral",
@@ -276,7 +276,7 @@
         "event": false
       },
       "long": {
-        "prob": 46,
+        "prob": 50,
         "label": "Neutre"
       }
     },
@@ -314,8 +314,8 @@
         "event": false
       },
       "long": {
-        "prob": 55,
-        "label": "Neutre"
+        "prob": 56,
+        "label": "Haussier faible"
       }
     },
     {
@@ -328,13 +328,13 @@
         "event": false
       },
       "medium": {
-        "prob": 47,
+        "prob": 48,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 40,
-        "label": "Baissier faible"
+        "prob": 46,
+        "label": "Neutre"
       }
     },
     {
@@ -366,13 +366,13 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 52,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 53,
-        "label": "Neutre"
+        "prob": 58,
+        "label": "Haussier faible"
       }
     },
     {
@@ -390,8 +390,8 @@
         "event": false
       },
       "long": {
-        "prob": 44,
-        "label": "Baissier faible"
+        "prob": 46,
+        "label": "Neutre"
       }
     },
     {
@@ -404,12 +404,12 @@
         "event": false
       },
       "medium": {
-        "prob": 52,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 52,
+        "prob": 48,
         "label": "Neutre"
       }
     },
@@ -428,7 +428,7 @@
         "event": false
       },
       "long": {
-        "prob": 58,
+        "prob": 57,
         "label": "Haussier faible"
       }
     },
@@ -447,8 +447,8 @@
         "event": false
       },
       "long": {
-        "prob": 44,
-        "label": "Baissier faible"
+        "prob": 47,
+        "label": "Neutre"
       }
     },
     {
@@ -461,13 +461,13 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 57,
-        "label": "Haussier faible"
+        "prob": 55,
+        "label": "Neutre"
       }
     },
     {
@@ -485,7 +485,7 @@
         "event": false
       },
       "long": {
-        "prob": 56,
+        "prob": 59,
         "label": "Haussier faible"
       }
     },
@@ -504,7 +504,7 @@
         "event": false
       },
       "long": {
-        "prob": 48,
+        "prob": 46,
         "label": "Neutre"
       }
     },
@@ -523,7 +523,7 @@
         "event": false
       },
       "long": {
-        "prob": 56,
+        "prob": 59,
         "label": "Haussier faible"
       }
     },
@@ -537,13 +537,13 @@
         "event": false
       },
       "medium": {
-        "prob": 47,
+        "prob": 48,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 42,
-        "label": "Baissier faible"
+        "prob": 49,
+        "label": "Neutre"
       }
     },
     {
@@ -561,8 +561,8 @@
         "event": false
       },
       "long": {
-        "prob": 55,
-        "label": "Neutre"
+        "prob": 57,
+        "label": "Haussier faible"
       }
     },
     {
@@ -575,13 +575,13 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 52,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 54,
-        "label": "Neutre"
+        "prob": 61,
+        "label": "Haussier faible"
       }
     },
     {
@@ -599,7 +599,7 @@
         "event": false
       },
       "long": {
-        "prob": 46,
+        "prob": 48,
         "label": "Neutre"
       }
     },
@@ -613,12 +613,12 @@
         "event": false
       },
       "medium": {
-        "prob": 46,
+        "prob": 47,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 36,
+        "prob": 40,
         "label": "Baissier faible"
       }
     },
@@ -651,12 +651,12 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 48,
+        "prob": 52,
         "label": "Neutre"
       }
     },
@@ -675,7 +675,7 @@
         "event": false
       },
       "long": {
-        "prob": 40,
+        "prob": 39,
         "label": "Baissier faible"
       }
     },
@@ -689,12 +689,12 @@
         "event": false
       },
       "medium": {
-        "prob": 52,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 63,
+        "prob": 58,
         "label": "Haussier faible"
       }
     },
@@ -727,12 +727,12 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 54,
+        "prob": 49,
         "label": "Neutre"
       }
     },
@@ -746,12 +746,12 @@
         "event": false
       },
       "medium": {
-        "prob": 52,
+        "prob": 53,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 50,
+        "prob": 54,
         "label": "Neutre"
       }
     },
@@ -784,15 +784,15 @@
         "event": false
       },
       "medium": {
-        "prob": 47,
+        "prob": 46,
         "label": "Neutre",
         "event": false
       },
       "long": {
-        "prob": 42,
+        "prob": 37,
         "label": "Baissier faible"
       }
     }
   ],
-  "generated_at": "19 décembre 2026, 18h45 UTC (mise à jour automatique)"
+  "generated_at": "19 décembre 2026, 22h30 UTC (mise à jour automatique)"
 }

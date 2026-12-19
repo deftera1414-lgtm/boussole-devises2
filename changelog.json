@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "date": "2026-12-19",
+      "items": [
+        "USD — biais 66 → 61 (-5), porté par les fondamentaux",
+        "CHF — biais 41 → 36 (-5), porté par les fondamentaux"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "items": [
         "JPY — 1 evenement(s) passe(s) retire(s)",
@@ -82,13 +89,6 @@
         "GBP — biais 47 → 52 (+5), porté par les fondamentaux",
         "CAD — biais 51 → 44 (-7), porté par les fondamentaux",
         "CHF — biais 44 → 39 (-5), porté par les fondamentaux"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "items": [
-        "AUD — reunion inscrite au calendrier : Décision RBA (cash rate)",
-        "USD — chomage : 4,0% (novembre 2026, FRED) (auparavant 4,1% (octobre 2026, FRED))"
       ]
     }
   ]
