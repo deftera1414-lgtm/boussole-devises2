@@ -1,304 +1,18 @@
 {
-  "verifie_iso": "2026-12-18T23:03:09+00:00",
-  "verifie": "18 décembre 2026, 23h03 UTC",
+  "verifie_iso": "2026-12-19T02:36:32+00:00",
+  "verifie": "19 décembre 2026, 02h36 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
-    "titre": "Semaine du 14 au 20 décembre 2026",
-    "debut": "2026-12-14",
-    "fin": "2026-12-20",
-    "aujourdhui": "2026-12-18",
+    "titre": "Semaine prochaine, du 21 au 27 décembre 2026",
+    "debut": "2026-12-21",
+    "fin": "2026-12-27",
+    "aujourdhui": "2026-12-19",
     "jours": [
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-21",
         "nom": "lundi",
-        "num": "14",
-        "mois": "déce.",
-        "passe": true,
-        "aujourdhui": false,
-        "evenements": [
-          {
-            "code": "CAD",
-            "titre": "Inflation mensuelle",
-            "famille": "inflation",
-            "iso": "2026-12-14T13:30:00+00:00",
-            "heure": "13h30",
-            "consensus": "-0.4%",
-            "precedent": "0.2%",
-            "attendu": -3.0,
-            "source": "calendrier"
-          },
-          {
-            "code": "CAD",
-            "titre": "Median Inflation annuelle",
-            "famille": "inflation",
-            "iso": "2026-12-14T13:30:00+00:00",
-            "heure": "13h30",
-            "consensus": "2.1%",
-            "precedent": "2.0%",
-            "attendu": 0.5,
-            "source": "calendrier"
-          },
-          {
-            "code": "CAD",
-            "titre": "Trimmed Inflation annuelle",
-            "famille": "inflation",
-            "iso": "2026-12-14T13:30:00+00:00",
-            "heure": "13h30",
-            "consensus": "1.9%",
-            "precedent": "1.8%",
-            "attendu": 0.5,
-            "source": "calendrier"
-          }
-        ],
-        "nb": 3
-      },
-      {
-        "iso": "2026-12-15",
-        "nom": "mardi",
-        "num": "15",
-        "mois": "déce.",
-        "passe": true,
-        "aujourdhui": false,
-        "evenements": [
-          {
-            "code": "GBP",
-            "titre": "Taux de chômage",
-            "famille": "chomage",
-            "iso": "2026-12-15T07:00:00+00:00",
-            "heure": "07h00",
-            "consensus": "4.6%",
-            "precedent": "4.6%",
-            "attendu": -0.0,
-            "source": "calendrier"
-          },
-          {
-            "code": "USD",
-            "titre": "Core Prix à la production sur un mois",
-            "famille": "inflation",
-            "iso": "2026-12-15T13:30:00+00:00",
-            "heure": "13h30",
-            "consensus": "0.2%",
-            "precedent": "0.3%",
-            "attendu": -0.5,
-            "source": "calendrier"
-          },
-          {
-            "code": "USD",
-            "titre": "Prix à la production sur un mois",
-            "famille": "inflation",
-            "iso": "2026-12-15T13:30:00+00:00",
-            "heure": "13h30",
-            "consensus": "-0.1%",
-            "precedent": "0.3%",
-            "attendu": -2.0,
-            "source": "calendrier"
-          }
-        ],
-        "nb": 3
-      },
-      {
-        "iso": "2026-12-16",
-        "nom": "mercredi",
-        "num": "16",
-        "mois": "déce.",
-        "passe": true,
-        "aujourdhui": false,
-        "evenements": [
-          {
-            "code": "GBP",
-            "titre": "Inflation annuelle",
-            "famille": "inflation",
-            "iso": "2026-12-16T07:00:00+00:00",
-            "heure": "07h00",
-            "consensus": "3.7%",
-            "precedent": "3.6%",
-            "attendu": 0.5,
-            "source": "calendrier"
-          },
-          {
-            "code": "USD",
-            "titre": "Core Ventes au détail sur un mois",
-            "famille": "ventes",
-            "iso": "2026-12-16T13:30:00+00:00",
-            "heure": "13h30",
-            "consensus": "-0.1%",
-            "precedent": "0.6%",
-            "attendu": -1.75,
-            "source": "calendrier"
-          },
-          {
-            "code": "USD",
-            "titre": "Ventes au détail sur un mois",
-            "famille": "ventes",
-            "iso": "2026-12-16T13:30:00+00:00",
-            "heure": "13h30",
-            "consensus": "0.0%",
-            "precedent": "0.2%",
-            "attendu": -0.5,
-            "source": "calendrier"
-          },
-          {
-            "code": "NZD",
-            "titre": "PIB sur un trimestre",
-            "famille": "croissance",
-            "iso": "2026-12-16T21:45:00+00:00",
-            "heure": "21h45",
-            "consensus": "0.5%",
-            "precedent": "0.2%",
-            "attendu": 1.5,
-            "source": "calendrier"
-          }
-        ],
-        "nb": 4
-      },
-      {
-        "iso": "2026-12-17",
-        "nom": "jeudi",
-        "num": "17",
-        "mois": "déce.",
-        "passe": true,
-        "aujourdhui": false,
-        "evenements": [
-          {
-            "code": "AUD",
-            "titre": "Variation de l'emploi",
-            "famille": "emploi",
-            "iso": "2026-12-17T00:30:00+00:00",
-            "heure": "00h30",
-            "consensus": "21.5K",
-            "precedent": "-43.5K",
-            "attendu": 3.0,
-            "source": "calendrier"
-          },
-          {
-            "code": "AUD",
-            "titre": "Taux de chômage",
-            "famille": "chomage",
-            "iso": "2026-12-17T00:30:00+00:00",
-            "heure": "00h30",
-            "consensus": "4.9%",
-            "precedent": "4.9%",
-            "attendu": -0.0,
-            "source": "calendrier"
-          },
-          {
-            "code": "GBP",
-            "titre": "Monetary Policy Summary",
-            "famille": null,
-            "iso": "2026-12-17T12:00:00+00:00",
-            "heure": "12h00",
-            "consensus": "",
-            "precedent": "",
-            "attendu": null,
-            "source": "calendrier"
-          },
-          {
-            "code": "GBP",
-            "titre": "MPC Taux directeur (Bank Rate) Votes",
-            "famille": "taux",
-            "iso": "2026-12-17T12:00:00+00:00",
-            "heure": "12h00",
-            "consensus": "5-0-4",
-            "precedent": "9-0-0",
-            "attendu": -3.0,
-            "source": "calendrier"
-          },
-          {
-            "code": "GBP",
-            "titre": "Taux directeur (Bank Rate)",
-            "famille": "taux",
-            "iso": "2026-12-17T12:00:00+00:00",
-            "heure": "12h00",
-            "consensus": "4.25%",
-            "precedent": "4.00%",
-            "attendu": 1.0,
-            "source": "calendrier"
-          },
-          {
-            "code": "EUR",
-            "titre": "Taux de refinancement BCE",
-            "famille": "taux",
-            "iso": "2026-12-17T13:15:00+00:00",
-            "heure": "13h15",
-            "consensus": "2.90%",
-            "precedent": "2.65%",
-            "attendu": 1.0,
-            "source": "calendrier"
-          },
-          {
-            "code": "EUR",
-            "titre": "Rapport de politique monétaire",
-            "famille": "taux",
-            "iso": "2026-12-17T13:15:00+00:00",
-            "heure": "13h15",
-            "consensus": "",
-            "precedent": "",
-            "attendu": null,
-            "source": "calendrier"
-          },
-          {
-            "code": "EUR",
-            "titre": "Conférence de presse BCE",
-            "famille": "discours",
-            "iso": "2026-12-17T13:45:00+00:00",
-            "heure": "13h45",
-            "consensus": "",
-            "precedent": "",
-            "attendu": null,
-            "source": "calendrier"
-          }
-        ],
-        "nb": 8
-      },
-      {
-        "iso": "2026-12-18",
-        "nom": "vendredi",
-        "num": "18",
-        "mois": "déce.",
-        "passe": false,
-        "aujourdhui": true,
-        "evenements": [
-          {
-            "code": "JPY",
-            "titre": "Taux directeur BoJ",
-            "famille": "taux",
-            "iso": "2026-12-18T02:53:00+00:00",
-            "heure": "02h53",
-            "consensus": "<1.50%",
-            "precedent": "<1.25%",
-            "attendu": null,
-            "source": "calendrier"
-          },
-          {
-            "code": "JPY",
-            "titre": "Rapport de politique monétaire",
-            "famille": "taux",
-            "iso": "2026-12-18T02:53:00+00:00",
-            "heure": "02h53",
-            "consensus": "",
-            "precedent": "",
-            "attendu": null,
-            "source": "calendrier"
-          },
-          {
-            "code": "JPY",
-            "titre": "Conférence de presse BoJ",
-            "famille": "discours",
-            "iso": "2026-12-18T06:30:00+00:00",
-            "heure": "06h30",
-            "consensus": "",
-            "precedent": "",
-            "attendu": null,
-            "source": "calendrier"
-          }
-        ],
-        "nb": 3
-      },
-      {
-        "iso": "2026-12-19",
-        "nom": "samedi",
-        "num": "19",
+        "num": "21",
         "mois": "déce.",
         "passe": false,
         "aujourdhui": false,
@@ -306,9 +20,59 @@
         "nb": 0
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-22",
+        "nom": "mardi",
+        "num": "22",
+        "mois": "déce.",
+        "passe": false,
+        "aujourdhui": false,
+        "evenements": [],
+        "nb": 0
+      },
+      {
+        "iso": "2026-12-23",
+        "nom": "mercredi",
+        "num": "23",
+        "mois": "déce.",
+        "passe": false,
+        "aujourdhui": false,
+        "evenements": [],
+        "nb": 0
+      },
+      {
+        "iso": "2026-12-24",
+        "nom": "jeudi",
+        "num": "24",
+        "mois": "déce.",
+        "passe": false,
+        "aujourdhui": false,
+        "evenements": [],
+        "nb": 0
+      },
+      {
+        "iso": "2026-12-25",
+        "nom": "vendredi",
+        "num": "25",
+        "mois": "déce.",
+        "passe": false,
+        "aujourdhui": false,
+        "evenements": [],
+        "nb": 0
+      },
+      {
+        "iso": "2026-12-26",
+        "nom": "samedi",
+        "num": "26",
+        "mois": "déce.",
+        "passe": false,
+        "aujourdhui": false,
+        "evenements": [],
+        "nb": 0
+      },
+      {
+        "iso": "2026-12-27",
         "nom": "dimanche",
-        "num": "20",
+        "num": "27",
         "mois": "déce.",
         "passe": false,
         "aujourdhui": false,
@@ -316,10 +80,10 @@
         "nb": 0
       }
     ],
-    "nb": 21,
+    "nb": 0,
     "reste": 0,
-    "prochaine": false,
-    "en_attente": false
+    "prochaine": true,
+    "en_attente": true
   },
   "faits": [
     {
@@ -331,8 +95,8 @@
       "avant": "4,0% · octobre 2026",
       "variation": "-0,4 pt",
       "cran": -2.0,
-      "age": 1,
-      "poids": -1.71,
+      "age": 2,
+      "poids": -1.43,
       "code": "EUR"
     },
     {
@@ -344,8 +108,8 @@
       "avant": "4,9% · juillet 2026",
       "variation": "-0,3 pt",
       "cran": 1.5,
-      "age": 2,
-      "poids": 1.07,
+      "age": 3,
+      "poids": 0.86,
       "code": "GBP"
     },
     {
@@ -357,8 +121,8 @@
       "avant": "6,7% · octobre 2026",
       "variation": "-0,3 pt",
       "cran": 1.5,
-      "age": 2,
-      "poids": 1.07,
+      "age": 3,
+      "poids": 0.86,
       "code": "CAD"
     }
   ],
@@ -368,16 +132,16 @@
       "banque": "Banque centrale européenne (BCE)",
       "taux": "Taux de dépôt 2,50%",
       "ton": "resserrement",
-      "biais": 48,
+      "biais": 46,
       "inflation": "3,6% · novembre 2026",
       "inflation_detail": "3,6% (novembre 2026, FRED)",
       "chomage": "6,4% · juillet 2026",
       "chomage_detail": "6,4% (juillet 2026, stable)",
-      "semaine_nb": 3,
+      "semaine_nb": 0,
       "semaine_reste": 0,
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "taux directeur, discours",
+      "semaine_resume": "",
       "parutions": [
         {
           "famille": "inflation",
@@ -388,12 +152,12 @@
           "avant": "4,0% · octobre 2026",
           "variation": "-0,4 pt",
           "cran": -2.0,
-          "age": 1,
-          "poids": -1.71
+          "age": 2,
+          "poids": -1.43
         }
       ],
-      "effet": -1.71,
-      "effet_mot": "nettement défavorable",
+      "effet": -1.43,
+      "effet_mot": "défavorable",
       "prochain": "Décision BCE (taux de dépôt)",
       "prochain_iso": "2027-02-04T12:00:00+00:00",
       "prochain_txt": "4 février"
@@ -403,16 +167,16 @@
       "banque": "Bank of England (BoE)",
       "taux": "3,75%",
       "ton": "resserrement",
-      "biais": 51,
+      "biais": 55,
       "inflation": "3,1% · août 2026",
       "inflation_detail": "3,1% (août 2026) ; cœur stable à 2,6%, services à 3,4% — le MPC projette environ 3,75% au T4 2026 et légèrement au-dessus de 4% au T1 2027",
       "chomage": "4,6% · août 2026",
       "chomage_detail": "4,6% (août 2026, FRED)",
-      "semaine_nb": 5,
+      "semaine_nb": 0,
       "semaine_reste": 0,
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "chômage, inflation, taux directeur",
+      "semaine_resume": "",
       "parutions": [
         {
           "famille": "chomage",
@@ -423,11 +187,11 @@
           "avant": "4,9% · juillet 2026",
           "variation": "-0,3 pt",
           "cran": 1.5,
-          "age": 2,
-          "poids": 1.07
+          "age": 3,
+          "poids": 0.86
         }
       ],
-      "effet": 1.07,
+      "effet": 0.86,
       "effet_mot": "favorable",
       "prochain": "Décision BoE (Bank Rate) + rapport",
       "prochain_iso": "2027-02-04T12:00:00+00:00",
@@ -438,16 +202,16 @@
       "banque": "Reserve Bank of Australia (RBA)",
       "taux": "4,35%",
       "ton": "resserrement",
-      "biais": 53,
+      "biais": 48,
       "inflation": "3,5% · juillet 2026",
       "inflation_detail": "3,5% (juillet 2026, IPC mensuel) ; moyenne tronquée inchangée à 3,6%",
       "chomage": "4,9% · octobre 2026",
       "chomage_detail": "4,9% (octobre 2026, FRED)",
-      "semaine_nb": 2,
+      "semaine_nb": 0,
       "semaine_reste": 0,
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "emploi, chômage",
+      "semaine_resume": "",
       "parutions": [
         {
           "famille": "chomage",
@@ -458,11 +222,11 @@
           "avant": "4,7% · septembre 2026",
           "variation": "+0,2 pt",
           "cran": -1.0,
-          "age": 2,
-          "poids": -0.71
+          "age": 3,
+          "poids": -0.57
         }
       ],
-      "effet": -0.71,
+      "effet": -0.57,
       "effet_mot": "défavorable",
       "prochain": "Décision RBA + SoMP",
       "prochain_iso": "2027-02-09T12:00:00+00:00",
@@ -473,16 +237,16 @@
       "banque": "Reserve Bank of New Zealand (RBNZ)",
       "taux": "2,75%",
       "ton": "neutre",
-      "biais": 44,
+      "biais": 39,
       "inflation": "4,1% · T2 2026",
       "inflation_detail": "4,1% (T2 2026, au-dessus de la bande cible 1-3%, plus haut depuis fin 2023)",
       "chomage": "5,7% · juillet 2026",
       "chomage_detail": "5,7% (juillet 2026, FRED)",
-      "semaine_nb": 1,
+      "semaine_nb": 0,
       "semaine_reste": 0,
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "croissance",
+      "semaine_resume": "",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
@@ -495,16 +259,16 @@
       "banque": "Federal Reserve",
       "taux": "3,75%–4,00%",
       "ton": "resserrement",
-      "biais": 65,
+      "biais": 66,
       "inflation": "3,7% · novembre 2026",
       "inflation_detail": "3,7% (novembre 2026, FRED)",
       "chomage": "4,0% · novembre 2026",
       "chomage_detail": "4,0% (novembre 2026, FRED)",
-      "semaine_nb": 4,
+      "semaine_nb": 0,
       "semaine_reste": 0,
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "inflation, ventes au détail",
+      "semaine_resume": "",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
@@ -517,16 +281,16 @@
       "banque": "Bank of Canada (BoC)",
       "taux": "2,25%",
       "ton": "neutre",
-      "biais": 47,
+      "biais": 46,
       "inflation": "3,0% · août 2026",
       "inflation_detail": "3,0% (août 2026, stable, tirée par l'essence) — sommet de la fourchette cible 1-3%",
       "chomage": "6,4% · novembre 2026",
       "chomage_detail": "6,4% (novembre 2026, FRED)",
-      "semaine_nb": 3,
+      "semaine_nb": 0,
       "semaine_reste": 0,
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "inflation",
+      "semaine_resume": "",
       "parutions": [
         {
           "famille": "chomage",
@@ -537,11 +301,11 @@
           "avant": "6,7% · octobre 2026",
           "variation": "-0,3 pt",
           "cran": 1.5,
-          "age": 2,
-          "poids": 1.07
+          "age": 3,
+          "poids": 0.86
         }
       ],
-      "effet": 1.07,
+      "effet": 0.86,
       "effet_mot": "favorable",
       "prochain": "Décision BdC + rapport",
       "prochain_iso": "2027-01-27T12:00:00+00:00",
@@ -552,7 +316,7 @@
       "banque": "Banque nationale suisse (BNS)",
       "taux": "0,00%",
       "ton": "neutre",
-      "biais": 38,
+      "biais": 41,
       "inflation": "1,5% · novembre 2026",
       "inflation_detail": "1,5% (novembre 2026, FRED)",
       "chomage": "3,0% · août 2026",
@@ -572,11 +336,11 @@
           "avant": "1,6% · octobre 2026",
           "variation": "-0,1 pt",
           "cran": -0.5,
-          "age": 1,
-          "poids": -0.43
+          "age": 2,
+          "poids": -0.36
         }
       ],
-      "effet": -0.43,
+      "effet": -0.36,
       "effet_mot": "défavorable",
       "prochain": "Décision BNS (examen trimestriel)",
       "prochain_iso": "2027-03-18T12:00:00+00:00",
@@ -587,16 +351,16 @@
       "banque": "Bank of Japan (BoJ)",
       "taux": "1,25%",
       "ton": "resserrement",
-      "biais": 54,
+      "biais": 59,
       "inflation": "1,7% · août 2026",
       "inflation_detail": "1,7% (août 2026, IPC core national, sous le consensus de 1,8% — premier ralentissement en quatre mois) ; core-core à 1,9%, au plus haut en trois mois",
       "chomage": "2,5% · octobre 2026",
       "chomage_detail": "2,5% (octobre 2026, FRED)",
-      "semaine_nb": 3,
+      "semaine_nb": 0,
       "semaine_reste": 0,
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "taux directeur, discours",
+      "semaine_resume": "",
       "parutions": [
         {
           "famille": "chomage",
@@ -607,7 +371,7 @@
           "avant": "2,5% · septembre 2026",
           "variation": "+0,0 pt",
           "cran": -0.0,
-          "age": 2,
+          "age": 3,
           "poids": -0.0
         }
       ],
