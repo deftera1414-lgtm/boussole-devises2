@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-20T01:24:24+00:00",
+  "calcule_iso": "2026-12-20T07:03:04+00:00",
   "seance": "2026-12-11",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -119,12 +119,12 @@
     },
     {
       "paire": "USD/CAD",
-      "ecart": 20,
+      "ecart": 19,
       "soutien": 0.62,
       "attendu_5j": 0.11,
       "sigma_5j": 0.72,
-      "rapport": 0.16,
-      "score": 12.5,
+      "rapport": 0.15,
+      "score": 11.9,
       "echeance": null
     },
     {
@@ -204,7 +204,7 @@
   "devises": {
     "EUR": {
       "biais": 46,
-      "biais_avant": 48,
+      "biais_avant": 46,
       "biais_7j": 46,
       "momentum": -1,
       "long_adj": 2,
@@ -367,7 +367,7 @@
     },
     "GBP": {
       "biais": 55,
-      "biais_avant": 54,
+      "biais_avant": 55,
       "biais_7j": 54,
       "momentum": 2,
       "long_adj": 0,
@@ -530,7 +530,7 @@
     },
     "AUD": {
       "biais": 48,
-      "biais_avant": 51,
+      "biais_avant": 48,
       "biais_7j": 55,
       "momentum": -2,
       "long_adj": 3,
@@ -693,7 +693,7 @@
     },
     "NZD": {
       "biais": 39,
-      "biais_avant": 40,
+      "biais_avant": 39,
       "biais_7j": 45,
       "momentum": 1,
       "long_adj": -1,
@@ -856,13 +856,13 @@
     },
     "USD": {
       "biais": 66,
-      "biais_avant": 61,
+      "biais_avant": 66,
       "biais_7j": 58,
       "momentum": -1,
       "long_adj": 1,
       "fondamental": 1.99,
       "technique": 8.77,
-      "flux": 0.0,
+      "flux": -0.4,
       "positionnement": 7.45,
       "pos_detail": {
         "net_pct": 32.7,
@@ -1018,14 +1018,14 @@
       }
     },
     "CAD": {
-      "biais": 46,
-      "biais_avant": 49,
+      "biais": 47,
+      "biais_avant": 46,
       "biais_7j": 43,
       "momentum": 5,
-      "long_adj": -5,
+      "long_adj": -7,
       "fondamental": -1.48,
       "technique": 4.82,
-      "flux": 1.02,
+      "flux": 3.02,
       "positionnement": -3.67,
       "pos_detail": {
         "net_pct": -42.05,
@@ -1173,7 +1173,7 @@
         79.5,
         83.6
       ],
-      "attendu_5j": -0.02,
+      "attendu_5j": -0.015,
       "sigma_5j": 0.5,
       "jumelle": {
         "code": "NZD",
@@ -1182,7 +1182,7 @@
     },
     "CHF": {
       "biais": 41,
-      "biais_avant": 36,
+      "biais_avant": 41,
       "biais_7j": 40,
       "momentum": 1,
       "long_adj": 1,
@@ -1345,7 +1345,7 @@
     },
     "JPY": {
       "biais": 59,
-      "biais_avant": 60,
+      "biais_avant": 59,
       "biais_7j": 56,
       "momentum": -1,
       "long_adj": 0,

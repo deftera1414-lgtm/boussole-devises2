@@ -164,8 +164,8 @@
       ]
     },
     "CAD": {
-      "bias": 46,
-      "long_adj": -5,
+      "bias": 47,
+      "long_adj": -7,
       "momentum": 5,
       "tilt": "neutral",
       "cpi_target": 2.0,
@@ -466,7 +466,7 @@
         "event": false
       },
       "long": {
-        "prob": 57,
+        "prob": 58,
         "label": "Haussier faible"
       }
     },
@@ -561,8 +561,8 @@
         "event": false
       },
       "long": {
-        "prob": 55,
-        "label": "Neutre"
+        "prob": 56,
+        "label": "Haussier faible"
       }
     },
     {
@@ -637,7 +637,7 @@
         "event": false
       },
       "long": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre"
       }
     },
@@ -694,7 +694,7 @@
         "event": false
       },
       "long": {
-        "prob": 63,
+        "prob": 64,
         "label": "Haussier faible"
       }
     },
@@ -751,7 +751,7 @@
         "event": false
       },
       "long": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre"
       }
     },
@@ -770,7 +770,7 @@
         "event": false
       },
       "long": {
-        "prob": 41,
+        "prob": 40,
         "label": "Baissier faible"
       }
     },
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "generated_at": "20 décembre 2026, 01h23 UTC (mise à jour automatique)"
+  "generated_at": "20 décembre 2026, 07h02 UTC (mise à jour automatique)"
 }
