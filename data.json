@@ -35,8 +35,8 @@
       ]
     },
     "EUR": {
-      "bias": 46,
-      "long_adj": 2,
+      "bias": 47,
+      "long_adj": 1,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -69,7 +69,7 @@
     },
     "GBP": {
       "bias": 55,
-      "long_adj": 0,
+      "long_adj": 1,
       "momentum": 2,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -165,7 +165,7 @@
     },
     "CAD": {
       "bias": 47,
-      "long_adj": -7,
+      "long_adj": -6,
       "momentum": 5,
       "tilt": "neutral",
       "cpi_target": 2.0,
@@ -366,7 +366,7 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
@@ -428,7 +428,7 @@
         "event": false
       },
       "long": {
-        "prob": 58,
+        "prob": 59,
         "label": "Haussier faible"
       }
     },
@@ -485,7 +485,7 @@
         "event": false
       },
       "long": {
-        "prob": 56,
+        "prob": 57,
         "label": "Haussier faible"
       }
     },
@@ -561,8 +561,8 @@
         "event": false
       },
       "long": {
-        "prob": 56,
-        "label": "Haussier faible"
+        "prob": 55,
+        "label": "Neutre"
       }
     },
     {
@@ -637,7 +637,7 @@
         "event": false
       },
       "long": {
-        "prob": 49,
+        "prob": 48,
         "label": "Neutre"
       }
     },
@@ -694,7 +694,7 @@
         "event": false
       },
       "long": {
-        "prob": 64,
+        "prob": 63,
         "label": "Haussier faible"
       }
     },
@@ -751,7 +751,7 @@
         "event": false
       },
       "long": {
-        "prob": 49,
+        "prob": 50,
         "label": "Neutre"
       }
     },
@@ -770,7 +770,7 @@
         "event": false
       },
       "long": {
-        "prob": 40,
+        "prob": 41,
         "label": "Baissier faible"
       }
     },
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "generated_at": "20 décembre 2026, 22h46 UTC (mise à jour automatique)"
+  "generated_at": "21 décembre 2026, 02h36 UTC (mise à jour automatique)"
 }
