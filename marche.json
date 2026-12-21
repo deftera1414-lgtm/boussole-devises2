@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-21T09:36:56+00:00",
+  "calcule_iso": "2026-12-21T13:51:49+00:00",
   "seance": "2026-12-11",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -88,26 +88,6 @@
   },
   "convictions": [
     {
-      "paire": "USD/NZD",
-      "ecart": 27,
-      "soutien": 0.62,
-      "attendu_5j": 0.15,
-      "sigma_5j": 0.97,
-      "rapport": 0.16,
-      "score": 16.9,
-      "echeance": null
-    },
-    {
-      "paire": "USD/CHF",
-      "ecart": 25,
-      "soutien": 0.62,
-      "attendu_5j": 0.15,
-      "sigma_5j": 1.02,
-      "rapport": 0.15,
-      "score": 15.6,
-      "echeance": null
-    },
-    {
       "paire": "JPY/NZD",
       "ecart": 20,
       "soutien": 0.62,
@@ -115,16 +95,6 @@
       "sigma_5j": 1.02,
       "rapport": 0.12,
       "score": 12.5,
-      "echeance": null
-    },
-    {
-      "paire": "USD/CAD",
-      "ecart": 19,
-      "soutien": 0.62,
-      "attendu_5j": 0.11,
-      "sigma_5j": 0.72,
-      "rapport": 0.15,
-      "score": 11.9,
       "echeance": null
     },
     {
@@ -136,6 +106,48 @@
       "rapport": 0.13,
       "score": 11.2,
       "echeance": null
+    },
+    {
+      "paire": "USD/NZD",
+      "ecart": 27,
+      "soutien": 0.62,
+      "attendu_5j": 0.12,
+      "sigma_5j": 0.97,
+      "rapport": 0.12,
+      "score": 10.1,
+      "echeance": {
+        "code": "USD",
+        "heures": 48,
+        "quoi": "Indice PCE sous-jacent sur un mois"
+      }
+    },
+    {
+      "paire": "USD/CHF",
+      "ecart": 25,
+      "soutien": 0.62,
+      "attendu_5j": 0.12,
+      "sigma_5j": 1.02,
+      "rapport": 0.11,
+      "score": 9.4,
+      "echeance": {
+        "code": "USD",
+        "heures": 48,
+        "quoi": "Indice PCE sous-jacent sur un mois"
+      }
+    },
+    {
+      "paire": "USD/CAD",
+      "ecart": 19,
+      "soutien": 0.62,
+      "attendu_5j": 0.07,
+      "sigma_5j": 0.72,
+      "rapport": 0.09,
+      "score": 7.1,
+      "echeance": {
+        "code": "USD",
+        "heures": 48,
+        "quoi": "Indice PCE sous-jacent sur un mois"
+      }
     }
   ],
   "grappes": [
@@ -1010,7 +1022,11 @@
         100.0,
         99.8
       ],
-      "attendu_5j": 0.094,
+      "echeance": {
+        "heures": 48,
+        "quoi": "Indice PCE sous-jacent sur un mois"
+      },
+      "attendu_5j": 0.057,
       "sigma_5j": 0.59,
       "jumelle": {
         "code": "NZD",
@@ -1173,7 +1189,11 @@
         79.5,
         83.6
       ],
-      "attendu_5j": -0.015,
+      "echeance": {
+        "heures": 48,
+        "quoi": "PIB sur un mois"
+      },
+      "attendu_5j": -0.009,
       "sigma_5j": 0.5,
       "jumelle": {
         "code": "NZD",
