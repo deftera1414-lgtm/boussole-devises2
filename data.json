@@ -1,7 +1,7 @@
 {
   "currencies": {
     "USD": {
-      "bias": 65,
+      "bias": 66,
       "long_adj": 1,
       "momentum": -1,
       "tilt": "hawkish",
@@ -164,7 +164,7 @@
       ]
     },
     "CAD": {
-      "bias": 47,
+      "bias": 46,
       "long_adj": -6,
       "momentum": 5,
       "tilt": "neutral",
@@ -196,7 +196,7 @@
       ]
     },
     "AUD": {
-      "bias": 49,
+      "bias": 48,
       "long_adj": 2,
       "momentum": -2,
       "tilt": "hawkish",
@@ -295,7 +295,7 @@
         "event": false
       },
       "long": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre"
       }
     },
@@ -333,7 +333,7 @@
         "event": false
       },
       "long": {
-        "prob": 41,
+        "prob": 40,
         "label": "Baissier faible"
       }
     },
@@ -409,7 +409,7 @@
         "event": false
       },
       "long": {
-        "prob": 52,
+        "prob": 53,
         "label": "Neutre"
       }
     },
@@ -447,8 +447,8 @@
         "event": false
       },
       "long": {
-        "prob": 45,
-        "label": "Neutre"
+        "prob": 44,
+        "label": "Baissier faible"
       }
     },
     {
@@ -580,7 +580,7 @@
         "event": false
       },
       "long": {
-        "prob": 55,
+        "prob": 54,
         "label": "Neutre"
       }
     },
@@ -637,7 +637,7 @@
         "event": false
       },
       "long": {
-        "prob": 48,
+        "prob": 49,
         "label": "Neutre"
       }
     },
@@ -694,7 +694,7 @@
         "event": false
       },
       "long": {
-        "prob": 62,
+        "prob": 64,
         "label": "Haussier faible"
       }
     },
@@ -713,7 +713,7 @@
         "event": false
       },
       "long": {
-        "prob": 62,
+        "prob": 63,
         "label": "Haussier faible"
       }
     },
@@ -770,7 +770,7 @@
         "event": false
       },
       "long": {
-        "prob": 41,
+        "prob": 40,
         "label": "Baissier faible"
       }
     },
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "generated_at": "22 décembre 2026, 17h11 UTC (mise à jour automatique)"
+  "generated_at": "22 décembre 2026, 22h24 UTC (mise à jour automatique)"
 }
