@@ -1,6 +1,6 @@
 {
-  "generated_at": "22 décembre 2026, 22h24 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-22T22:24:42+00:00",
+  "generated_at": "23 décembre 2026, 02h52 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-23T02:52:36+00:00",
   "currencies": {
     "USD": {
       "bias": 66,
@@ -70,9 +70,9 @@
       ]
     },
     "GBP": {
-      "bias": 54,
+      "bias": 53,
       "long_adj": 2,
-      "momentum": 2,
+      "momentum": 1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
       "event_6h": false,
@@ -198,7 +198,7 @@
       ]
     },
     "AUD": {
-      "bias": 48,
+      "bias": 49,
       "long_adj": 2,
       "momentum": -2,
       "tilt": "hawkish",

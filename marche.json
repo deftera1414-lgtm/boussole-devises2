@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-22T22:25:05+00:00",
+  "calcule_iso": "2026-12-23T02:52:56+00:00",
   "seance": "2026-12-18",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -97,7 +97,7 @@
       "score": 9.8,
       "echeance": {
         "code": "USD",
-        "heures": 15,
+        "heures": 11,
         "quoi": "Indice PCE sous-jacent sur un mois"
       }
     },
@@ -111,7 +111,7 @@
       "score": 9.8,
       "echeance": {
         "code": "USD",
-        "heures": 15,
+        "heures": 11,
         "quoi": "Indice PCE sous-jacent sur un mois"
       }
     },
@@ -125,7 +125,7 @@
       "score": 8.0,
       "echeance": {
         "code": "USD",
-        "heures": 15,
+        "heures": 11,
         "quoi": "Indice PCE sous-jacent sur un mois"
       }
     },
@@ -139,7 +139,7 @@
       "score": 7.1,
       "echeance": {
         "code": "JPY",
-        "heures": 27,
+        "heures": 22,
         "quoi": "Gouverneur BoJ Ueda — discours"
       }
     },
@@ -153,7 +153,7 @@
       "score": 7.1,
       "echeance": {
         "code": "JPY",
-        "heures": 27,
+        "heures": 22,
         "quoi": "Gouverneur BoJ Ueda — discours"
       }
     }
@@ -230,7 +230,7 @@
       "long_adj": 1,
       "fondamental": 0.5,
       "technique": -3.5,
-      "flux": -0.91,
+      "flux": -0.46,
       "positionnement": -2.51,
       "pos_detail": {
         "net_pct": -9.48,
@@ -386,14 +386,14 @@
       }
     },
     "GBP": {
-      "biais": 54,
+      "biais": 53,
       "biais_avant": 54,
       "biais_7j": 55,
-      "momentum": 2,
+      "momentum": 1,
       "long_adj": 2,
       "fondamental": 0.69,
       "technique": -0.97,
-      "flux": 0.34,
+      "flux": 0.0,
       "positionnement": 2.32,
       "pos_detail": {
         "net_pct": -4.08,
@@ -541,7 +541,7 @@
         42.9,
         37.6
       ],
-      "attendu_5j": 0.013,
+      "attendu_5j": 0.01,
       "sigma_5j": 0.32,
       "jumelle": {
         "code": "EUR",
@@ -549,14 +549,14 @@
       }
     },
     "AUD": {
-      "biais": 48,
-      "biais_avant": 49,
+      "biais": 49,
+      "biais_avant": 48,
       "biais_7j": 49,
       "momentum": -2,
       "long_adj": 2,
       "fondamental": 1.61,
       "technique": -5.56,
-      "flux": -0.22,
+      "flux": 0.0,
       "positionnement": -2.86,
       "pos_detail": {
         "net_pct": -30.19,
@@ -704,7 +704,7 @@
         7.3,
         15.4
       ],
-      "attendu_5j": -0.019,
+      "attendu_5j": -0.009,
       "sigma_5j": 0.94,
       "jumelle": {
         "code": "CHF",
@@ -876,7 +876,7 @@
     },
     "USD": {
       "biais": 66,
-      "biais_avant": 65,
+      "biais_avant": 66,
       "biais_7j": 65,
       "momentum": -1,
       "long_adj": 1,
@@ -1031,7 +1031,7 @@
         92.5
       ],
       "echeance": {
-        "heures": 15,
+        "heures": 11,
         "quoi": "Indice PCE sous-jacent sur un mois"
       },
       "attendu_5j": 0.062,
@@ -1043,13 +1043,13 @@
     },
     "CAD": {
       "biais": 46,
-      "biais_avant": 47,
+      "biais_avant": 46,
       "biais_7j": 47,
       "momentum": 5,
       "long_adj": -6,
       "fondamental": -1.46,
       "technique": 4.71,
-      "flux": 2.34,
+      "flux": 2.0,
       "positionnement": -3.67,
       "pos_detail": {
         "net_pct": -42.05,
@@ -1198,7 +1198,7 @@
         88.0
       ],
       "echeance": {
-        "heures": 15,
+        "heures": 11,
         "quoi": "PIB sur un mois"
       },
       "attendu_5j": -0.012,
@@ -1216,7 +1216,7 @@
       "long_adj": 1,
       "fondamental": -3.65,
       "technique": -5.52,
-      "flux": -0.22,
+      "flux": -0.11,
       "positionnement": 1.32,
       "pos_detail": {
         "net_pct": -21.03,
@@ -1528,7 +1528,7 @@
         96.0
       ],
       "echeance": {
-        "heures": 27,
+        "heures": 22,
         "quoi": "Gouverneur BoJ Ueda — discours"
       },
       "attendu_5j": 0.036,
