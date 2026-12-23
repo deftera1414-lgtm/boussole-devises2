@@ -1,6 +1,13 @@
 {
   "entries": [
     {
+      "date": "2026-12-23",
+      "items": [
+        "GBP — biais 53 → 47 (-6), porté par le positionnement des grands spéculateurs",
+        "JPY — biais 59 → 63 (+4), porté par le positionnement des grands spéculateurs"
+      ]
+    },
+    {
       "date": "2026-12-20",
       "items": [
         "USD — biais 61 → 66 (+5), porté par le positionnement des grands spéculateurs",
@@ -78,13 +85,6 @@
         "CAD — prochaine reunion : 27 janvier 2027 — Décision BdC + rapport",
         "USD — 1 evenement(s) passe(s) retire(s)",
         "USD — prochaine reunion : 27 janvier 2027 — Décision FOMC (Fed)"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "items": [
-        "AUD — 1 evenement(s) passe(s) retire(s)",
-        "AUD — prochaine reunion : 9 février 2027 — Décision RBA + SoMP"
       ]
     }
   ]
