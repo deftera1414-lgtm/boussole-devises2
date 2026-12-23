@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-23T10:49:59+00:00",
+  "calcule_iso": "2026-12-23T12:54:13+00:00",
   "seance": "2026-12-18",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -97,7 +97,7 @@
       "score": 9.8,
       "echeance": {
         "code": "USD",
-        "heures": 3,
+        "heures": 1,
         "quoi": "Indice PCE sous-jacent sur un mois"
       }
     },
@@ -111,7 +111,7 @@
       "score": 9.8,
       "echeance": {
         "code": "USD",
-        "heures": 3,
+        "heures": 1,
         "quoi": "Indice PCE sous-jacent sur un mois"
       }
     },
@@ -125,7 +125,7 @@
       "score": 8.0,
       "echeance": {
         "code": "USD",
-        "heures": 3,
+        "heures": 1,
         "quoi": "Indice PCE sous-jacent sur un mois"
       }
     },
@@ -139,7 +139,7 @@
       "score": 7.1,
       "echeance": {
         "code": "JPY",
-        "heures": 14,
+        "heures": 12,
         "quoi": "Gouverneur BoJ Ueda — discours"
       }
     },
@@ -153,7 +153,7 @@
       "score": 7.1,
       "echeance": {
         "code": "JPY",
-        "heures": 14,
+        "heures": 12,
         "quoi": "Gouverneur BoJ Ueda — discours"
       }
     }
@@ -1031,7 +1031,7 @@
         92.5
       ],
       "echeance": {
-        "heures": 3,
+        "heures": 1,
         "quoi": "Indice PCE sous-jacent sur un mois"
       },
       "attendu_5j": 0.062,
@@ -1198,7 +1198,7 @@
         88.0
       ],
       "echeance": {
-        "heures": 3,
+        "heures": 1,
         "quoi": "PIB sur un mois"
       },
       "attendu_5j": -0.012,
@@ -1528,7 +1528,7 @@
         96.0
       ],
       "echeance": {
-        "heures": 14,
+        "heures": 12,
         "quoi": "Gouverneur BoJ Ueda — discours"
       },
       "attendu_5j": 0.036,
