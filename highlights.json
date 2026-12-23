@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-12-23T02:52:56+00:00",
-  "verifie": "23 décembre 2026, 02h52 UTC",
+  "verifie_iso": "2026-12-23T10:49:59+00:00",
+  "verifie": "23 décembre 2026, 10h49 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -173,7 +173,7 @@
       "banque": "Bank of England (BoE)",
       "taux": "3,75%",
       "ton": "resserrement",
-      "biais": 54,
+      "biais": 53,
       "inflation": "3,1% · août 2026",
       "inflation_detail": "3,1% (août 2026) ; cœur stable à 2,6%, services à 3,4% — le MPC projette environ 3,75% au T4 2026 et légèrement au-dessus de 4% au T1 2027",
       "chomage": "4,6% · août 2026",
@@ -208,7 +208,7 @@
       "banque": "Reserve Bank of Australia (RBA)",
       "taux": "4,35%",
       "ton": "resserrement",
-      "biais": 48,
+      "biais": 49,
       "inflation": "3,5% · juillet 2026",
       "inflation_detail": "3,5% (juillet 2026, IPC mensuel) ; moyenne tronquée inchangée à 3,6%",
       "chomage": "4,9% · octobre 2026",
