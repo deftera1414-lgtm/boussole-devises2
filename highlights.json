@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-12-23T12:54:13+00:00",
-  "verifie": "23 décembre 2026, 12h54 UTC",
+  "verifie_iso": "2026-12-23T18:11:11+00:00",
+  "verifie": "23 décembre 2026, 18h11 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -127,7 +127,7 @@
       }
     ],
     "nb": 4,
-    "reste": 4,
+    "reste": 1,
     "prochaine": false,
     "en_attente": false
   },
@@ -271,16 +271,16 @@
       "chomage": "4,0% · novembre 2026",
       "chomage_detail": "4,0% (novembre 2026, FRED)",
       "semaine_nb": 2,
-      "semaine_reste": 2,
-      "semaine_penchant": -0.5,
-      "semaine_mot": "défavorable",
+      "semaine_reste": 0,
+      "semaine_penchant": 0,
+      "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "inflation, croissance",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "Indice PCE sous-jacent sur un mois",
-      "prochain_iso": "2026-12-23T13:30:00+00:00",
-      "prochain_txt": "23 décembre"
+      "prochain": "Décision FOMC (Fed)",
+      "prochain_iso": "2027-01-27T12:00:00+00:00",
+      "prochain_txt": "27 janvier"
     },
     {
       "code": "CAD",
@@ -293,9 +293,9 @@
       "chomage": "6,4% · novembre 2026",
       "chomage_detail": "6,4% (novembre 2026, FRED)",
       "semaine_nb": 1,
-      "semaine_reste": 1,
-      "semaine_penchant": 2.5,
-      "semaine_mot": "nettement favorable",
+      "semaine_reste": 0,
+      "semaine_penchant": 0,
+      "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "croissance",
       "parutions": [
         {
@@ -313,9 +313,9 @@
       ],
       "effet": 0.0,
       "effet_mot": "sans effet net",
-      "prochain": "PIB sur un mois",
-      "prochain_iso": "2026-12-23T13:30:00+00:00",
-      "prochain_txt": "23 décembre"
+      "prochain": "Décision BdC + rapport",
+      "prochain_iso": "2027-01-27T12:00:00+00:00",
+      "prochain_txt": "27 janvier"
     },
     {
       "code": "CHF",

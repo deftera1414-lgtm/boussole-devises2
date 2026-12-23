@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-23T12:54:13+00:00",
+  "calcule_iso": "2026-12-23T18:11:11+00:00",
   "seance": "2026-12-18",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -7,7 +7,7 @@
   "rapport_cot": "2026-12-16",
   "macro": {
     "petrole_3m": -25.0,
-    "tension": 0.72,
+    "tension": 0.77,
     "taux_us_1m": 10
   },
   "moteurs": [
@@ -91,43 +91,41 @@
       "paire": "USD/NZD",
       "ecart": 26,
       "soutien": 0.62,
-      "attendu_5j": 0.12,
+      "attendu_5j": 0.16,
       "sigma_5j": 1.06,
-      "rapport": 0.11,
-      "score": 9.8,
-      "echeance": {
-        "code": "USD",
-        "heures": 1,
-        "quoi": "Indice PCE sous-jacent sur un mois"
-      }
+      "rapport": 0.15,
+      "score": 16.2,
+      "echeance": null
     },
     {
       "paire": "USD/CHF",
       "ecart": 26,
       "soutien": 0.62,
-      "attendu_5j": 0.12,
+      "attendu_5j": 0.17,
       "sigma_5j": 1.03,
-      "rapport": 0.12,
-      "score": 9.8,
-      "echeance": {
-        "code": "USD",
-        "heures": 1,
-        "quoi": "Indice PCE sous-jacent sur un mois"
-      }
+      "rapport": 0.16,
+      "score": 16.2,
+      "echeance": null
     },
     {
       "paire": "USD/CAD",
-      "ecart": 20,
+      "ecart": 21,
       "soutien": 0.67,
-      "attendu_5j": 0.07,
+      "attendu_5j": 0.13,
       "sigma_5j": 0.74,
-      "rapport": 0.1,
-      "score": 8.0,
-      "echeance": {
-        "code": "USD",
-        "heures": 1,
-        "quoi": "Indice PCE sous-jacent sur un mois"
-      }
+      "rapport": 0.17,
+      "score": 14.0,
+      "echeance": null
+    },
+    {
+      "paire": "USD/EUR",
+      "ecart": 19,
+      "soutien": 0.57,
+      "attendu_5j": 0.12,
+      "sigma_5j": 0.82,
+      "rapport": 0.14,
+      "score": 10.9,
+      "echeance": null
     },
     {
       "paire": "JPY/NZD",
@@ -139,21 +137,7 @@
       "score": 7.1,
       "echeance": {
         "code": "JPY",
-        "heures": 12,
-        "quoi": "Gouverneur BoJ Ueda — discours"
-      }
-    },
-    {
-      "paire": "JPY/CHF",
-      "ecart": 19,
-      "soutien": 0.62,
-      "attendu_5j": 0.1,
-      "sigma_5j": 0.9,
-      "rapport": 0.11,
-      "score": 7.1,
-      "echeance": {
-        "code": "JPY",
-        "heures": 12,
+        "heures": 7,
         "quoi": "Gouverneur BoJ Ueda — discours"
       }
     }
@@ -249,7 +233,7 @@
         "croissance": 0.8,
         "taux_us": -0.17,
         "commerce": 0.92,
-        "risque": -0.07,
+        "risque": -0.08,
         "apport": {
           "taux_reel": -1.46,
           "impulsion": 1.2,
@@ -412,7 +396,7 @@
         "croissance": -0.5,
         "taux_us": -0.17,
         "commerce": 0.09,
-        "risque": -0.42,
+        "risque": -0.45,
         "apport": {
           "taux_reel": 2.45,
           "impulsion": -0.91,
@@ -554,7 +538,7 @@
       "biais_7j": 49,
       "momentum": -2,
       "long_adj": 2,
-      "fondamental": 1.61,
+      "fondamental": 1.6,
       "technique": -5.56,
       "flux": 0.0,
       "positionnement": -2.86,
@@ -575,7 +559,7 @@
         "croissance": -0.8,
         "taux_us": -0.17,
         "commerce": -1.16,
-        "risque": -1.0,
+        "risque": -1.06,
         "apport": {
           "taux_reel": 2.14,
           "impulsion": 1.01,
@@ -585,7 +569,7 @@
           "croissance": -0.24,
           "taux_us": -0.04,
           "commerce": -0.21,
-          "risque": -0.12
+          "risque": -0.13
         },
         "accord": [
           3,
@@ -717,7 +701,7 @@
       "biais_7j": 39,
       "momentum": 1,
       "long_adj": -2,
-      "fondamental": -2.3,
+      "fondamental": -2.31,
       "technique": -2.71,
       "flux": 0.0,
       "positionnement": -3.33,
@@ -738,7 +722,7 @@
         "croissance": -2.1,
         "taux_us": -0.17,
         "commerce": 0.3,
-        "risque": -1.11,
+        "risque": -1.19,
         "apport": {
           "taux_reel": -1.88,
           "impulsion": -1.49,
@@ -748,7 +732,7 @@
           "croissance": -0.63,
           "taux_us": -0.04,
           "commerce": 0.05,
-          "risque": -0.13
+          "risque": -0.14
         },
         "accord": [
           5,
@@ -882,7 +866,7 @@
       "long_adj": 1,
       "fondamental": 2.18,
       "technique": 8.22,
-      "flux": -0.4,
+      "flux": 0.0,
       "positionnement": 7.45,
       "pos_detail": {
         "net_pct": 32.7,
@@ -901,7 +885,7 @@
         "croissance": -0.4,
         "taux_us": 1.2,
         "commerce": -0.43,
-        "risque": 0.74,
+        "risque": 0.79,
         "apport": {
           "taux_reel": 1.34,
           "impulsion": 0.43,
@@ -1030,11 +1014,7 @@
         95.0,
         92.5
       ],
-      "echeance": {
-        "heures": 1,
-        "quoi": "Indice PCE sous-jacent sur un mois"
-      },
-      "attendu_5j": 0.062,
+      "attendu_5j": 0.104,
       "sigma_5j": 0.65,
       "jumelle": {
         "code": "NZD",
@@ -1042,14 +1022,14 @@
       }
     },
     "CAD": {
-      "biais": 46,
+      "biais": 45,
       "biais_avant": 46,
       "biais_7j": 47,
-      "momentum": 5,
-      "long_adj": -6,
+      "momentum": 4,
+      "long_adj": -5,
       "fondamental": -1.46,
       "technique": 4.71,
-      "flux": 2.0,
+      "flux": 0.0,
       "positionnement": -3.67,
       "pos_detail": {
         "net_pct": -42.05,
@@ -1068,7 +1048,7 @@
         "croissance": 2.0,
         "taux_us": -0.17,
         "commerce": -2.2,
-        "risque": -0.42,
+        "risque": -0.45,
         "apport": {
           "taux_reel": -0.68,
           "impulsion": -0.53,
@@ -1197,11 +1177,7 @@
         85.8,
         88.0
       ],
-      "echeance": {
-        "heures": 1,
-        "quoi": "PIB sur un mois"
-      },
-      "attendu_5j": -0.012,
+      "attendu_5j": -0.024,
       "sigma_5j": 0.49,
       "jumelle": {
         "code": "NZD",
@@ -1235,7 +1211,7 @@
         "croissance": 1.6,
         "taux_us": -0.17,
         "commerce": 0.72,
-        "risque": 1.08,
+        "risque": 1.16,
         "apport": {
           "taux_reel": -2.04,
           "impulsion": -0.34,
@@ -1245,7 +1221,7 @@
           "croissance": 0.48,
           "taux_us": -0.04,
           "commerce": 0.13,
-          "risque": 0.13
+          "risque": 0.14
         },
         "accord": [
           5,
@@ -1377,7 +1353,7 @@
       "biais_7j": 59,
       "momentum": -1,
       "long_adj": 0,
-      "fondamental": 2.44,
+      "fondamental": 2.45,
       "technique": 4.51,
       "flux": 0.0,
       "positionnement": 1.28,
@@ -1398,7 +1374,7 @@
         "croissance": -0.6,
         "taux_us": -0.17,
         "commerce": 1.76,
-        "risque": 1.2,
+        "risque": 1.28,
         "apport": {
           "taux_reel": 0.14,
           "impulsion": 0.62,
@@ -1408,7 +1384,7 @@
           "croissance": -0.18,
           "taux_us": -0.04,
           "commerce": 0.32,
-          "risque": 0.14
+          "risque": 0.15
         },
         "accord": [
           6,
@@ -1528,7 +1504,7 @@
         96.0
       ],
       "echeance": {
-        "heures": 12,
+        "heures": 7,
         "quoi": "Gouverneur BoJ Ueda — discours"
       },
       "attendu_5j": 0.036,

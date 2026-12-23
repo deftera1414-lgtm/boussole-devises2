@@ -1,6 +1,6 @@
 {
-  "generated_at": "23 décembre 2026, 12h53 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-23T12:53:52+00:00",
+  "generated_at": "23 décembre 2026, 18h10 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-23T18:10:48+00:00",
   "currencies": {
     "USD": {
       "bias": 66,
@@ -166,9 +166,9 @@
       ]
     },
     "CAD": {
-      "bias": 46,
-      "long_adj": -6,
-      "momentum": 5,
+      "bias": 45,
+      "long_adj": -5,
+      "momentum": 4,
       "tilt": "neutral",
       "cpi_target": 2.0,
       "event_6h": false,
