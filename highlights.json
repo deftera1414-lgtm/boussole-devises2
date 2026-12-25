@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-24T23:45:10+00:00",
-  "verifie": "24 décembre 2026, 23h45 UTC",
+  "verifie_iso": "2026-12-25T06:54:41+00:00",
+  "verifie": "25 décembre 2026, 06h54 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
     "titre": "Semaine du 21 au 27 décembre 2026",
     "debut": "2026-12-21",
     "fin": "2026-12-27",
-    "aujourdhui": "2026-12-24",
+    "aujourdhui": "2026-12-25",
     "jours": [
       {
         "iso": "2026-12-21",
@@ -78,8 +78,8 @@
         "nom": "jeudi",
         "num": "24",
         "mois": "déce.",
-        "passe": false,
-        "aujourdhui": true,
+        "passe": true,
+        "aujourdhui": false,
         "evenements": [
           {
             "code": "JPY",
@@ -101,7 +101,7 @@
         "num": "25",
         "mois": "déce.",
         "passe": false,
-        "aujourdhui": false,
+        "aujourdhui": true,
         "evenements": [],
         "nb": 0
       },
@@ -148,21 +148,8 @@
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "",
-      "parutions": [
-        {
-          "famille": "inflation",
-          "libelle": "inflation",
-          "date": "2026-12-17",
-          "date_txt": "17 décembre",
-          "valeur": "3,6% · novembre 2026",
-          "avant": "4,0% · octobre 2026",
-          "variation": "-0,4 pt",
-          "cran": -2.0,
-          "age": 7,
-          "poids": -0.0
-        }
-      ],
-      "effet": 0.0,
+      "parutions": [],
+      "effet": 0,
       "effet_mot": "sans effet net",
       "prochain": "Décision BCE (taux de dépôt)",
       "prochain_iso": "2027-02-04T12:00:00+00:00",
@@ -293,21 +280,8 @@
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "",
-      "parutions": [
-        {
-          "famille": "inflation",
-          "libelle": "inflation",
-          "date": "2026-12-17",
-          "date_txt": "17 décembre",
-          "valeur": "1,5% · novembre 2026",
-          "avant": "1,6% · octobre 2026",
-          "variation": "-0,1 pt",
-          "cran": -0.5,
-          "age": 7,
-          "poids": -0.0
-        }
-      ],
-      "effet": 0.0,
+      "parutions": [],
+      "effet": 0,
       "effet_mot": "sans effet net",
       "prochain": "Décision BNS (examen trimestriel)",
       "prochain_iso": "2027-03-18T12:00:00+00:00",
