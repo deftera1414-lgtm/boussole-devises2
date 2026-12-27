@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-26T23:59:04+00:00",
-  "verifie": "26 décembre 2026, 23h59 UTC",
+  "verifie_iso": "2026-12-27T06:27:52+00:00",
+  "verifie": "27 décembre 2026, 06h27 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
     "titre": "Semaine prochaine, du 28 décembre au 3 janvier 2027",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "aujourdhui": "2026-12-26",
+    "aujourdhui": "2026-12-27",
     "jours": [
       {
         "iso": "2026-12-28",
@@ -36,8 +36,20 @@
         "mois": "déce.",
         "passe": false,
         "aujourdhui": false,
-        "evenements": [],
-        "nb": 0
+        "evenements": [
+          {
+            "code": "USD",
+            "titre": "FOMC Meeting Minutes",
+            "famille": "discours",
+            "iso": "2026-12-30T19:00:00+00:00",
+            "heure": "19h00",
+            "consensus": "",
+            "precedent": "",
+            "attendu": null,
+            "source": "calendrier"
+          }
+        ],
+        "nb": 1
       },
       {
         "iso": "2026-12-31",
@@ -80,10 +92,10 @@
         "nb": 0
       }
     ],
-    "nb": 0,
-    "reste": 0,
+    "nb": 1,
+    "reste": 1,
     "prochaine": true,
-    "en_attente": true
+    "en_attente": false
   },
   "faits": [],
   "devises": [
@@ -185,17 +197,17 @@
       "inflation_detail": "3,7% (novembre 2026, FRED)",
       "chomage": "4,0% · novembre 2026",
       "chomage_detail": "4,0% (novembre 2026, FRED)",
-      "semaine_nb": 0,
-      "semaine_reste": 0,
+      "semaine_nb": 1,
+      "semaine_reste": 1,
       "semaine_penchant": 0,
-      "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "",
+      "semaine_mot": "sans effet net",
+      "semaine_resume": "discours",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "Décision FOMC (Fed)",
-      "prochain_iso": "2027-01-27T12:00:00+00:00",
-      "prochain_txt": "27 janvier"
+      "prochain": "FOMC Meeting Minutes",
+      "prochain_iso": "2026-12-30T19:00:00+00:00",
+      "prochain_txt": "30 décembre"
     },
     {
       "code": "CAD",
