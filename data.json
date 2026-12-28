@@ -1,8 +1,8 @@
 {
   "currencies": {
     "USD": {
-      "bias": 69,
-      "long_adj": 2,
+      "bias": 68,
+      "long_adj": 3,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -100,8 +100,8 @@
       ]
     },
     "JPY": {
-      "bias": 63,
-      "long_adj": 2,
+      "bias": 62,
+      "long_adj": 3,
       "momentum": -1,
       "tilt": "hawkish",
       "cpi_target": 2.0,
@@ -196,8 +196,8 @@
       ]
     },
     "AUD": {
-      "bias": 47,
-      "long_adj": 1,
+      "bias": 48,
+      "long_adj": 0,
       "momentum": -2,
       "tilt": "hawkish",
       "cpi_target": 2.5,
@@ -228,8 +228,8 @@
       ]
     },
     "NZD": {
-      "bias": 41,
-      "long_adj": -1,
+      "bias": 42,
+      "long_adj": -2,
       "momentum": 1,
       "tilt": "neutral",
       "cpi_target": 2.0,
@@ -309,7 +309,7 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
@@ -404,7 +404,7 @@
         "event": false
       },
       "medium": {
-        "prob": 51,
+        "prob": 50,
         "label": "Neutre",
         "event": false
       },
@@ -575,7 +575,7 @@
         "event": false
       },
       "medium": {
-        "prob": 50,
+        "prob": 51,
         "label": "Neutre",
         "event": false
       },
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "generated_at": "28 décembre 2026, 15h09 UTC (mise à jour automatique)"
+  "generated_at": "28 décembre 2026, 22h56 UTC (mise à jour automatique)"
 }
