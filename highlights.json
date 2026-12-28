@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-27T23:13:42+00:00",
-  "verifie": "27 décembre 2026, 23h13 UTC",
+  "verifie_iso": "2026-12-28T03:14:51+00:00",
+  "verifie": "28 décembre 2026, 03h14 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
-    "titre": "Semaine prochaine, du 28 décembre au 3 janvier 2027",
+    "titre": "Semaine du 28 décembre au 3 janvier 2027",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "aujourdhui": "2026-12-27",
+    "aujourdhui": "2026-12-28",
     "jours": [
       {
         "iso": "2026-12-28",
@@ -15,7 +15,7 @@
         "num": "28",
         "mois": "déce.",
         "passe": false,
-        "aujourdhui": false,
+        "aujourdhui": true,
         "evenements": [],
         "nb": 0
       },
@@ -94,7 +94,7 @@
     ],
     "nb": 1,
     "reste": 1,
-    "prochaine": true,
+    "prochaine": false,
     "en_attente": false
   },
   "faits": [],
