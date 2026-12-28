@@ -1,6 +1,6 @@
 {
-  "generated_at": "28 décembre 2026, 12h21 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-28T12:21:12+00:00",
+  "generated_at": "28 décembre 2026, 15h09 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-28T15:09:47+00:00",
   "currencies": {
     "USD": {
       "bias": 69,
@@ -198,7 +198,7 @@
       ]
     },
     "AUD": {
-      "bias": 46,
+      "bias": 47,
       "long_adj": 1,
       "momentum": -2,
       "tilt": "hawkish",

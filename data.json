@@ -196,7 +196,7 @@
       ]
     },
     "AUD": {
-      "bias": 46,
+      "bias": 47,
       "long_adj": 1,
       "momentum": -2,
       "tilt": "hawkish",
@@ -409,7 +409,7 @@
         "event": false
       },
       "long": {
-        "prob": 50,
+        "prob": 49,
         "label": "Neutre"
       }
     },
@@ -580,7 +580,7 @@
         "event": false
       },
       "long": {
-        "prob": 52,
+        "prob": 53,
         "label": "Neutre"
       }
     },
@@ -599,7 +599,7 @@
         "event": false
       },
       "long": {
-        "prob": 41,
+        "prob": 42,
         "label": "Baissier faible"
       }
     },
@@ -794,5 +794,5 @@
       }
     }
   ],
-  "generated_at": "28 décembre 2026, 12h21 UTC (mise à jour automatique)"
+  "generated_at": "28 décembre 2026, 15h09 UTC (mise à jour automatique)"
 }
