@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-29T14:15:48+00:00",
+  "calcule_iso": "2026-12-29T21:31:27+00:00",
   "seance": "2026-12-24",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -7,8 +7,8 @@
   "rapport_cot": "2026-12-21",
   "macro": {
     "petrole_3m": -7.2,
-    "tension": 0.34,
-    "taux_us_1m": 22
+    "tension": 0.39,
+    "taux_us_1m": 24
   },
   "moteurs": [
     {
@@ -108,6 +108,20 @@
       "echeance": null
     },
     {
+      "paire": "USD/CHF",
+      "ecart": 28,
+      "soutien": 0.71,
+      "attendu_5j": 0.12,
+      "sigma_5j": 0.95,
+      "rapport": 0.12,
+      "score": 12.0,
+      "echeance": {
+        "code": "USD",
+        "heures": 21,
+        "quoi": "FOMC Meeting Minutes"
+      }
+    },
+    {
       "paire": "JPY/CAD",
       "ecart": 18,
       "soutien": 0.67,
@@ -118,30 +132,16 @@
       "echeance": null
     },
     {
-      "paire": "USD/CHF",
-      "ecart": 27,
-      "soutien": 0.71,
-      "attendu_5j": 0.12,
-      "sigma_5j": 0.95,
-      "rapport": 0.12,
-      "score": 11.6,
-      "echeance": {
-        "code": "USD",
-        "heures": 29,
-        "quoi": "FOMC Meeting Minutes"
-      }
-    },
-    {
       "paire": "USD/NZD",
-      "ecart": 26,
+      "ecart": 27,
       "soutien": 0.71,
       "attendu_5j": 0.11,
       "sigma_5j": 0.97,
       "rapport": 0.11,
-      "score": 11.1,
+      "score": 11.6,
       "echeance": {
         "code": "USD",
-        "heures": 29,
+        "heures": 21,
         "quoi": "FOMC Meeting Minutes"
       }
     }
@@ -216,7 +216,7 @@
       "biais_7j": 47,
       "momentum": -1,
       "long_adj": 1,
-      "fondamental": 0.46,
+      "fondamental": 0.45,
       "technique": -4.01,
       "flux": 0.0,
       "positionnement": -2.05,
@@ -235,9 +235,9 @@
         "inflation": -0.42,
         "ton": 2.1,
         "croissance": 0.8,
-        "taux_us": -0.38,
+        "taux_us": -0.41,
         "commerce": 0.27,
-        "risque": -0.03,
+        "risque": -0.04,
         "apport": {
           "taux_reel": -1.33,
           "impulsion": 1.2,
@@ -245,7 +245,7 @@
           "inflation": -0.15,
           "ton": 0.76,
           "croissance": 0.24,
-          "taux_us": -0.09,
+          "taux_us": -0.1,
           "commerce": 0.05,
           "risque": -0.0
         },
@@ -379,7 +379,7 @@
       "biais_7j": 55,
       "momentum": 1,
       "long_adj": -1,
-      "fondamental": 0.6,
+      "fondamental": 0.58,
       "technique": -1.92,
       "flux": 0.0,
       "positionnement": -3.96,
@@ -398,9 +398,9 @@
         "inflation": 0.68,
         "ton": 0.6,
         "croissance": -0.5,
-        "taux_us": -0.38,
+        "taux_us": -0.41,
         "commerce": 0.03,
-        "risque": -0.2,
+        "risque": -0.23,
         "apport": {
           "taux_reel": 2.39,
           "impulsion": -0.91,
@@ -408,9 +408,9 @@
           "inflation": 0.24,
           "ton": 0.22,
           "croissance": -0.15,
-          "taux_us": -0.09,
+          "taux_us": -0.1,
           "commerce": 0.0,
-          "risque": -0.02
+          "risque": -0.03
         },
         "accord": [
           3,
@@ -542,7 +542,7 @@
       "biais_7j": 49,
       "momentum": -2,
       "long_adj": 0,
-      "fondamental": 1.82,
+      "fondamental": 1.8,
       "technique": -3.27,
       "flux": 0.0,
       "positionnement": -5.41,
@@ -561,9 +561,9 @@
         "inflation": -0.96,
         "ton": 0.6,
         "croissance": -0.8,
-        "taux_us": -0.38,
+        "taux_us": -0.41,
         "commerce": -0.33,
-        "risque": -0.47,
+        "risque": -0.54,
         "apport": {
           "taux_reel": 2.18,
           "impulsion": 1.01,
@@ -571,9 +571,9 @@
           "inflation": -0.35,
           "ton": 0.22,
           "croissance": -0.24,
-          "taux_us": -0.09,
+          "taux_us": -0.1,
           "commerce": -0.06,
-          "risque": -0.06
+          "risque": -0.07
         },
         "accord": [
           3,
@@ -705,7 +705,7 @@
       "biais_7j": 39,
       "momentum": 1,
       "long_adj": -2,
-      "fondamental": -2.3,
+      "fondamental": -2.32,
       "technique": -1.41,
       "flux": 0.0,
       "positionnement": -1.9,
@@ -724,9 +724,9 @@
         "inflation": 4.48,
         "ton": -0.9,
         "croissance": -2.1,
-        "taux_us": -0.38,
+        "taux_us": -0.41,
         "commerce": 0.09,
-        "risque": -0.52,
+        "risque": -0.61,
         "apport": {
           "taux_reel": -1.87,
           "impulsion": -1.49,
@@ -734,9 +734,9 @@
           "inflation": 1.61,
           "ton": -0.32,
           "croissance": -0.63,
-          "taux_us": -0.09,
+          "taux_us": -0.1,
           "commerce": 0.02,
-          "risque": -0.06
+          "risque": -0.07
         },
         "accord": [
           6,
@@ -863,12 +863,12 @@
       }
     },
     "USD": {
-      "biais": 68,
+      "biais": 69,
       "biais_avant": 68,
       "biais_7j": 65,
       "momentum": -1,
       "long_adj": 3,
-      "fondamental": 2.54,
+      "fondamental": 2.61,
       "technique": 7.05,
       "flux": 0.0,
       "positionnement": 9.53,
@@ -887,9 +887,9 @@
         "inflation": 0.92,
         "ton": 2.1,
         "croissance": -0.4,
-        "taux_us": 2.64,
+        "taux_us": 2.88,
         "commerce": -0.12,
-        "risque": 0.35,
+        "risque": 0.4,
         "apport": {
           "taux_reel": 1.35,
           "impulsion": 0.43,
@@ -897,9 +897,9 @@
           "inflation": 0.33,
           "ton": 0.76,
           "croissance": -0.12,
-          "taux_us": 0.63,
+          "taux_us": 0.69,
           "commerce": -0.02,
-          "risque": 0.04
+          "risque": 0.05
         },
         "accord": [
           5,
@@ -1019,10 +1019,10 @@
         87.2
       ],
       "echeance": {
-        "heures": 29,
+        "heures": 21,
         "quoi": "FOMC Meeting Minutes"
       },
-      "attendu_5j": 0.067,
+      "attendu_5j": 0.07,
       "sigma_5j": 0.62,
       "jumelle": {
         "code": "NZD",
@@ -1035,7 +1035,7 @@
       "biais_7j": 47,
       "momentum": 4,
       "long_adj": -5,
-      "fondamental": -1.11,
+      "fondamental": -1.12,
       "technique": 4.48,
       "flux": 0.0,
       "positionnement": -5.26,
@@ -1054,9 +1054,9 @@
         "inflation": -0.06,
         "ton": -2.4,
         "croissance": 2.0,
-        "taux_us": -0.38,
+        "taux_us": -0.41,
         "commerce": -0.64,
-        "risque": -0.2,
+        "risque": -0.23,
         "apport": {
           "taux_reel": -0.59,
           "impulsion": -0.53,
@@ -1064,9 +1064,9 @@
           "inflation": -0.02,
           "ton": -0.86,
           "croissance": 0.6,
-          "taux_us": -0.09,
+          "taux_us": -0.1,
           "commerce": -0.11,
-          "risque": -0.02
+          "risque": -0.03
         },
         "accord": [
           5,
@@ -1198,7 +1198,7 @@
       "biais_7j": 41,
       "momentum": 1,
       "long_adj": 1,
-      "fondamental": -4.01,
+      "fondamental": -4.0,
       "technique": -4.44,
       "flux": 0.0,
       "positionnement": 2.57,
@@ -1217,9 +1217,9 @@
         "inflation": -2.46,
         "ton": -2.4,
         "croissance": 1.6,
-        "taux_us": -0.38,
+        "taux_us": -0.41,
         "commerce": 0.21,
-        "risque": 0.51,
+        "risque": 0.59,
         "apport": {
           "taux_reel": -2.19,
           "impulsion": -0.34,
@@ -1227,9 +1227,9 @@
           "inflation": -0.89,
           "ton": -0.86,
           "croissance": 0.48,
-          "taux_us": -0.09,
+          "taux_us": -0.1,
           "commerce": 0.04,
-          "risque": 0.06
+          "risque": 0.07
         },
         "accord": [
           6,
@@ -1380,9 +1380,9 @@
         "inflation": -2.18,
         "ton": 0.3,
         "croissance": -0.6,
-        "taux_us": -0.38,
+        "taux_us": -0.41,
         "commerce": 0.51,
-        "risque": 0.56,
+        "risque": 0.65,
         "apport": {
           "taux_reel": 0.05,
           "impulsion": 0.62,
@@ -1390,9 +1390,9 @@
           "inflation": -0.78,
           "ton": 0.11,
           "croissance": -0.18,
-          "taux_us": -0.09,
+          "taux_us": -0.1,
           "commerce": 0.09,
-          "risque": 0.07
+          "risque": 0.08
         },
         "accord": [
           6,
