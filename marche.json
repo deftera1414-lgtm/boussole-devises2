@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-29T04:54:50+00:00",
+  "calcule_iso": "2026-12-29T13:55:17+00:00",
   "seance": "2026-12-24",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -127,7 +127,7 @@
       "score": 11.6,
       "echeance": {
         "code": "USD",
-        "heures": 38,
+        "heures": 29,
         "quoi": "FOMC Meeting Minutes"
       }
     },
@@ -141,7 +141,7 @@
       "score": 11.1,
       "echeance": {
         "code": "USD",
-        "heures": 38,
+        "heures": 29,
         "quoi": "FOMC Meeting Minutes"
       }
     }
@@ -1019,7 +1019,7 @@
         87.2
       ],
       "echeance": {
-        "heures": 38,
+        "heures": 29,
         "quoi": "FOMC Meeting Minutes"
       },
       "attendu_5j": 0.067,
