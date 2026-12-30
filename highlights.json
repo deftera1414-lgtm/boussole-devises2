@@ -1,13 +1,13 @@
 {
-  "verifie_iso": "2026-12-29T21:31:27+00:00",
-  "verifie": "29 décembre 2026, 21h31 UTC",
+  "verifie_iso": "2026-12-30T02:11:15+00:00",
+  "verifie": "30 décembre 2026, 02h11 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
     "titre": "Semaine du 28 décembre au 3 janvier 2027",
     "debut": "2026-12-28",
     "fin": "2027-01-03",
-    "aujourdhui": "2026-12-29",
+    "aujourdhui": "2026-12-30",
     "jours": [
       {
         "iso": "2026-12-28",
@@ -24,8 +24,8 @@
         "nom": "mardi",
         "num": "29",
         "mois": "déce.",
-        "passe": false,
-        "aujourdhui": true,
+        "passe": true,
+        "aujourdhui": false,
         "evenements": [],
         "nb": 0
       },
@@ -35,7 +35,7 @@
         "num": "30",
         "mois": "déce.",
         "passe": false,
-        "aujourdhui": false,
+        "aujourdhui": true,
         "evenements": [
           {
             "code": "USD",
@@ -192,7 +192,7 @@
       "banque": "Federal Reserve",
       "taux": "3,75%–4,00%",
       "ton": "resserrement",
-      "biais": 68,
+      "biais": 69,
       "inflation": "3,7% · novembre 2026",
       "inflation_detail": "3,7% (novembre 2026, FRED)",
       "chomage": "4,0% · novembre 2026",
