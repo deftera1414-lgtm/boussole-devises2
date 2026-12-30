@@ -1,5 +1,5 @@
 {
-  "calcule_iso": "2026-12-30T13:26:14+00:00",
+  "calcule_iso": "2026-12-30T17:58:29+00:00",
   "seance": "2026-12-24",
   "seances": 383,
   "source": "Reserve federale (H.10) via FRED",
@@ -117,7 +117,7 @@
       "score": 12.0,
       "echeance": {
         "code": "USD",
-        "heures": 6,
+        "heures": 1,
         "quoi": "FOMC Meeting Minutes"
       }
     },
@@ -141,7 +141,7 @@
       "score": 11.6,
       "echeance": {
         "code": "USD",
-        "heures": 6,
+        "heures": 1,
         "quoi": "FOMC Meeting Minutes"
       }
     }
@@ -379,7 +379,7 @@
       "biais_7j": 55,
       "momentum": 1,
       "long_adj": -1,
-      "fondamental": 0.58,
+      "fondamental": 0.59,
       "technique": -1.92,
       "flux": 0.0,
       "positionnement": -3.96,
@@ -400,7 +400,7 @@
         "croissance": -0.5,
         "taux_us": -0.41,
         "commerce": 0.03,
-        "risque": -0.23,
+        "risque": -0.22,
         "apport": {
           "taux_reel": 2.39,
           "impulsion": -0.91,
@@ -563,7 +563,7 @@
         "croissance": -0.8,
         "taux_us": -0.41,
         "commerce": -0.33,
-        "risque": -0.54,
+        "risque": -0.53,
         "apport": {
           "taux_reel": 2.18,
           "impulsion": 1.01,
@@ -573,7 +573,7 @@
           "croissance": -0.24,
           "taux_us": -0.1,
           "commerce": -0.06,
-          "risque": -0.07
+          "risque": -0.06
         },
         "accord": [
           3,
@@ -726,7 +726,7 @@
         "croissance": -2.1,
         "taux_us": -0.41,
         "commerce": 0.09,
-        "risque": -0.61,
+        "risque": -0.6,
         "apport": {
           "taux_reel": -1.87,
           "impulsion": -1.49,
@@ -889,7 +889,7 @@
         "croissance": -0.4,
         "taux_us": 2.88,
         "commerce": -0.12,
-        "risque": 0.4,
+        "risque": 0.39,
         "apport": {
           "taux_reel": 1.35,
           "impulsion": 0.43,
@@ -1019,7 +1019,7 @@
         87.2
       ],
       "echeance": {
-        "heures": 6,
+        "heures": 1,
         "quoi": "FOMC Meeting Minutes"
       },
       "attendu_5j": 0.07,
@@ -1056,7 +1056,7 @@
         "croissance": 2.0,
         "taux_us": -0.41,
         "commerce": -0.64,
-        "risque": -0.23,
+        "risque": -0.22,
         "apport": {
           "taux_reel": -0.59,
           "impulsion": -0.53,
@@ -1198,7 +1198,7 @@
       "biais_7j": 41,
       "momentum": 1,
       "long_adj": 1,
-      "fondamental": -4.0,
+      "fondamental": -4.01,
       "technique": -4.44,
       "flux": 0.0,
       "positionnement": 2.57,
@@ -1219,7 +1219,7 @@
         "croissance": 1.6,
         "taux_us": -0.41,
         "commerce": 0.21,
-        "risque": 0.59,
+        "risque": 0.58,
         "apport": {
           "taux_reel": -2.19,
           "impulsion": -0.34,
@@ -1382,7 +1382,7 @@
         "croissance": -0.6,
         "taux_us": -0.41,
         "commerce": 0.51,
-        "risque": 0.65,
+        "risque": 0.64,
         "apport": {
           "taux_reel": 0.05,
           "impulsion": 0.62,
