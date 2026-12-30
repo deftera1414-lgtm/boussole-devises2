@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-12-30T17:58:29+00:00",
-  "verifie": "30 décembre 2026, 17h58 UTC",
+  "verifie_iso": "2026-12-30T23:58:48+00:00",
+  "verifie": "30 décembre 2026, 23h58 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -93,7 +93,7 @@
       }
     ],
     "nb": 1,
-    "reste": 1,
+    "reste": 0,
     "prochaine": false,
     "en_attente": false
   },
@@ -198,16 +198,16 @@
       "chomage": "4,0% · novembre 2026",
       "chomage_detail": "4,0% (novembre 2026, FRED)",
       "semaine_nb": 1,
-      "semaine_reste": 1,
+      "semaine_reste": 0,
       "semaine_penchant": 0,
-      "semaine_mot": "sans effet net",
+      "semaine_mot": "rien d’ici dimanche",
       "semaine_resume": "discours",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
-      "prochain": "FOMC Meeting Minutes",
-      "prochain_iso": "2026-12-30T19:00:00+00:00",
-      "prochain_txt": "30 décembre"
+      "prochain": "Décision FOMC (Fed)",
+      "prochain_iso": "2027-01-27T12:00:00+00:00",
+      "prochain_txt": "27 janvier"
     },
     {
       "code": "CAD",
