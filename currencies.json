@@ -1,6 +1,6 @@
 {
-  "generated_at": "31 décembre 2026, 13h41 UTC (mise à jour automatique)",
-  "generated_at_iso": "2026-12-31T13:41:15+00:00",
+  "generated_at": "31 décembre 2026, 15h41 UTC (mise à jour automatique)",
+  "generated_at_iso": "2026-12-31T15:41:43+00:00",
   "currencies": {
     "USD": {
       "bias": 63,
@@ -230,7 +230,7 @@
       ]
     },
     "NZD": {
-      "bias": 46,
+      "bias": 45,
       "long_adj": 0,
       "momentum": 1,
       "tilt": "neutral",
