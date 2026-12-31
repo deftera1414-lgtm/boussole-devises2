@@ -1,6 +1,6 @@
 {
-  "verifie_iso": "2026-12-31T15:42:04+00:00",
-  "verifie": "31 décembre 2026, 15h42 UTC",
+  "verifie_iso": "2026-12-31T22:09:03+00:00",
+  "verifie": "31 décembre 2026, 22h09 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
@@ -170,7 +170,7 @@
       "banque": "Reserve Bank of New Zealand (RBNZ)",
       "taux": "2,75%",
       "ton": "neutre",
-      "biais": 46,
+      "biais": 45,
       "inflation": "4,1% · T2 2026",
       "inflation_detail": "4,1% (T2 2026, au-dessus de la bande cible 1-3%, plus haut depuis fin 2023)",
       "chomage": "5,7% · juillet 2026",
