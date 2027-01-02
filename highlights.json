@@ -1,80 +1,58 @@
 {
-  "verifie_iso": "2027-01-01T20:26:06+00:00",
-  "verifie": "1er janvier 2027, 20h26 UTC",
+  "verifie_iso": "2027-01-02T01:35:37+00:00",
+  "verifie": "2 janvier 2027, 01h35 UTC",
   "flux_ok": true,
   "memoire_jours": 7,
   "semaine": {
-    "titre": "Semaine du 28 décembre au 3 janvier 2027",
-    "debut": "2026-12-28",
-    "fin": "2027-01-03",
-    "aujourdhui": "2027-01-01",
+    "titre": "Semaine prochaine, du 4 au 10 janvier 2027",
+    "debut": "2027-01-04",
+    "fin": "2027-01-10",
+    "aujourdhui": "2027-01-02",
     "jours": [
       {
-        "iso": "2026-12-28",
+        "iso": "2027-01-04",
         "nom": "lundi",
-        "num": "28",
-        "mois": "déce.",
-        "passe": true,
+        "num": "4",
+        "mois": "janv.",
+        "passe": false,
         "aujourdhui": false,
         "evenements": [],
         "nb": 0
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2027-01-05",
         "nom": "mardi",
-        "num": "29",
-        "mois": "déce.",
-        "passe": true,
+        "num": "5",
+        "mois": "janv.",
+        "passe": false,
         "aujourdhui": false,
         "evenements": [],
         "nb": 0
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2027-01-06",
         "nom": "mercredi",
-        "num": "30",
-        "mois": "déce.",
-        "passe": true,
+        "num": "6",
+        "mois": "janv.",
+        "passe": false,
         "aujourdhui": false,
-        "evenements": [
-          {
-            "code": "USD",
-            "titre": "FOMC Meeting Minutes",
-            "famille": "discours",
-            "iso": "2026-12-30T19:00:00+00:00",
-            "heure": "19h00",
-            "consensus": "",
-            "precedent": "",
-            "attendu": null,
-            "source": "calendrier"
-          }
-        ],
-        "nb": 1
+        "evenements": [],
+        "nb": 0
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2027-01-07",
         "nom": "jeudi",
-        "num": "31",
-        "mois": "déce.",
-        "passe": true,
+        "num": "7",
+        "mois": "janv.",
+        "passe": false,
         "aujourdhui": false,
         "evenements": [],
         "nb": 0
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2027-01-08",
         "nom": "vendredi",
-        "num": "1",
-        "mois": "janv.",
-        "passe": false,
-        "aujourdhui": true,
-        "evenements": [],
-        "nb": 0
-      },
-      {
-        "iso": "2027-01-02",
-        "nom": "samedi",
-        "num": "2",
+        "num": "8",
         "mois": "janv.",
         "passe": false,
         "aujourdhui": false,
@@ -82,9 +60,19 @@
         "nb": 0
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-09",
+        "nom": "samedi",
+        "num": "9",
+        "mois": "janv.",
+        "passe": false,
+        "aujourdhui": false,
+        "evenements": [],
+        "nb": 0
+      },
+      {
+        "iso": "2027-01-10",
         "nom": "dimanche",
-        "num": "3",
+        "num": "10",
         "mois": "janv.",
         "passe": false,
         "aujourdhui": false,
@@ -92,10 +80,10 @@
         "nb": 0
       }
     ],
-    "nb": 1,
+    "nb": 0,
     "reste": 0,
-    "prochaine": false,
-    "en_attente": false
+    "prochaine": true,
+    "en_attente": true
   },
   "faits": [],
   "devises": [
@@ -197,11 +185,11 @@
       "inflation_detail": "3,7% (novembre 2026, FRED)",
       "chomage": "4,0% · novembre 2026",
       "chomage_detail": "4,0% (novembre 2026, FRED)",
-      "semaine_nb": 1,
+      "semaine_nb": 0,
       "semaine_reste": 0,
       "semaine_penchant": 0,
       "semaine_mot": "rien d’ici dimanche",
-      "semaine_resume": "discours",
+      "semaine_resume": "",
       "parutions": [],
       "effet": 0,
       "effet_mot": "sans effet net",
